@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  APEX Studio sub-theme ruleset. Self-contained on purpose: every path it
+  references resolves from inside this directory, so it works the same in a
+  development checkout and in a drupal.org release tarball. The drupal.org job
+  looks for this file at the project root.
+
+  Shape inherited from apex_theme's ruleset:
+
+    - `extensions` is limited to PHP-style files. Without it PHPCS reads css/
+      and js/ through the Drupal standard's CSS and JS sniffs, which have their
+      own gates.
+    - LineLength is excluded for tests/ and *.md, as Drupal core excludes it in
+      its own phpcs.xml.dist: a test method name plus an assertion message
+      routinely exceeds 80 columns and wrapping hurts the reader.
+    - @author is retained; the core standard discourages it and APEX keeps it.
+    - `ValidFunctionName` strict is OFF. Strict mode rejects any two adjacent
+      capitals, so a test named testRendersACard fails on the English article
+      "A". Turning strict off keeps the half that matters: it still flags
+      snake_case method names.
+-->
+<ruleset name="APEX Studio">
+  <description>APEX Studio sub-theme coding standards - Drupal + DrupalPractice.</description>
+
+  <file>.</file>
+
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme"/>
+
+  <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+
+  <rule ref="Drupal.Commenting.DocComment.AuthorTag">
+    <severity>0</severity>
+  </rule>
+  <rule ref="DrupalPractice.Commenting.AuthorTag">
+    <severity>0</severity>
+  </rule>
+
+  <rule ref="Drupal.Files.LineLength.TooLong">
+    <exclude-pattern>*.md</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+  </rule>
+
+  <!--
+    One FunctionalJavascript test sets $strictConfigSchema = FALSE because the
+    test harness does not resolve core's block.settings.* fallback for
+    settings-less core block plugins placed by the theme's optional config.
+    The exclusion is scoped to that one file. Remove it when the sniff passes
+    unaided.
+  -->
+  <rule ref="DrupalPractice.Objects.StrictSchemaDisabled">
+    <exclude-pattern>*/tests/src/FunctionalJavascript/ApexStudioRenderTest.php</exclude-pattern>
+  </rule>
+
+  <rule ref="Drupal.NamingConventions.ValidFunctionName">
+    <properties>
+      <property name="strict" value="false"/>
+    </properties>
+  </rule>
+</ruleset>

@@ -1,0 +1,11 @@
+# Keep development artifacts out of the packaged release tarball.
+#
+# `export-ignore` affects only the tarball drupal.org builds from a tag; every
+# file below stays in the git repo for development.
+#
+# `tests/` is intentionally NOT ignored: drupal.org ships and runs them, and
+# for a sub-theme they are most of the PHP that exists. Neither are phpcs.xml,
+# phpstan.neon or .gitlab-ci.yml: the drupal.org jobs look for those at the
+# project root, so ignoring them would disable the gates they configure.
+/.gitattributes    export-ignore
+/.DS_Store         export-ignore

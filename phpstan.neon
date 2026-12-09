@@ -1,0 +1,27 @@
+# PHPStan for the APEX Studio sub-theme, shipped with the theme so that running
+# `phpstan` from a packaged copy uses this file and no config from outside it.
+#
+# No baseline, deliberately: a baseline shipped with a release is a list of
+# problems a contributor is told to ignore. Suppressions, if ever needed, go in
+# `ignoreErrors` with a reason.
+#
+# tests/ is excluded because the test class extends
+# `Drupal\Tests\apex_theme\Functional\SubThemeRenderTestBase`, which lives in
+# a different drupal.org project (the one composer.json requires). PHPStan
+# analyzing this package alone cannot resolve it, and every inherited method
+# then reports as undefined. Needs checking against a real drupal.org pipeline:
+# there the base theme is installed as a dependency, so its namespace may
+# resolve and this exclusion may be unnecessary.
+#
+# A sub-theme is almost entirely Twig and CSS, so little PHP remains to analyze.
+parameters:
+  level: 6
+  paths:
+    - .
+  excludePaths:
+    - '*/node_modules/*'
+    - 'tests/*'
+  # .theme is not a PHP extension PHPStan knows about by default.
+  fileExtensions:
+    - php
+    - theme

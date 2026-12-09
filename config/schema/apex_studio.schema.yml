@@ -1,0 +1,15 @@
+# Config schema for the APEX Studio theme.
+#
+# A theme's `<theme>.settings` object has no schema unless the theme declares
+# one: TypedConfigManager::getFallbackName() replaces only the last segment, so
+# determineType() returns `undefined`. Core's
+# own themes (olivero, claro, stark) declare theirs the same way.
+#
+# `type: apex_theme.settings`, not `theme_settings`: once the settings form is
+# saved this object holds the same keys as apex_theme's, merged by
+# ApexConfigSchemaInfo::configSchemaInfoAlter(), so they are declared once.
+#
+# Add keys below only if they belong to this vertical alone.
+apex_studio.settings:
+  type: apex_theme.settings
+  label: 'APEX Studio theme settings'

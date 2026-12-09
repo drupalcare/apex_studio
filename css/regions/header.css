@@ -1,0 +1,28 @@
+/**
+ * @file
+ * APEX Studio: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-brand).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Studio's own look; APEX has no setting for the logo
+ * size or the branding gap. Selectors start from the block's own class from the
+ * package (CSS-74), at most 0,2,0 (CSS-88); no region box is styled (CSS-28, CSS-85).
+ */
+
+@layer apex.subtheme {
+  /* Logo 48px high, as in the mockup (46px there; 48 is the nearest token, CSS-36). */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: var(--apex-px48);
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px12);
+  }
+
+  /* The site name is an h1 on the front page; it keeps no heading margin in the bar. */
+  .hx-sc-site-logo h1 {
+    margin: 0;
+  }
+}

@@ -1,0 +1,24 @@
+# APEX Studio theme settings.
+#
+# Must live in config/install/, not config/optional/: core's
+# ConfigInstaller::installOptionalConfig() installs only config entities
+# from optional, so simple config there is silently skipped.
+#
+# Every key this theme needs must be declared here. There is no base-theme
+# fallback: ThemeSettingsProvider::buildThemeSettings() reads
+# system.theme.global plus <theme>.settings only.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true

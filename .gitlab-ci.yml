@@ -1,0 +1,47 @@
+# cspell:ignore autorun srgb
+
+################################################################################
+# GitLab CI for the APEX Studio sub-theme on drupal.org.
+#
+# apex_studio is its own d.o. project with its own pipeline.
+#
+# - `_STYLELINT_EXTRA: --config-basedir` is required: the theme ships a
+#   .stylelintrc.json (core's own contradicts the `@layer apex.*` ladder, print
+#   units and `srgb`), and stylelint cannot resolve its
+#   `stylelint-config-standard` extends without it.
+# - SKIP_TWIG_CS_FIXER stays set: that job needs core/.twig-cs-fixer.php,
+#   which exists only in Drupal 11.5+.
+#
+# Two switches per core variant: `OPT_IN_TEST_*` creates a job, `_AUTORUN_*`
+# runs it; the template defaults `_AUTORUN_` to 'none' except CURRENT.
+################################################################################
+
+include:
+  - project: $_GITLAB_TEMPLATES_REPO
+    ref: $_GITLAB_TEMPLATES_REF
+    file:
+      - '/includes/include.drupalci.main.yml'
+      - '/includes/include.drupalci.variables.yml'
+      - '/includes/include.drupalci.workflows.yml'
+
+variables:
+  OPT_IN_TEST_PREVIOUS_MINOR: 1
+  _AUTORUN_PREVIOUS_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MINOR: 1
+  _AUTORUN_NEXT_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MAJOR: 1
+  _AUTORUN_NEXT_MAJOR: 'all'
+  OPT_IN_TEST_MAX_PHP: 1
+  _AUTORUN_MAX_PHP: 'all'
+  _PHPUNIT_CONCURRENT: '1'
+  SKIP_TWIG_CS_FIXER: '1'
+  # Required; see the header.
+  _STYLELINT_EXTRA: '--config-basedir $CI_PROJECT_DIR/$_WEB_ROOT/core'
+
+  # Failure policy: upstream lint jobs end `allow_failure: true`, so a red job
+  # would still yield a green pipeline. phpcs and phpstan are binding.
+  # stylelint, eslint and cspell are not yet set binding; the theme ships no
+  # JavaScript. Whether drupal.org's phpcs job fails on warnings needs
+  # checking against a real pipeline.
+  _PHPCS_ALLOW_FAILURE: '0'
+  _PHPSTAN_ALLOW_FAILURE: '0'

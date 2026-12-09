@@ -1,0 +1,19 @@
+global:
+  css:
+    theme:
+      css/regions/header.css: {}
+      css/regions/main-menu.css: {}
+      css/regions/footer.css: {}
+      css/regions/footer-menu.css: {}
+      css/pb/highlight-alert.css: {}
+  dependencies:
+    - apex_theme/global
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_studio.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_studio-scheme.css: {}
+  dependencies:
+    - apex_studio/global

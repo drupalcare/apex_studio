@@ -1,0 +1,28 @@
+# cspell dictionary for this theme.
+#
+# Every APEX theme ships to drupal.org as its own project, and the drupal.org
+# cspell job reads `.cspell-project-words.txt` from the project root. A shared
+# file cannot be reached from a sibling package, so each theme carries its own.
+#
+# What belongs here: APEX machine names and real words the dictionary does not
+# know. American English is the house style, so a British spelling is a word to
+# correct, not one to allow. A misspelling never goes in this file.
+analyse
+AUTORUN
+mglaman
+offcanvas
+robotstxt
+selectify
+srgb
+utilikit
+viewsreference
+vvja
+vvjc
+vvjf
+vvjh
+vvjl
+vvjp
+vvjr
+vvjs
+vvjt
+webform

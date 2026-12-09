@@ -1,0 +1,24 @@
+/**
+ * @file
+ * APEX Studio: the footer menu (the nav_footer region), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-fmenu).
+ * Verdicts (CSS-10): SUB; no APEX setting gives the row spacing or the underline.
+ * Scoped by the region class: the block class hx-sc-menu is shared with the
+ * off-canvas menu (CSS-23, CSS-68). At most 0,2,0 (CSS-88).
+ */
+
+@layer apex.subtheme {
+  /* One row from the left, 8px between rows and 32px between links, 20px above and below, a 1px line on top (its color: the scheme file). */
+  .apex-nav-footer .apex-menu__menubar {
+    justify-content: flex-start;
+    gap: var(--apex-px8) var(--apex-px32);
+    padding-block: var(--apex-px20);
+    border-width: 1px 0 0;
+    border-style: solid;
+  }
+
+  .apex-nav-footer .apex-menu__url-title {
+    text-decoration-line: underline;
+  }
+}

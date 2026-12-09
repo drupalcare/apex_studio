@@ -1,0 +1,23 @@
+/**
+ * @file
+ * APEX Studio: the main menu (in the header region), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-menu).
+ * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight or the underline. Colors of the
+ * underline are in css/scheme/apex_studio-scheme.css (CSS-87).
+ */
+
+@layer apex.subtheme {
+  /* 28px between items (two 14px paddings). */
+  .hx-sc-main-menu {
+    --apex-menu-padding-inline: var(--apex-px14);
+  }
+
+  /* Semibold labels and an underline, shown on the current page (mockup 3px; 2px is the nearest token, CSS-36). */
+  .hx-sc-main-menu .apex-menu__link {
+    border-width: 0 0 var(--apex-px2);
+    border-style: solid;
+    font-weight: var(--apex-font-semibold);
+  }
+}

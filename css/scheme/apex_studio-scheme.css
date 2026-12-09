@@ -1,0 +1,29 @@
+/**
+ * @file
+ * APEX Studio: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the region role variables (--r-*) are read here; no color value and no
+ * new color variable (CSS-98). Attached last, as the apex_studio/scheme library.
+ */
+
+/* Main menu underline (css/regions/main-menu.css sets its width): none, and the
+   scheme's accent seed, as the mockup draws it on the current page and on hover,
+   as in the mockup. */
+.hx-sc-main-menu :where(.apex-menu__link) {
+  border-color: transparent;
+}
+
+.hx-sc-main-menu [aria-current="page"],
+.hx-sc-main-menu :where(.apex-menu__link):hover {
+  border-color: transparent transparent var(--apex-scheme-accent);
+}
+
+/* Footer menu: the line above it in the region's border role, as in the mockup. */
+.apex-nav-footer .apex-menu__menubar {
+  border-color: var(--r-border);
+}
+
+/* Footer contact icons: drawn in the region's text color, as the mockup's currentColor. */
+.hx-sc-footer-block-block-studio-footer-visit :where(.pb-icon) svg {
+  color: var(--r-text);
+}
