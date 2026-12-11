@@ -25,4 +25,9 @@
   .hx-sc-site-logo h1 {
     margin: 0;
   }
+
+  /* The name is drawn in the heading font; APEX's site-name list holds display faces only. */
+  .hx-sc-site-logo .site-name {
+    font-family: var(--apex-font-heading, inherit);
+  }
 }

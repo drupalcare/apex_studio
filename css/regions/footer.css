@@ -10,12 +10,12 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: 24px with 16px below, as in the mockup. */
+  /* Column headings: the APEX xl text size (25px at desktop) with 16px below, as in the mockup. */
   .hx-sc-footer-block-block-studio-footer-brand h2,
   .hx-sc-footer-block-block-studio-footer-visit h2,
   .hx-sc-social-links h2 {
     margin: 0 0 var(--apex-px16);
-    font-size: var(--apex-px24);
+    font-size: var(--apex-text-xl);
   }
 
   /* Contact lines: the icon beside its words, as in the mockup (the icon size is the PB field, its smallest). */

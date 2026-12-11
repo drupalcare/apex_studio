@@ -9,11 +9,6 @@
  */
 
 @layer apex.subtheme {
-  /* 28px between items (two 14px paddings). */
-  .hx-sc-main-menu {
-    --apex-menu-padding-inline: var(--apex-px14);
-  }
-
   /* Semibold labels and an underline, shown on the current page (mockup 3px; 2px is the nearest token, CSS-36). */
   .hx-sc-main-menu .apex-menu__link {
     border-width: 0 0 var(--apex-px2);
