@@ -27,3 +27,19 @@
 .hx-sc-footer-block-block-studio-footer-visit :where(.pb-icon) svg {
   color: var(--r-text);
 }
+
+/* "Book a call" in the main menu: the region's button colors, as the mockup's filled button. */
+.hx-sc-main-menu .hx-sc-menu-call {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-main-menu .hx-sc-menu-call:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+/* The footer logo tile: the scheme's light ink, as in the mockup. */
+.hx-sc-footer-logo .apex-branding__logo-svg {
+  background-color: var(--apex-scheme-ink-light);
+}
