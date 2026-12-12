@@ -17,3 +17,14 @@ scheme:
       css/scheme/apex_studio-scheme.css: {}
   dependencies:
     - apex_studio/global
+
+# "Book a call" stays in reach on small screens (signature feature STU-1).
+call_dock:
+  css:
+    component:
+      css/components/call-dock.css: {}
+  js:
+    js/call-dock.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

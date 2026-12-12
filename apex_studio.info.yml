@@ -12,6 +12,7 @@ php: 8.3
 
 libraries:
   - apex_studio/global
+  - apex_studio/call_dock
   - apex_studio/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not

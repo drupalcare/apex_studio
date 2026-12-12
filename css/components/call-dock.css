@@ -1,0 +1,61 @@
+/**
+ * @file
+ * APEX Studio: the "Book a call" dock on small screens, layout and type only.
+ *
+ * Built by js/call-dock.js from the header's "Book a call" link; it exists
+ * only below the main menu's breakpoint and steps aside with the hidden
+ * attribute. Small and in the bottom end corner, so it covers as little as
+ * possible. Colors are not here: the scheme sets them (CSS-87); it must have an
+ * opaque background there. Only APEX variables (no new custom properties).
+ */
+
+@layer apex.subtheme {
+  .apex-studio-call-dock {
+    position: fixed;
+    inset-block-end: var(--apex-px16);
+    inset-inline-end: var(--apex-px16);
+    z-index: var(--apex-z-sticky);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    min-inline-size: calc(var(--apex-px32) + var(--apex-px12));
+    padding-block: var(--apex-px8);
+    padding-inline: var(--apex-px16);
+    transition: transform var(--apex-duration-normal) var(--apex-ease-out);
+    text-decoration: none;
+    box-shadow: var(--apex-shadow-md);
+    font-weight: var(--apex-font-semibold);
+  }
+
+  /* The author display above would otherwise beat the user agent's [hidden]. */
+  .apex-studio-call-dock[hidden] {
+    display: none;
+  }
+
+  .apex-studio-call-dock:focus-visible {
+    outline: var(--apex-focus-ring-width) solid var(--apex-focus-ring-color);
+    outline-offset: var(--apex-focus-ring-offset);
+  }
+
+  /* A short slide up when it appears; APEX sets the duration to 0ms for reduced motion. */
+  @starting-style {
+    .apex-studio-call-dock {
+      transform: translateY(var(--apex-px16));
+    }
+  }
+
+  /* Belt and braces: no slide at all when the visitor asks for less motion. */
+  @media (prefers-reduced-motion: reduce) {
+    .apex-studio-call-dock {
+      transition: none;
+    }
+  }
+
+  /* Windows High Contrast: keep a visible edge on the box. */
+  @media (forced-colors: active) {
+    .apex-studio-call-dock {
+      border: var(--apex-border-thin) solid;
+    }
+  }
+}
