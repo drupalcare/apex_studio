@@ -38,9 +38,31 @@
   .hx-sc-social-links .apex-social__list {
     flex-direction: column;
     align-items: flex-start;
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__label {
     text-decoration-line: underline;
+  }
+
+  /* Footer logo: 72px high on a light tile with 10px around it, 16px above the name, as in the mockup (tile color: css/scheme/apex_studio-scheme.css). */
+  .hx-sc-footer-logo .apex-branding__logo-svg {
+    display: inline-block;
+    margin-block-end: var(--apex-px16);
+    padding: var(--apex-px10);
+  }
+
+  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
+    display: block;
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px24));
+  }
+
+  /* Footer columns 5fr, 4fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr);
+      column-gap: var(--apex-px48);
+    }
   }
 }

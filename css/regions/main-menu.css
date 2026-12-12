@@ -15,4 +15,19 @@
     border-style: solid;
     font-weight: var(--apex-font-semibold);
   }
+
+  /* Main menu: 44px links with a 3px underline and about 20px between them, as in the mockup. */
+  .hx-sc-main-menu .apex-menu__menubar {
+    gap: var(--apex-px20);
+  }
+
+  .hx-sc-main-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    border-block-end-width: calc(var(--apex-px2) + var(--apex-border-thin));
+  }
+
+  /* "Book a call": a filled button with no underline, as in the mockup (colors: css/scheme/apex_studio-scheme.css). */
+  .hx-sc-main-menu .hx-sc-menu-call {
+    border-block-end-width: 0;
+  }
 }
