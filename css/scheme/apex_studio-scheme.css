@@ -1,3 +1,4 @@
+/* cspell:ignore halden */
 /**
  * @file
  * APEX Studio: color declarations of the theme's own CSS (website rule CSS-87).
@@ -60,4 +61,59 @@
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
+}
+
+/* Home page content sections: each band reads the page's own region roles
+   (no new color), as the mockup's .st-g-green, .st-g-teal and .st-g-rust.
+   A band's ground is a role it does not itself replace: the green is the
+   hover button role, the teal the button role, the rust the border role. */
+.hx-sc-features-two-columns-kinetic,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1) {
+  --r-text: var(--r-button-text);
+  --r-heading: var(--r-button-text);
+  --r-link: var(--r-button-text);
+  --r-link-hover: var(--r-button-text);
+  --r-border: var(--r-button-text);
+}
+
+.hx-sc-features-two-columns-kinetic {
+  --r-background: var(--r-button-background-hover);
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1) {
+  --r-background: var(--r-button-background);
+}
+
+.hx-sc-prose-simple-action-band {
+  --r-background: var(--r-border);
+  --r-text: var(--r-button-text);
+  --r-heading: var(--r-button-text);
+  --r-link: var(--r-button-text);
+  --r-link-hover: var(--r-button-text);
+}
+
+.hx-sc-features-two-columns-kinetic,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1),
+.hx-sc-prose-simple-action-band {
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Section headings follow the heading role (Paragraphs Bundles inherits the text color). */
+.hx-sc-band-tabs-folder .pb-content__title,
+.hx-sc-band-slideshow-ledger .pb-content__title,
+.hx-sc-features-two-columns-kinetic .pb-content__title,
+.hx-sc-features-two-columns-layout .pb-content__title,
+.hx-sc-features-grid-layout .pb-content__title,
+.hx-sc-prose-simple-action-band .pb-content__title,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder) .pb-content__title,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__title {
+  color: var(--r-heading);
+}
+
+/* Closing band action link: the scheme's light ink on dark ink, as in the mockup. */
+.hx-sc-prose-simple-action-band .field--name-pb-content-link a {
+  color: var(--apex-scheme-ink-dark);
+  border-color: var(--apex-scheme-ink-light);
+  background-color: var(--apex-scheme-ink-light);
 }

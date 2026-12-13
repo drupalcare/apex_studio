@@ -1,0 +1,205 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: layout of the home page content sections (type, spacing, columns).
+ *
+ * Source: the approved mockup, mockups/view/studio/v001/home.html (inline style,
+ * rules .st-part, .st-head, .st-price, .st-arts, .st-faq, .st-quote, .st-cta and
+ * their @media blocks). Colors are in css/scheme/apex_studio-scheme.css (CSS-87).
+ * In css/pb/ because it overrides Paragraphs Bundles' own styles, which sit outside any cascade layer
+ * (website rule CSS-88 exception); every selector names a Paragraphs Bundles
+ * class. Section classes: hx-sc-<kind>-<pattern>; two sections that share a class
+ * are told apart by their item class (hx-it-content-home-<section>-<item>) or
+ * by the neighbor they sit before.
+ */
+
+/* Section heading size. The Paragraphs Bundles pattern rules read these tokens:
+   apex_patterns/css/pb-sl-base.css:139-148 (h2 reads --apex-text-2xl, other titles --apex-text-xl),
+   pb-sl-two-col.css:35-38 (--apex-text-xl) and pb-sl-two-col--kinetic.css:1-9 (--apex-display-xl).
+   Setting the tokens on the section beats all three without a stronger selector.
+   Mockup h2: clamp(2rem, 1.5rem + 2vw, 3.25rem); the case study heading is 1.625rem. */
+.hx-sc-band-slideshow-ledger,
+.hx-sc-features-two-columns-layout,
+.hx-sc-features-grid-layout,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) {
+  --apex-text-xl: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --apex-text-2xl: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+}
+
+/* Section headings that sit directly in .pb-content__full (the ledger and the two heading sections)
+   are reached only by apex_theme css/typography/apex-typography-base.css:166-167,
+   h2 { font-size: var(--apex-h2-font-size) }. The variable is set on the section, so it wins by inheritance
+   over the value declared at apex-typography-base.css:85. Mockup h2: home.html line 127. */
+.hx-sc-band-slideshow-ledger,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) {
+  --apex-h2-font-size: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+}
+
+.hx-sc-features-two-columns-kinetic {
+  --apex-text-xl: 1.625rem;
+  --apex-text-2xl: 1.625rem;
+  --apex-display-xl: 1.625rem;
+}
+
+/* Section padding: mockup .st-part > .pb-ui-inner. The side gutter belongs to the region (CSS-84, CSS-85). */
+.hx-sc-features-two-columns-kinetic > .pb-ui-inner,
+.hx-sc-band-slideshow-ledger > .pb-ui-inner,
+.hx-sc-features-grid-layout > .pb-ui-inner,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) > .pb-ui-inner,
+.hx-sc-prose-simple-action-band > .pb-ui-inner {
+  padding-block: clamp(3.5rem, 2rem + 5vw, 6rem);
+  padding-inline: 0;
+}
+
+/* The quote band: mockup .st-quote has no vertical padding, the drawing fills it. */
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1) > .pb-ui-inner {
+  padding-block: 0;
+  padding-inline: 0;
+}
+
+/* "Three ways to work with us": the heading section and the tabs are one band in the mockup. */
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder) > .pb-ui-inner,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) > .pb-ui-inner {
+  padding-block: clamp(3.5rem, 2rem + 5vw, 6rem) 0;
+  padding-inline: 0;
+}
+
+.hx-sc-band-tabs-folder > .pb-ui-inner {
+  padding-block: 2rem clamp(3.5rem, 2rem + 5vw, 6rem);
+  padding-inline: 0;
+}
+
+.hx-sc-band-grid > .pb-ui-inner {
+  padding-block: 2rem clamp(3.5rem, 2rem + 5vw, 6rem);
+  padding-inline: 0;
+}
+
+/* Section headings: mockup h2 margin 0 0 2rem, line height 1.08, balanced lines. */
+.hx-sc-features-two-columns-kinetic .pb-content__title,
+.hx-sc-band-slideshow-ledger .pb-content__title,
+.hx-sc-features-grid-layout .pb-content__title,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) .pb-content__title,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder) .pb-content__title,
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__title {
+  margin: 0 0 2rem;
+  text-wrap: balance;
+  line-height: 1.08;
+}
+
+.hx-sc-prose-simple-action-band .pb-content__title {
+  margin: 0;
+  text-wrap: balance;
+  line-height: 1.08;
+}
+
+/* The drawings fill their column. */
+:is(.hx-sc-band-tabs-folder, .hx-sc-features-two-columns-layout, .hx-sc-features-grid-layout) .pb-svg svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1) .pb-col-left svg {
+  height: 100%;
+}
+
+/* Services tabs: the drawing beside its price (mockup, from 48rem). */
+.hx-sc-band-tabs-folder .pb-tabs__panel {
+  --apex-text-xl: 2rem;
+  --apex-text-2xl: 2rem;
+}
+
+.hx-sc-band-tabs-folder.paragraphs-bundles .pb-tabs__panel .pb-content__title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+}
+
+@media (min-width: 48rem) {
+  .hx-sc-band-tabs-folder.pb-pattern--tabs-folder .pb-tabs__panels > .pb-tabs__panel[aria-hidden="false"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    align-items: center;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .hx-sc-band-tabs-folder.pb-pattern--tabs-folder .pb-simple__inner {
+    padding-block-start: 1rem;
+  }
+}
+
+/* Questions and quote beside a drawing. */
+@media (min-width: 62rem) {
+  .hx-sc-features-two-columns-layout .pb-col-right {
+    align-self: center;
+  }
+
+  .hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) .pb-col-left .pb-layout-col__content {
+    padding-inline-end: 2rem;
+  }
+}
+
+/* Articles: three cards from 48rem, one on phones (mockup .st-arts). */
+/* Beats pb-sl-base.css:139 (0,3,0) and its h2 variant at :146 (0,3,1). */
+.hx-sc-features-grid-layout.paragraphs-bundles.pb-grid .pb-grid__wrapper .pb-content__title {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.625rem;
+}
+
+.hx-sc-features-grid-layout.pb-grid .pb-grid__wrapper {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 48rem) {
+  .hx-sc-features-grid-layout.pb-grid .pb-grid__wrapper {
+    gap: 1.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Closing band: a square, larger action link (mockup .st-cta). The heading keeps the pattern's own size:
+   the mockup h2 measures 32px at 1440 (pb-pattern-simple-action-band.css:25, clamp max 2rem).
+   The link rule adds the section class to the selector it beats, pb-pattern-simple-action-band.css:52-64 (0,5,1). */
+.hx-sc-prose-simple-action-band.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band .field--name-pb-content-link a {
+  padding: 0.85rem 2rem;
+  border: 2px solid;
+  border-radius: 0;
+  font-size: 1.125rem;
+}
+
+/* Ledger step labels: mockup 1rem, full opacity. Beats pb-pattern-slideshow-ledger.css:165-174 (0,5,0). */
+.hx-sc-band-slideshow-ledger.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger .pb-slideshow__slide-inner > .pb-slideshow__title {
+  opacity: 1;
+  font-size: 1rem;
+}
+
+/* Hinge doors: mockup front padding and 1.625rem titles. Beats pb-pattern-3d-flip-box-hinge.css:31 and :81-91 (0,5,0). */
+.hx-sc-band-grid .paragraphs-bundles.pb-3d-flip-box.pb-pattern--3d-flip-box-hinge .pb-3d-flip-box__inner .pb-3d-flip-box__front {
+  align-content: center;
+  padding: 1.5rem 1.5rem 3.5rem;
+}
+
+.hx-sc-band-grid .paragraphs-bundles.pb-3d-flip-box.pb-pattern--3d-flip-box-hinge .pb-3d-flip-box__front .pb-content__title {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.625rem;
+}
+
+@media (max-width: 47.99rem) {
+  .hx-sc-band-grid .paragraphs-bundles.pb-3d-flip-box.pb-pattern--3d-flip-box-hinge .pb-3d-flip-box__inner .pb-3d-flip-box__front {
+    padding: 1rem 1rem 3.75rem;
+  }
+}
+
+/*
+ * Closing band title: 32px at 1440 and 23px at 390 (mockup, measured by the lead 2026-12-12). Only the
+ * base rule reaches it (apex_theme css/typography/apex-typography-base.css:166-167), proved by disabling
+ * stylesheets one at a time, so the section sets the variable that rule reads.
+ */
+.hx-sc-prose-simple-action-band {
+  --apex-h2-font-size: clamp(1.4375rem, 1.229rem + 0.857vw, 2rem);
+}
