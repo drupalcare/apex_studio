@@ -1,6 +1,6 @@
 name: 'APEX Studio'
 type: theme
-description: 'Sub-theme of APEX Theme for small businesses and consultancies.'
+description: 'Sub-theme of APEX Theme for small businesses and consultancies. <a href="https://docs.flashwebcenter.com/apex-studio">Documentation</a>, <a href="https://studio.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

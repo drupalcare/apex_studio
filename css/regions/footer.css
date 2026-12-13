@@ -10,12 +10,47 @@
  */
 
 @layer apex.subtheme {
+  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
+  /* Footer box: 64px above and 48px below the columns, no padding inside a column (mockup .st-foot: padding-block 4rem 3rem). */
+  .apex-footer .apex-footer__inner {
+    padding-block: calc(var(--apex-px48) + var(--apex-px16)) var(--apex-px48);
+  }
+
+  .apex-footer .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  /* Copyright bar: 20px above and below, 16px text, text and credit wrap as whole pieces 8px / 32px apart (mockup .st-copy and its flex row). */
+  .apex-copyright .apex-container__inner {
+    padding-block: var(--apex-px20);
+  }
+
+  .apex-copyright .apex-copyright-block {
+    font-size: var(--apex-px16);
+  }
+
+  .apex-copyright .apex-copyright-block__primary {
+    flex-wrap: wrap;
+    gap: var(--apex-px8) var(--apex-px32);
+  }
+
+  .apex-copyright .apex-copyright-block__primary-left {
+    flex: 0 1 auto;
+  }
+
   /* Column headings: 24px (1.5rem, as in the mockup) with 16px below. */
   .hx-sc-footer-block-block-studio-footer-brand h2,
   .hx-sc-footer-block-block-studio-footer-visit h2,
   .hx-sc-social-links h2 {
     margin: 0 0 var(--apex-px16);
     font-size: var(--apex-px24);
+    line-height: 1.1;
   }
 
   /* The brand text holds to 40 characters a line, as in the mockup (it measured 540px wide against 358px). */
@@ -43,24 +78,43 @@
   .hx-sc-social-links .apex-social__list {
     flex-direction: column;
     align-items: flex-start;
+    gap: var(--apex-border-thin);
+    padding: 0;
+  }
+
+  /* Each link 42px high (6px above and below the 30px line), a 28px icon and .7em before the 18px label, no padding, as in the mockup (.st-foot li a: min-height 2.6rem, gap .7rem). */
+  .hx-sc-social-links .apex-social__link {
+    gap: 0.7em;
+    padding-block: var(--apex-px6);
     padding-inline: 0;
   }
 
+  .hx-sc-social-links .apex-social__link svg {
+    inline-size: calc(var(--apex-px24) + var(--apex-px4));
+    block-size: calc(var(--apex-px24) + var(--apex-px4));
+  }
+
   .hx-sc-social-links .apex-social__label {
+    font-size: inherit;
     text-decoration-line: underline;
   }
 
-  /* Footer logo: 72px high on a light tile with 10px around it, 16px above the name, as in the mockup (tile color: css/scheme/apex_studio-scheme.css). */
+  /* Footer logo: a 72px light tile (10px around a 52px logo), 24px above the name, as in the mockup (the logo: a 72px image box with .6rem padding, 1rem margin and the line gap under an inline image). The link is a block so no empty text line is added under the tile (tile color: css/scheme/apex_studio-scheme.css). */
+  .hx-sc-footer-logo .site-logo {
+    display: block;
+  }
+
   .hx-sc-footer-logo .apex-branding__logo-svg {
-    display: inline-block;
-    margin-block-end: var(--apex-px16);
+    display: block;
+    inline-size: fit-content;
+    margin-block-end: var(--apex-px24);
     padding: var(--apex-px10);
   }
 
   .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
     display: block;
     inline-size: auto;
-    block-size: calc(var(--apex-px48) + var(--apex-px24));
+    block-size: calc(var(--apex-px48) + var(--apex-px4));
   }
 
   /* Footer columns 5fr, 4fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
@@ -75,6 +129,26 @@
   @media (max-width: 61.99rem) {
     .hx-sc-footer-block-block-studio-footer-brand p {
       max-inline-size: 70ch;
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }

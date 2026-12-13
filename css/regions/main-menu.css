@@ -16,6 +16,13 @@
     font-weight: var(--apex-font-semibold);
   }
 
+  /* Icons 21px (1.2em at 18px) with 7px before the label, as in the mockup. Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
+  .hx-sc-main-menu .apex-menu__icon {
+    inline-size: 1.2em;
+    block-size: 1.2em;
+    margin-inline-end: calc(var(--apex-px6) + var(--apex-border-thin));
+  }
+
   /* Main menu: 44px links with a 3px underline, as in the mockup (gap: see the 1200px block below). */
   .hx-sc-main-menu .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
@@ -31,7 +38,7 @@
   /* Links with no padding, 44px high, 1.6vw apart (23px at 1440), as in the mockup (it measured 12px and 8px padding, 53px high).
      Set only from the 1200px fold; the phone menu keeps APEX's padding (not measured). The variables are scoped to .apex-menu (apex_menu/css/base/apex-menu-variables.css:30-49). */
   @media (min-width: 75rem) {
-    .hx-sc-main-menu .apex-menu {
+    .hx-sc-main-menu.apex-menu {
       --apex-menu-padding-block: 0;
       --apex-menu-padding-inline: 0;
     }
@@ -42,6 +49,7 @@
 
     .hx-sc-main-menu .apex-menu__link {
       align-items: center;
+      box-sizing: border-box;
     }
   }
 

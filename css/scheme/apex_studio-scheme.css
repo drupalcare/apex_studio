@@ -117,3 +117,35 @@
   border-color: var(--apex-scheme-ink-light);
   background-color: var(--apex-scheme-ink-light);
 }
+
+/* Home page grounds, the mockup's own values (home.html lines 53-54): the tint
+   #e6efeb on pricing, the features line and the articles, with the heading
+   sections above the first two; the paper #f9f9f9 on the steps and the
+   questions. The teal quote band's line is #7fb0ae (home.html line 50).
+   Named once on each section; the text and heading roles are unchanged. */
+.hx-sc-band-tabs-folder,
+.hx-sc-band-grid,
+.hx-sc-features-grid-layout,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid) {
+  --apex-studio-ground: #e6efeb;
+}
+
+.hx-sc-band-slideshow-ledger,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) {
+  --apex-studio-ground: #f9f9f9;
+}
+
+.hx-sc-band-tabs-folder,
+.hx-sc-band-grid,
+.hx-sc-features-grid-layout,
+.hx-sc-prose-simple:has(+ .hx-sc-band-tabs-folder),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+.hx-sc-band-slideshow-ledger,
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) {
+  background-color: var(--apex-studio-ground);
+}
+
+.hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-halden-i1) {
+  --r-border: #7fb0ae;
+}

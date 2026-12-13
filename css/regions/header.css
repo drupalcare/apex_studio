@@ -26,9 +26,14 @@
     margin: 0;
   }
 
-  /* The name is drawn in the heading font; APEX's site-name list holds display faces only. */
+  /* The name is drawn bold (700, as in the mockup) in the heading font; APEX's site-name list holds display faces only. */
   .hx-sc-site-logo .site-name {
     font-family: var(--apex-font-heading, inherit);
+    font-weight: var(--apex-font-bold);
+  }
+
+  .hx-sc-site-logo .site-name-link {
+    font-weight: inherit;
   }
 
   /* The bar is 84px high, as in the mockup. */

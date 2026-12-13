@@ -203,3 +203,26 @@
 .hx-sc-prose-simple-action-band {
   --apex-h2-font-size: clamp(1.4375rem, 1.229rem + 0.857vw, 2rem);
 }
+
+/* Footer brand text: no paragraph margins (the heading's 16px is the only space) and 1.55 line height, as in the mockup (.st-foot p). Outside any layer because Paragraphs Bundles sets paragraph margins outside the layers. */
+.hx-sc-footer-block-block-studio-footer-brand .field p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Footer contact lines: 21px icons (1.2em at 18px), 9px before the words, 1.55 line height, as in the mockup (.st-line). Fixed sizes because each icon paragraph sets its own 1rem icon size outside the layers. */
+.hx-sc-footer-block-block-studio-footer-visit .pb-icon .pb-content__full {
+  gap: calc(var(--apex-px8) + var(--apex-border-thin));
+}
+
+.hx-sc-footer-block-block-studio-footer-visit .pb-icon .icon-wrapper span,
+.hx-sc-footer-block-block-studio-footer-visit .pb-icon .pb-svg,
+.hx-sc-footer-block-block-studio-footer-visit .pb-icon .pb-svg svg {
+  inline-size: 1.3125rem;
+  block-size: 1.3125rem;
+  font-size: 1.3125rem;
+}
+
+.hx-sc-footer-block-block-studio-footer-visit .field p {
+  line-height: 1.55;
+}

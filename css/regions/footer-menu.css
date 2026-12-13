@@ -10,10 +10,16 @@
  */
 
 @layer apex.subtheme {
+  /* The region's own padding goes; the row carries 20px above and below, under the 1px line (mockup .st-fmenu: padding-block 1.25rem, 81px in all). */
+  .apex-nav-footer .apex-container__inner {
+    padding-block: 0;
+  }
+
   /* One row from the left, 8px between rows and 32px between links, a 1px line on top (its color: the scheme file). */
   .apex-nav-footer .apex-menu__menubar {
     justify-content: flex-start;
     gap: var(--apex-px8) var(--apex-px32);
+    padding-block: var(--apex-px20);
     border-width: 1px 0 0;
     border-style: solid;
   }
@@ -31,5 +37,12 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
     font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
+  }
+
+  /* Icons 1.2em (21px at 18px) with 8px before the label, as in the mockup (.st-fmenu a: gap .5rem). Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
+  .apex-nav-footer .apex-menu__icon {
+    inline-size: 1.2em;
+    block-size: 1.2em;
+    margin-inline-end: var(--apex-px8);
   }
 }
