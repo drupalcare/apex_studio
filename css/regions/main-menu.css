@@ -16,11 +16,7 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Main menu: 44px links with a 3px underline and about 20px between them, as in the mockup. */
-  .hx-sc-main-menu .apex-menu__menubar {
-    gap: var(--apex-px20);
-  }
-
+  /* Main menu: 44px links with a 3px underline, as in the mockup (gap: see the 1200px block below). */
   .hx-sc-main-menu .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     border-block-end-width: calc(var(--apex-px2) + var(--apex-border-thin));
@@ -28,6 +24,56 @@
 
   /* "Book a call": a filled button with no underline, as in the mockup (colors: css/scheme/apex_studio-scheme.css). */
   .hx-sc-main-menu .hx-sc-menu-call {
+    padding-inline: calc(var(--apex-px16) * 1.2);
     border-block-end-width: 0;
+  }
+
+  /* Links with no padding, 44px high, 1.6vw apart (23px at 1440), as in the mockup (it measured 12px and 8px padding, 53px high).
+     Set only from the 1200px fold; the phone menu keeps APEX's padding (not measured). The variables are scoped to .apex-menu (apex_menu/css/base/apex-menu-variables.css:30-49). */
+  @media (min-width: 75rem) {
+    .hx-sc-main-menu .apex-menu {
+      --apex-menu-padding-block: 0;
+      --apex-menu-padding-inline: 0;
+    }
+
+    .hx-sc-main-menu .apex-menu__menubar {
+      gap: clamp(var(--apex-px16), 1.6vw, calc(var(--apex-px16) * 1.75));
+    }
+
+    .hx-sc-main-menu .apex-menu__link {
+      align-items: center;
+    }
+  }
+
+  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (95px
+   * "Menu"); the open list drops under the header at full width. APEX puts the whole
+   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
+   * (apex_theme css/base/apex-svg-toggle.css:21). */
+  @media (max-width: 74.9988rem) {
+    .apex-header__inner {
+      position: relative;
+      z-index: var(--apex-z-dropdown);
+    }
+
+    .apex-header__inner > .hx-sc-main-menu {
+      position: static;
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__inner {
+      position: static;
+    }
+
+    .hx-sc-main-menu .apex-menu__mobile,
+    .hx-sc-main-menu .mobile-menubar-toggler-button {
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__responsive {
+      position: absolute;
+      inset-block-start: 100%;
+      inset-inline: 0;
+      z-index: var(--apex-menu-z-base);
+    }
   }
 }

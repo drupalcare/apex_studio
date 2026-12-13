@@ -54,3 +54,10 @@
 .hx-sc-footer-logo .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
+
+/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
+@media (max-width: 74.9988rem) {
+  .hx-sc-main-menu .apex-menu__responsive {
+    background-color: var(--r-background);
+  }
+}

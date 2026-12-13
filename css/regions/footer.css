@@ -10,12 +10,17 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the APEX xl text size (25px at desktop) with 16px below, as in the mockup. */
+  /* Column headings: 24px (1.5rem, as in the mockup) with 16px below. */
   .hx-sc-footer-block-block-studio-footer-brand h2,
   .hx-sc-footer-block-block-studio-footer-visit h2,
   .hx-sc-social-links h2 {
     margin: 0 0 var(--apex-px16);
-    font-size: var(--apex-text-xl);
+    font-size: var(--apex-px24);
+  }
+
+  /* The brand text holds to 40 characters a line, as in the mockup (it measured 540px wide against 358px). */
+  .hx-sc-footer-block-block-studio-footer-brand p {
+    max-inline-size: 40ch;
   }
 
   /* Contact lines: the icon beside its words, as in the mockup (the icon size is the PB field, its smallest). */
@@ -63,6 +68,13 @@
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr);
       column-gap: var(--apex-px48);
+    }
+  }
+
+  /* Below the 992px footer breakpoint the brand text runs to 70 characters, as in the mockup. */
+  @media (max-width: 61.99rem) {
+    .hx-sc-footer-block-block-studio-footer-brand p {
+      max-inline-size: 70ch;
     }
   }
 }

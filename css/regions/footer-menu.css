@@ -18,7 +18,18 @@
     border-style: solid;
   }
 
-  .apex-nav-footer .apex-menu__url-title {
+  /* Links with no padding, 40px rows, underlined, regular weight, as in the mockup (it measured 12px and 8px padding, 50px rows,
+     no underline, Home at 700). The variables are scoped to .apex-menu (apex_menu/css/base/apex-menu-variables.css:30-49).
+     The old rule named .apex-menu__url-title, which the menu templates do not output, so it matched nothing. */
+  .apex-nav-footer .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
+  .apex-nav-footer .apex-menu__link {
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
   }
 }
