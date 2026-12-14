@@ -1,0 +1,24 @@
+/**
+ * @file
+ * APEX Studio: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/studio/v001: the article head (`.st-lead h1`) and the system pages' `.sys h1.sys__title`
+ * (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
+ * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-base.css at 0,3,0), so a
+ * layered rule loses (measured 2026-12-13). Each selector names `.paragraphs-bundles` and the pattern's class (CSS-88
+ * exception for css/pb/).
+ */
+
+/* Article heads (Lead pattern in the left column): mockup `.st-lead h1.pb-content__title`, 2.5rem to 4.25rem with 1.5rem
+   under it. The pattern sets its own size from the column width (paragraphs_bundles simple-lead, 0,4,0) and apex_patterns
+   css/pb-sl-two-col.css the column title (0,5,0). */
+.paragraphs-bundles.pb-sl-two-col .paragraphs-bundles.pb-pattern--simple-lead .pb-simple__inner h1.pb-content__title {
+  margin-block-end: 1.5rem;
+  font-size: clamp(2.5rem, 1.8rem + 3vw, 4.25rem);
+}
+
+/* The system pages (page not found, site map). */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  line-height: 1.1;
+}

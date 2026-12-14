@@ -10,6 +10,7 @@ global:
       css/regions/breadcrumb.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/sections.css: {}
+      css/pb/page-title.css: {}
   dependencies:
     - apex_theme/global
 
