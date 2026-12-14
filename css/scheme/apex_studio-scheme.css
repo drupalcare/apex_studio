@@ -52,7 +52,7 @@
 }
 
 /* The footer logo tile: the scheme's light ink, as in the mockup. */
-.hx-sc-footer-logo .apex-branding__logo-svg {
+.hx-sc-site-logo-footer .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
 

@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * APEX Studio page: the breadcrumb above the hero on inner pages, as in the mockup.
+ *
+ * Extends apex_theme's page.html.twig, the pattern of apex_government's page
+ * template, and overrides two blocks. Source: the approved mockups
+ * (hatchout_eggs/mockups/sites/s/studio/_work, 7 inner pages draw the
+ * breadcrumb band first, then the hero). apex_theme prints the hero before
+ * the breadcrumb and has no setting for this order
+ * (style__breadcrumb_before_title_on swaps only breadcrumb and title).
+ * - slot_hero: printed in its own place only when the page has no
+ *   breadcrumb (the front page), so the home page keeps the parent's order.
+ * - slot_title_breadcrumb: the parent's title and breadcrumb, then the hero
+ *   when the page has both.
+ */
+#}
+{% extends '@apex_theme/layout/page.html.twig' %}
+
+{% block slot_hero %}
+  {% if not page.breadcrumb %}
+    {{ parent() }}
+  {% endif %}
+{% endblock %}
+
+{% block slot_title_breadcrumb %}
+  {{ parent() }}
+  {% if page.breadcrumb and page.hero %}
+    {{ include('@apex_theme/partials/_hero.html.twig') }}
+  {% endif %}
+{% endblock %}

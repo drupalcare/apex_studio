@@ -64,6 +64,12 @@
       --apex-menu-padding-block: 0;
     }
 
+    /* Below the fold no APEX rule reads that variable on the link (measured 15px at 390, the body size), so the link
+     * reads it here. */
+    .hx-sc-main-menu .apex-menu__link {
+      font-size: var(--apex-menu-font-size);
+    }
+
     /* 44px rows, as in the mockup. */
     .hx-sc-main-menu .apex-menu__responsive .apex-menu__link {
       min-block-size: calc(var(--apex-px48) - var(--apex-px4));

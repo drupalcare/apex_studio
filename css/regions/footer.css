@@ -100,18 +100,18 @@
   }
 
   /* Footer logo: a 72px light tile (10px around a 52px logo), 24px above the name, as in the mockup (the logo: a 72px image box with .6rem padding, 1rem margin and the line gap under an inline image). The link is a block so no empty text line is added under the tile (tile color: css/scheme/apex_studio-scheme.css). */
-  .hx-sc-footer-logo .site-logo {
+  .hx-sc-site-logo-footer .site-logo {
     display: block;
   }
 
-  .hx-sc-footer-logo .apex-branding__logo-svg {
+  .hx-sc-site-logo-footer .apex-branding__logo-svg {
     display: block;
     inline-size: fit-content;
     margin-block-end: var(--apex-px24);
     padding: var(--apex-px10);
   }
 
-  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
+  .hx-sc-site-logo-footer .apex-branding__logo-svg > :where(svg) {
     display: block;
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px4));
