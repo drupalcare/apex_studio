@@ -22,7 +22,6 @@
 
 .view-apex-search .views-exposed-form .form-item-keys {
   display: flex;
-  float: none;
   flex: 1 1 auto;
   flex-direction: column;
   gap: 4px;
