@@ -543,3 +543,35 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     color: var(--r-heading);
   }
 }
+
+/* Round 41b, phone */
+@media (max-width: 47.9375rem) {
+  body:not(.path-admin) .apex-page .apex-hero.apex-hero:has(.hx-sc-hero-keyline),
+  body:not(.path-admin) .apex-page .apex-hero.apex-hero:has(.hx-sc-hero-keyline) > .apex-container__inner {
+    --pb-pattern-surface: var(--apex-scheme-primary);
+    --r-background: var(--apex-scheme-primary);
+    --r-text: var(--apex-scheme-ink-light);
+    --r-heading: var(--apex-scheme-ink-light);
+    --r-link: var(--apex-scheme-ink-light);
+    --r-border: #7fb0ae;
+
+    color: var(--apex-scheme-ink-light);
+    background-color: var(--apex-scheme-primary);
+  }
+}
+
+/* Round 41c, inner-page hero from tablet up */
+@media (min-width: 48rem) {
+  body:not(.path-admin) .apex-page .apex-hero.apex-hero:has(.hx-sc-hero-keyline),
+  body:not(.path-admin) .apex-page .apex-hero.apex-hero:has(.hx-sc-hero-keyline) > .apex-container__inner {
+    --pb-pattern-surface: var(--apex-scheme-primary);
+    --r-background: var(--apex-scheme-primary);
+    --r-text: var(--apex-scheme-ink-light);
+    --r-heading: var(--apex-scheme-ink-light);
+    --r-link: var(--apex-scheme-ink-light);
+    --r-border: #7fb0ae;
+
+    color: var(--apex-scheme-ink-light);
+    background-color: var(--apex-scheme-primary);
+  }
+}
