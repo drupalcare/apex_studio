@@ -1752,3 +1752,211 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     padding-block-start: 0.8rem;
   }
 }
+
+/* Round 39, phone */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-sc-band-grid.hx-sc-band-grid:has(.pb-3d-flip-box) .pb-grid__wrapper.pb-grid__wrapper.col-4 {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+  }
+
+  .apex-page .apex-main .hx-sc-band-grid.hx-sc-band-grid:has(.pb-3d-flip-box) .pb-grid__wrapper.pb-grid__wrapper.col-4 .pb-3d-flip-box__scene {
+    max-block-size: 370px;
+  }
+
+  .apex-page .apex-main .hx-sc-band-grid.hx-sc-band-grid:has(.pb-3d-flip-box) .pb-grid__wrapper.pb-grid__wrapper.col-5 .pb-3d-flip-box__scene {
+    max-block-size: 360px;
+  }
+
+  .apex-page .apex-main .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .field--name-pb-content-body > p:first-child {
+    margin-block-start: 0;
+  }
+
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+    padding-block-end: 0;
+  }
+
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid > .pb-ui-inner {
+    padding-block-start: 0;
+  }
+}
+
+/* Round 39b, phone */
+@media (max-width: 47.9375rem) {
+  .apex-page .hx-sc-hero-block-hero-home .pb-two-columns.pb-two-columns {
+    gap: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left.pb-col-left {
+    flex-direction: column;
+    gap: 1.5rem;
+    inline-size: calc(100% + 2 * var(--apex-region-padding-inline, 1.25rem));
+    margin-inline: calc(-1 * var(--apex-region-padding-inline, 1.25rem));
+    padding-block: 1.5rem 2.5rem;
+    padding-inline: var(--apex-region-padding-inline, 1.25rem);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left .pb-layout-col__content {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left .pb-simple__inner.pb-simple__inner {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 2.5rem;
+    line-height: 1.02;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right.pb-col-right {
+    inline-size: calc(100% + 2 * var(--apex-region-padding-inline, 1.25rem));
+    margin-inline: calc(-1 * var(--apex-region-padding-inline, 1.25rem));
+    padding-block: 1.75rem 0;
+    padding-inline: var(--apex-region-padding-inline, 1.25rem);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .pb-simple__inner.pb-simple__inner {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .pb-content__full {
+    gap: 1.25rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .pb-content__full .field--name-pb-content-body {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right h2 {
+    font-size: 1.75rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p:first-child {
+    margin: 0;
+    font-size: 1.25rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p:has(> a) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0 0 0.75rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a {
+    display: inline-flex;
+    flex: 1 1 100%;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 3rem;
+    padding: 0.5rem 1.4rem;
+    text-decoration: none;
+    border: 2px solid;
+    font-size: 1.125rem;
+    font-weight: 650;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li {
+    margin: 0;
+    padding-block: 0.8rem;
+    border-block-start: 1px solid;
+    font-size: 1.125rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li strong {
+    display: block;
+  }
+}
+
+/* Round 39c, home hero at desktop */
+@media (min-width: 62rem) {
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left.pb-col-left {
+    gap: 1.5rem;
+    inline-size: calc(100% + var(--apex-region-padding-inline, 3rem) + 1rem);
+    margin-inline-start: calc(-1 * var(--apex-region-padding-inline, 3rem));
+    padding-block: 2.5rem 3rem;
+    padding-inline: var(--apex-region-padding-inline, 3rem) 1rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left .pb-layout-col__content {
+    gap: 1.5rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left .pb-simple__inner.pb-simple__inner {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left h1 {
+    margin: 0;
+    padding: 0;
+    font-size: clamp(2.75rem, 5vw, 4.5rem);
+    line-height: 1.02;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .pb-simple__inner.pb-simple__inner {
+    padding-block: 3rem 2rem;
+    padding-inline: 2rem 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .pb-content__full .field--name-pb-content-body {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p {
+    margin: 0;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p:has(> a) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 2.75rem;
+    padding: 0.4rem 1.25rem;
+    text-decoration: none;
+    border: 2px solid;
+    font-weight: 650;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li {
+    margin: 0;
+    padding-block: 0.8rem;
+    border-block-start: 1px solid;
+    font-size: 0.9375rem;
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li strong {
+    display: block;
+  }
+}

@@ -479,3 +479,67 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 .apex-page .apex-main .hx-pg-listing-our-work .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__panel h3.pb-content__title > .field--name-pb-content-title {
   color: var(--r-text);
 }
+
+/* Round 39b, phone */
+@media (max-width: 47.9375rem) {
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left.pb-col-left {
+    color: var(--apex-scheme-ink-light);
+    background-color: var(--apex-scheme-primary);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left h1 {
+    color: var(--apex-scheme-ink-light);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a:first-child {
+    color: var(--r-button-text);
+    border-color: var(--r-button-background);
+    background-color: var(--r-button-background);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a:last-child {
+    color: var(--r-link);
+    border-color: var(--r-link);
+    background-color: var(--r-background);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li {
+    border-color: var(--r-border);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li strong {
+    color: var(--r-heading);
+  }
+}
+
+/* Round 39c, home hero at desktop */
+@media (min-width: 62rem) {
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left.pb-col-left {
+    color: var(--apex-scheme-ink-light);
+    background-color: var(--apex-scheme-primary);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-left h1 {
+    color: var(--apex-scheme-ink-light);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a:first-child {
+    color: var(--r-button-text);
+    border-color: var(--r-button-background);
+    background-color: var(--r-button-background);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body p > a:last-child {
+    color: var(--r-link);
+    border-color: var(--r-link);
+    background-color: var(--r-background);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li {
+    border-color: var(--r-border);
+  }
+
+  .apex-page .hx-sc-hero-block-hero-home .pb-col-right .field--name-pb-content-body li strong {
+    color: var(--r-heading);
+  }
+}

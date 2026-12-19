@@ -4,8 +4,9 @@
  *
  * Built by js/call-dock.js from the header's "Book a call" link; it exists
  * only below the main menu's breakpoint and steps aside with the hidden
- * attribute. Small and in the bottom end corner, so it covers as little as
- * possible. Colors are not here: the scheme sets them (CSS-87); it must have an
+ * attribute. Small and in the bottom start corner, so it covers as little as
+ * possible and stays clear of APEX's back-to-top button (bottom end); the
+ * script also hides it whenever text or a control reaches its place. Colors are not here: the scheme sets them (CSS-87); it must have an
  * opaque background there. Only APEX variables (no new custom properties).
  */
 
@@ -13,7 +14,7 @@
   .apex-studio-call-dock {
     position: fixed;
     inset-block-end: var(--apex-px16);
-    inset-inline-end: var(--apex-px16);
+    inset-inline-start: var(--apex-px16);
     z-index: var(--apex-z-sticky);
     display: inline-flex;
     align-items: center;

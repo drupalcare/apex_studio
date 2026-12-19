@@ -6,8 +6,10 @@
  * sits inside the collapsed menu. This behavior copies that link's words and
  * address into one small fixed link at the bottom of the screen. The copy
  * steps aside (the hidden attribute) while:
- * - a link to the same address inside <main> is on screen, or the header
- *   link itself is on screen (the open menu);
+ * - any other link to the same page is on screen, in any region (hero,
+ *   main, footer), or the header link itself is on screen (the open menu);
+ * - text or a control would sit under it, or within GAP pixels of it (owner
+ *   rule: a button never sits on or touches text);
  * - the focused element would sit under it (WCAG 2.4.11).
  * While it is shown, html gets scroll-padding-block-end equal to the space it
  * takes, so content scrolled into view by focus is not hidden behind it.
@@ -31,6 +33,21 @@
    * @type {string}
    */
   const DOCK_CLASS = 'apex-studio-call-dock';
+
+  /**
+   * The clear space kept around the dock, in pixels.
+   *
+   * @type {number}
+   */
+  const GAP = 8;
+
+  /**
+   * Elements that count as a control when they reach the dock's place.
+   *
+   * @type {string}
+   */
+  const CONTROLS =
+    'a[href], button, input, select, textarea, summary, label, [role="button"]';
 
   /**
    * Reads the collapse breakpoint that applies to the hook link.
@@ -71,6 +88,34 @@
   }
 
   /**
+   * Whether an element's own text or the control around it reaches an area.
+   *
+   * @param {Element} element
+   *   The top element at one point of the area.
+   * @param {DOMRect} area
+   *   The dock's place, grown by GAP.
+   *
+   * @return {boolean}
+   *   TRUE when a text line or a control overlaps the area.
+   */
+  function reachesArea(element, area) {
+    const control = element.closest(CONTROLS);
+    if (control && overlaps(control.getBoundingClientRect(), area)) {
+      return true;
+    }
+    const range = document.createRange();
+    return Array.from(element.childNodes).some((node) => {
+      if (node.nodeType !== Node.TEXT_NODE || !node.textContent.trim()) {
+        return false;
+      }
+      range.selectNodeContents(node);
+      return Array.from(range.getClientRects()).some((rect) =>
+        overlaps(rect, area),
+      );
+    });
+  }
+
+  /**
    * Builds the dock for one hook link and wires its show and hide rules.
    *
    * @param {HTMLAnchorElement} link
@@ -106,6 +151,63 @@
     const query = window.matchMedia(`(max-width: ${breakpoint - 0.02}px)`);
     const visibleTargets = new Set();
     let focusCovered = false;
+    let frame = 0;
+
+    /**
+     * The dock's place on screen, shown or not, grown by GAP.
+     *
+     * Offsets, not the bounding box: they ignore the slide-in transform.
+     *
+     * @return {DOMRect}
+     *   The area that must stay clear of text and controls.
+     */
+    function dockArea() {
+      const wasHidden = dock.hidden;
+      dock.hidden = false;
+      const area = new DOMRect(
+        dock.offsetLeft - GAP,
+        dock.offsetTop - GAP,
+        dock.offsetWidth + GAP * 2,
+        dock.offsetHeight + GAP * 2,
+      );
+      dock.hidden = wasHidden;
+      return area;
+    }
+
+    /**
+     * Whether any text or control on the page reaches the dock's place.
+     *
+     * Samples a grid of points over the area; at each, the top element that
+     * is not the dock is tested (its own text lines and its control).
+     *
+     * @return {boolean}
+     *   TRUE when the dock would cover or touch text or a control.
+     */
+    function contentUnderDock() {
+      const area = dockArea();
+      const columns = 6;
+      const rows = 4;
+      const seen = new Set();
+      for (let row = 0; row <= rows; row++) {
+        for (let column = 0; column <= columns; column++) {
+          const x = area.left + (area.width * column) / columns;
+          const y = area.top + (area.height * row) / rows;
+          const top = document
+            .elementsFromPoint(
+              Math.min(Math.max(x, 0), html.clientWidth - 1),
+              Math.min(Math.max(y, 0), html.clientHeight - 1),
+            )
+            .find((element) => element !== dock && !dock.contains(element));
+          if (top && !seen.has(top)) {
+            seen.add(top);
+            if (reachesArea(top, area)) {
+              return true;
+            }
+          }
+        }
+      }
+      return false;
+    }
 
     /**
      * Sets or clears the html scroll padding for the dock.
@@ -127,7 +229,12 @@
      * Shows or hides the dock from the current state.
      */
     function update() {
-      const shown = query.matches && visibleTargets.size === 0 && !focusCovered;
+      // The content test runs only when nothing else hides the dock.
+      const shown =
+        query.matches &&
+        visibleTargets.size === 0 &&
+        !focusCovered &&
+        !contentUnderDock();
       if (dock.hidden === !shown) {
         if (shown) {
           updatePadding(true);
@@ -138,8 +245,21 @@
       updatePadding(shown);
     }
 
-    // Step aside while the same call link is on screen in <main>, or while
-    // the header link itself is visible (the menu is open).
+    /**
+     * Runs update() once per frame at most.
+     */
+    function scheduleUpdate() {
+      if (!frame) {
+        frame = window.requestAnimationFrame(() => {
+          frame = 0;
+          update();
+        });
+      }
+    }
+
+    // Step aside while any other link to the same page is on screen, in any
+    // region (the hero sits outside <main>), or while the header link itself
+    // is visible (the menu is open).
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -151,9 +271,16 @@
       update();
     });
     observer.observe(link);
-    document
-      .querySelectorAll(`main a[href="${CSS.escape(href)}"]`)
-      .forEach((target) => observer.observe(target));
+    document.querySelectorAll('a[href]').forEach((target) => {
+      if (
+        target !== dock &&
+        target !== link &&
+        target.host === link.host &&
+        target.pathname === link.pathname
+      ) {
+        observer.observe(target);
+      }
+    });
 
     // Never sit over the focused element (WCAG 2.4.11 Focus Not Obscured).
     document.addEventListener('focusin', (event) => {
@@ -175,7 +302,10 @@
     });
 
     query.addEventListener('change', update);
-    window.addEventListener('resize', update);
+    window.addEventListener('resize', scheduleUpdate);
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    // A card that flips or a panel that opens can bring text under the dock.
+    document.addEventListener('transitionend', scheduleUpdate);
     update();
   }
 
