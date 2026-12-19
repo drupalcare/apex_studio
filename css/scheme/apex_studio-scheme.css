@@ -459,3 +459,23 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles th {
   color: var(--r-heading);
 }
+
+/* Round 38, lead: the figures in "Twelve years, counted" take the accent color, as in the mockup. */
+.apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.hx-sc-features-grid-layout.hx-sc-features-grid-layout.hx-sc-features-grid-layout .pb-grid__wrapper > .pb-one-column .pb-content__title {
+  color: var(--apex-scheme-accent);
+}
+
+/* The "0" card: its label keeps the text color; only the figure takes the accent. */
+.apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.hx-sc-features-grid-layout.hx-sc-features-grid-layout.hx-sc-features-grid-layout .pb-grid__wrapper > .pb-one-column:nth-child(4) .pb-content__title {
+  color: inherit;
+}
+
+.apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.hx-sc-features-grid-layout.hx-sc-features-grid-layout.hx-sc-features-grid-layout .pb-grid__wrapper > .pb-one-column:nth-child(4) .pb-content__title *::first-letter {
+  color: var(--apex-scheme-accent);
+}
+
+/* Round 38b, our-work list: the case title in the open tab takes the text color, as in the mockup. */
+.apex-page .apex-main .hx-pg-listing-our-work .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__panel h3.pb-content__title,
+.apex-page .apex-main .hx-pg-listing-our-work .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__panel h3.pb-content__title > .field--name-pb-content-title {
+  color: var(--r-text);
+}
