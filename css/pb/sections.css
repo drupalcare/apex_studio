@@ -2163,3 +2163,29 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     margin-block-end: 2rem;
   }
 }
+
+/* Round 45, article page by its mockup */
+@media (min-width: 62rem) {
+  /* The heading spans two rows (the two paragraphs), not twelve, so the empty rows add no row gaps. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2 {
+    grid-row: 1 / span 2;
+  }
+
+  /* The quote band is 22rem tall; the portrait is cropped to it instead of setting the height. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-two-columns {
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper svg {
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
