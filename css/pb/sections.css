@@ -2547,3 +2547,11 @@ body[class] .apex-page .apex-main .apex-main__slot-inner.apex-main__slot-inner:h
     margin-block-end: 2rem;
   }
 }
+
+/* Round 66, pages by their mockups */
+/* Book a call, opening title on wide screens: 4.5rem at most so the line fits on one row, as the mockup (the heading font is wider). */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-book-a-call .pb-sl-text--lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede h1.pb-content__title {
+    font-size: clamp(2.5rem, 1.4rem + 3.9vw, 4.5rem);
+  }
+}

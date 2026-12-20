@@ -127,6 +127,11 @@
 
   /* Below the 992px footer breakpoint the brand text runs to 70 characters, as in the mockup. */
   @media (max-width: 61.99rem) {
+    /* The stacked columns sit 32px apart (the mockup's footer gap); APEX's fluid gap was about 14px. */
+    .apex-footer__inner.apex-grid {
+      row-gap: var(--apex-px32);
+    }
+
     .hx-sc-footer-block-block-studio-footer-brand p {
       max-inline-size: 70ch;
     }
