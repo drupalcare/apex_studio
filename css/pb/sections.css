@@ -2255,3 +2255,77 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     line-height: 1.4;
   }
 }
+
+/* Round 48, article cards and closing band on a phone */
+@media (max-width: 47.9375rem) {
+  /* The "More articles" heading keeps 2rem above the first card. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-grid__inner > .pb-content__full > .pb-content__title {
+    margin-block-end: 2rem;
+  }
+
+  /* Card words: normal tracking, mockup side padding and line height, so headings wrap as in the mockup. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review [class*="cards-more-articles-i"] .pb-content__title {
+    padding-block-start: 0.8125rem;
+    padding-inline: 1.219rem;
+    letter-spacing: normal;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review [class*="cards-more-articles-i"] p {
+    line-height: 1.55;
+  }
+
+  /* The closing band heading is 22.75px. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-sc-prose-simple-action-band .pb-content__title {
+    font-size: 1.4219rem;
+    line-height: 1.2;
+  }
+}
+
+/* Round 48d, services carousel card on a phone: mockup card size, unscaled words */
+@media (max-width: 47.9375rem) {
+  body[class] .apex-page .apex-main .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__inner {
+    min-block-size: 37.1875rem;
+    padding-block-end: 3rem;
+    padding-inline: 1.25rem;
+  }
+
+  /* The module draws the front card at a fixed scale; scale it back up to full size. */
+  body[class] .apex-page .apex-main .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__ring > .pb-3d-carousel__slide {
+    inline-size: 100%;
+    block-size: 29.4375rem;
+    margin-inline: 0;
+    scale: calc(1 / var(--pb-pattern-portfolio-scale));
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-hero:not(.pb-pattern) .hero-bundle-inner {
+    grid-template-rows: minmax(0, 53.3%) minmax(0, 1fr);
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__options {
+    inset-block-end: 3rem;
+    inset-inline: 1.25rem;
+  }
+
+  /* The heading sits directly on the card stage, as in the mockup. */
+  body[class] .apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-hero__text-wrapper {
+    padding-inline: 0;
+  }
+
+  /* The card is full size now, so the words go back to the mockup sizes. */
+  body[class] .apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-content__kicker {
+    font-size: 1.125rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-content__title {
+    font-size: 1.75rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-about-method .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide p {
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+}
