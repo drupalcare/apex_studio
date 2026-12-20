@@ -24,6 +24,11 @@
  * ApexLayoutHooks.php:156). "Below" uses APEX's 0.02px offset
  * (apex/modules/apex_layout/js/apex-sidebar-collapse.js, LayoutCssGenerator
  * MAX_WIDTH_OFFSET) so the two never both apply at the breakpoint itself.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function, which marks elements so a behavior runs once each.
  */
 
 ((Drupal, once) => {

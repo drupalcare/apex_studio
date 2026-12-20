@@ -2189,3 +2189,69 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     block-size: auto;
   }
 }
+
+/* Round 47, article page on a phone */
+@media (max-width: 47.9375rem) {
+  /* The contents links read at the body size. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review [class*="prose-article-i1-i"] a {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  /* The day sections: tighter heading line, 1rem between heading and paragraphs, none after the last. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > h2 {
+    margin-block-end: 1rem;
+    line-height: 1.15;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > p + p {
+    margin-block-start: 1rem;
+  }
+
+  /* Contents items keep the mockup side padding; blocks sit 1.25rem apart. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review [class*="prose-article-i1-i"] {
+    padding-inline: 0.61rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content {
+    row-gap: 1.25rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-it-content-article-two-week-review-prose-article-i2 {
+    margin-block-start: 0.6875rem;
+  }
+
+  /* The last paragraph keeps 1rem above the section edge. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-it-content-article-two-week-review-prose-article-i6 .pb-content__full > .field--name-pb-content-body > p:last-child {
+    margin-block-end: 1rem;
+  }
+
+  /* The quote band picture is cropped to 22rem. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper svg {
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+
+  /* The quote has its own side padding and a 16px lead before the name. */
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-it-content-article-two-week-review-quote-article-i2 .pb-simple__inner {
+    padding: 1.5rem 1.25rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-article-two-week-review .hx-it-content-article-two-week-review-quote-article-i2 .pb-content__title {
+    margin-block-start: 1rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}
