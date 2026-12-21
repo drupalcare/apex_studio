@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8a19d4ce-fc71-54a6-b498-f985994ffeb9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-service-advisory-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-service-advisory-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22612
+  status:
+    -
+      value: true

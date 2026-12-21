@@ -1,0 +1,977 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 55528e1c-10dc-5fe3-822a-e5aa3ec74c93
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    7966c558-10fc-5366-be72-78060f6fd18b: file
+    a6a16b21-1bc8-5999-81b0-ce956763062a: node
+    b654917b-de69-57d6-be02-4fe9e5c472cc: node
+    ac2737aa-5290-598c-a01e-eb9df7601dbb: node
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sample case study: Halden Freight'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-case-study
+  path:
+    -
+      alias: /our-work/halden-freight
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Two people talk across a table while one of them takes notes'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 7966c558-10fc-5366-be72-78060f6fd18b
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 53f27efd-964d-542d-9a3a-1a10ba94749f
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2bbf74d1-5903-5f4b-ae66-69c04c85a6fa
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>to send a customer a quote, before we started</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_studio:studio-icon-c56423f4e9'
+                  pb_content_title:
+                    -
+                      value: '6 days'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77722b04-0d76-5a1a-9b60-1315d7993dd5
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>to send the same quote, after the rollout</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_studio:studio-icon-ad80e38c3e'
+                  pb_content_title:
+                    -
+                      value: '9 hours'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a12790ef-3ebf-5ac2-9a6f-4f03dd66b913
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>later, our free check-in on the number we agreed</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 200
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_studio:studio-icon-3fe468d72d'
+                  pb_content_title:
+                    -
+                      value: '90 days'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i3
+          pb_content_title:
+            -
+              value: 'One number, before and after'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--stats hx-sc-features-grid-icon-stats'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f0b185b5-2e86-5aa8-a01c-f8a7118ea97e
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e1dccc85-ec13-5612-8a13-317d66221eae
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6e7de533-b3fc-5b35-b58d-05100772bf93
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-listen-a01fce'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d04370b2-4a4a-53e6-b853-8a4038e62ed4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>We spent two weeks with the people at Halden who price, check and send a quote. Each gave us about an hour. The rest of the time we watched a request move from desk to desk.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Listen
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40e7af83-164c-5d36-9e47-5f035468887e
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f78b5e1f-3cfd-5341-8bf4-f7b3bc305439
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-one-number-ff4909'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5fb26d2d-7947-5bcc-9073-7b277552218f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Halden could have measured many things. We agreed on one, the time from a customer asking to a quote going out, and wrote it down beside the scope and the fee.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Agree one number'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c13e4822-de98-5198-94e3-6b5e47600635
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 28dc85e4-4917-5092-b80c-4442468859ec
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-roll-out-f7798a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f46b30f7-916c-53ef-b070-a64587bffb70
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The people who send the quotes helped write each new step. A consultant was on site for the first two weeks, when the unusual requests arrive.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Roll out together'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c355223c-9a96-50b9-8913-5c1e1fa1a4bf
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dc107431-de5a-56c9-80fd-a834cf1e56f6
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-ninety-days-d4c1fa'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d7db186b-7bc8-5281-95e3-033deeae0e61
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>We went back at no charge and measured the same number. A named owner at Halden now keeps the document their team helped write.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-case-study-steps-case-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Check at ninety days'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'What we did, in order'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-contents hx-sc-band-tabs-contents'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: true
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e4ed4266-246b-5b09-8e8c-cae5354716d4
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88138342-9940-51c6-a5fd-3b7e2d6ceda3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-client-renata-a936f0'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-quote-case-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d1de1a2c-8f90-5d03-9cec-43f68210556b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>They spent the first two weeks listening instead of selling. By the time they proposed anything, they knew our business better than most of our new hires.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See more of our work'
+                      options: {  }
+                      target_uuid: a6a16b21-1bc8-5999-81b0-ce956763062a
+                      uri: 'internal:/our-work'
+                  pb_content_title:
+                    -
+                      value: 'Sample quote: Renata Kaur, Chief Operating Officer, Halden Freight'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-project-case-study-quote-case-i2 pb-pattern pb-pattern--simple-pull-quote'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d18c8cd1-8e32-5f6d-b915-a247d27752a6
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f92a744c-a56c-5985-9919-cfe8d040a0b6
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b654917b-de69-57d6-be02-4fe9e5c472cc
+                      uri: 'internal:/our-work/brannock-transport'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_studio:studio-brannock-f3f6a0'
+                  pb_content_title:
+                    -
+                      value: 'Brannock Transport, one year on'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4bdbd38f-8417-5bea-8dca-824bc02e68a6
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ac2737aa-5290-598c-a01e-eb9df7601dbb
+                      uri: 'internal:/our-work/castleford-manufacturing'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_studio:studio-castleford-2692e3'
+                  pb_content_title:
+                    -
+                      value: 'Castleford Manufacturing: what ninety days found'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Two more sample case studies'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2130e020-c157-5890-9290-8975bbab2465
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Name the thing that takes too long. Thirty minutes on the phone will tell us both whether we can help.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Where do you lose six days?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'to send a customer a quote, before we started'
+  field_meta_tags:
+    -
+      value: '{"description":"Sample case study: Halden Freight took six days to quote a customer. After a rollout it took nine hours. We checked the number again at ninety days, free."}'

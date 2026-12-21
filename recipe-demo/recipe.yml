@@ -1,0 +1,24 @@
+name: 'APEX Studio demo content'
+description: 'Sub-theme of APEX Theme for small businesses and consultancies. <a href="https://docs.flashwebcenter.com/apex-studio">Documentation</a>, <a href="https://studio.flashwebcenter.com">Live demo</a>'
+type: Content
+recipes:
+  - recipe
+install:
+  - system
+  - user
+  - block
+  - filter
+  - field
+  - text
+  - block_content
+  - file
+  - node
+  - link
+  - menu_link_content
+  - path_alias
+  - apex
+  - apex_theme_settings
+  - apex_block
+  - apex_copyright
+config:
+  strict: true

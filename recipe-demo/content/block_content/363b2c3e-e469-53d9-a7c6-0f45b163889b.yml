@@ -1,0 +1,72 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 363b2c3e-e469-53d9-a7c6-0f45b163889b
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /our-work/halden-freight'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 441098d5-fd32-5a4f-adf7-8e386b984203
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Halden Freight was slow to quote. We listened for two weeks, agreed one number to change, and stayed until it moved.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Sample case study: Halden Freight'
+          pb_content_svg_hero:
+            -
+              value: 'apex_studio:studio-halden-road-6a97b0'
+          pb_content_title:
+            -
+              value: 'Six days became nine hours'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

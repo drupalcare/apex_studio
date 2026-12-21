@@ -1,0 +1,649 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a6a16b21-1bc8-5999-81b0-ce956763062a
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    55528e1c-10dc-5fe3-822a-e5aa3ec74c93: node
+    b654917b-de69-57d6-be02-4fe9e5c472cc: node
+    ac2737aa-5290-598c-a01e-eb9df7601dbb: node
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Our work'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-our-work
+  path:
+    -
+      alias: /our-work
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Three sample case studies from APEX Studio: what was slow, the one number we agreed to change, and what happened when we measured it again."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4822a0d1-b5f9-5751-b3e3-a040d1b0a36e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Each one starts with something slow and ends with a number.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Open a case file'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6181eaf9-0f75-5625-a251-232376fb0165
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7642aef9-5767-5cb4-a0f0-bebadf6663de
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0affded8-f119-58c2-8502-1780f1331bfc
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-halden-road-8b75ec'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 04a14c31-5cd8-5443-89c1-180ea61301a0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>9 hours</strong> to send a customer quote that used to take six days</p><p>Sample case study. Halden Freight was slow to quote. We listened for two weeks, agreed one number to change, and stayed until it moved.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read the Halden case study'
+                              options: {  }
+                              target_uuid: 55528e1c-10dc-5fe3-822a-e5aa3ec74c93
+                              uri: 'internal:/our-work/halden-freight'
+                          pb_content_title:
+                            -
+                              value: 'Six days became nine hours'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Halden Freight'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67748f0e-16fa-50cc-aba2-b9d3bb8e3269
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ffffdca-87c6-5ee4-b239-367d12288600
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-brannock-f3f6a0'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 50eb726c-806c-5188-86e8-69703477596d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>1 of 2</strong> changes still in use a year after we left</p><p>Sample case study. We went back after twelve months and measured again. One change held. The other did not, and we say why.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read the Brannock case study'
+                              options: {  }
+                              target_uuid: b654917b-de69-57d6-be02-4fe9e5c472cc
+                              uri: 'internal:/our-work/brannock-transport'
+                          pb_content_title:
+                            -
+                              value: 'Brannock Transport, one year on'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Brannock Transport'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12e9f259-9c25-5127-87a3-cc84bb56fe9f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3c35b441-8d2e-5b7f-831b-af03c5898669
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-castleford-2692e3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 45572807-142d-58c1-a144-8cbf5829b89d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>2 slips</strong> found and fixed at the ninety-day check-in</p><p>Sample case study. The new way of working was in place, but two steps had drifted back. Their team and ours put both right.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read the Castleford case study'
+                              options: {  }
+                              target_uuid: ac2737aa-5290-598c-a01e-eb9df7601dbb
+                              uri: 'internal:/our-work/castleford-manufacturing'
+                          pb_content_title:
+                            -
+                              value: 'Castleford Manufacturing: what ninety days found'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-our-work-rows-cases-2-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Castleford Manufacturing'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b65f50f2-34bd-5455-aa0e-bf87fd6aa3e4
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7bbe0396-f2cd-59d8-95fb-de762e30c62e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>engagements delivered since 2014, each with its price and its number agreed first</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '240'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-our-work-stats-work-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9f28ac74-fa92-5241-8eac-b53a636aa866
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>of clients come back within two years, so the second project starts faster</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 86%
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-our-work-stats-work-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 818f003d-ee09-54fc-86ac-30960fe042ae
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>years in practice, from one shared office to eighteen people in two cities</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '12'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-our-work-stats-work-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53f3bba5-5d02-5ec4-9751-440bcaa60ed0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3>0</h3><p>hourly invoices issued, because the fee is fixed before the work starts</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '0'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-our-work-stats-work-i4
+          pb_content_title:
+            -
+              value: 'The numbers behind the work'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7c2902dd-e770-57a1-a8db-dbd9bb17e7a8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us which one you recognized. Thirty minutes is enough to say whether we can help.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Which case sounds like yours?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

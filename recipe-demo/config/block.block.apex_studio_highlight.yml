@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:72d5c7ae-3497-5089-8c5a-b17de7825b10'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-callout
+id: apex_studio_highlight
+theme: apex_studio
+region: highlight
+weight: 0
+provider: null
+plugin: 'block_content:72d5c7ae-3497-5089-8c5a-b17de7825b10'
+settings:
+  id: 'block_content:72d5c7ae-3497-5089-8c5a-b17de7825b10'
+  label: Highlight
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

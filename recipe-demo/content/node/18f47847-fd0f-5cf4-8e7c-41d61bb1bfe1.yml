@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 18f47847-fd0f-5cf4-8e7c-41d61bb1bfe1
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What is agreed before you start?'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-is-agreed-before-you-start
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>A fixed fee, the scope, the exclusions and the one number the work should change. All four are written down.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What is agreed before you start?'

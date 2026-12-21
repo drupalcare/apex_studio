@@ -1,0 +1,80 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: fe0145a7-f07f-52bf-81ce-2615ebf4ef00
+  bundle: pb_block
+  default_langcode: en
+  depends:
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /services/operations-review'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d57105a6-b13a-5133-bb03-4d1deb7eded4
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We interview and watch the people who do the work for two weeks, then tell your leaders what we found.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: '$14,000 fixed fee'
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_svg_hero:
+            -
+              value: 'apex_studio:studio-service-review-42c36d'
+          pb_content_title:
+            -
+              value: 'Operations review'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

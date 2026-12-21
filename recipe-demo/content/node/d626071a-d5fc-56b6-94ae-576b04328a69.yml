@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d626071a-d5fc-56b6-94ae-576b04328a69
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do you work with companies our size?'
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-you-work-with-companies-our-size
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Most of our clients have between 20 and 400 staff. Below that, a full review is usually more than you need, and we will say so.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do you work with companies our size?'

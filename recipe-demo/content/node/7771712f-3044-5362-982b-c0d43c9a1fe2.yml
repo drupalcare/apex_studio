@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7771712f-3044-5362-982b-c0d43c9a1fe2
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if the fix does not work?'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-the-fix-does-not-work
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>We agree the number in advance. If it has not moved at ninety days, we come back until it does. That is included.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if the fix does not work?'

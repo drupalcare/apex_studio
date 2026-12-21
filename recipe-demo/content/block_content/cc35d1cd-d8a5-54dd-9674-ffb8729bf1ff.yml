@@ -1,0 +1,72 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: cc35d1cd-d8a5-54dd-9674-ffb8729bf1ff
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /our-work/castleford-manufacturing'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d40dd519-83c3-5458-840e-16ef0c9adf53
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The new way of working was in place at Castleford. At the ninety-day check-in we found two steps that had slipped back, and fixed them with their team.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Sample case study: Castleford Manufacturing'
+          pb_content_svg_hero:
+            -
+              value: 'apex_studio:studio-castleford-2692e3'
+          pb_content_title:
+            -
+              value: 'Two steps drifted. We found both.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

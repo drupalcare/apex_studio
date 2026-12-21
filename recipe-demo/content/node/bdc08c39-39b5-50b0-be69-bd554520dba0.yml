@@ -1,0 +1,1026 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bdc08c39-39b5-50b0-be69-bd554520dba0
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    4f475972-a87d-571f-b266-1464c1143176: file
+    b1c1204d-de49-5672-9cba-e06a8717f6c6: node
+    35003647-3b74-5798-830b-f64ba2919315: node
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Operations review'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-detail
+  path:
+    -
+      alias: /services/operations-review
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Five people sit around a table in front of a chart of the findings'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 4f475972-a87d-571f-b266-1464c1143176
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 209bbee5-de6e-5be9-a622-66e9779d3fb2
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a2977120-bb77-5d43-9c1a-b882b882f074
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-time-findings-e3352f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-detail-features-included-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f5121df5-e9c0-531f-98a5-fcda8be38bf4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>A review answers one question: where does the time go? The answer is rarely in the procedure manual, so we go and watch. By the end you know which steps slow the work, why people work around them, and what we would change first.</p><ul><li>Two weeks of interviews and observation</li><li>About an hour from each person we interview</li><li>A two-hour findings session for your leaders</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What is included'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-detail-features-included-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd91f8bd-38d5-5a66-8dc5-66038f124b75
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3cc6a343-31ed-5787-937e-db8ba5fcf23b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f1423f09-930d-5ef3-9423-b7258725d054
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-time-hour-511a1b'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5fae99aa-3c97-5ef6-be43-1979cbe7501e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>We interview the people who do the work, about an hour each.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Listen
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b4da9ec-88b8-5fb9-ade8-92942a120aa5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bbd93933-c035-50a3-b632-ebb1a2105374
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-worn-path-d94cdc'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d114a1a1-42ce-5aeb-833a-6b48ae5bbe54
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>We follow real jobs from start to finish and note where they wait.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Watch
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d51742f4-6c23-5040-837f-18e3915d004a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b89cf373-4bab-5231-b874-9b5d4f1e41f6
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-one-number-2f8061'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 26c56f8d-be82-5b7b-abbc-644d5eb0fc6d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>We set out what we saw, what it costs you and what we would change.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Write it down'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae474bd3-855e-571c-be1f-9b5b2e45e82c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c8467ea3-fce4-505f-a9b6-5489760e133e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_studio:studio-time-steps-be2623'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d88d26a2-0a40-5fa3-af92-cb540ee1d430
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Two hours with your leaders, with no slides, to decide what comes next.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-detail-steps-service-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Findings session'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'How it runs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-contents hx-sc-band-tabs-contents'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: true
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 00ec5442-ff7c-5080-938e-79010d6a6356
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<table><caption>What you agree to before a review starts</caption><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><th scope="row">Fee</th><td>$14,000, fixed before we start and never billed by the hour</td></tr><tr><th scope="row">Scope</th><td>Two weeks of interviews and observation, and one findings session for your leaders</td></tr><tr><th scope="row">Exclusions</th><td>The rollout, which is quoted separately, and any software: we do not resell it or take a commission on it</td></tr><tr><th scope="row">What we measure</th><td>Where the work waits today, and the one number a rollout should change</td></tr></tbody></table>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: 'Fee and what is left out'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd2c607f-0187-56da-bd2e-758e709a928f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0e9d4dc1-82db-575b-904d-5d18708c23cd
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6f180e4e-4d56-56c7-8044-a8737f20bc1b
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 86e6f385-29bf-5c61-a5b8-b4b8f8e5d5ab
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  pb_content_body:
+                                    -
+                                      value: '<p>About an hour for each person we interview, plus a two-hour findings session for your leadership team.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-service-detail-faq-service-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'How much of our time will a review take?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7fa87102-93b0-5d38-bd8b-7b70911613b5
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 131262a5-b2ff-5730-a4bb-4887f8cb28b2
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Most of our clients have between 20 and 400 staff. Below that, a full review is usually more than you need, and we will say so.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-service-detail-faq-service-i1-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Is a review right for a company our size?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1f43777-a798-51f0-b309-a2f2ec3701f3
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: fae9897b-4002-5eef-8b8b-191980132c4a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  pb_content_body:
+                                    -
+                                      value: '<p>No. A rollout is scoped and priced separately, after you have heard the findings.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-service-detail-faq-service-i1-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Do we have to hire you for the rollout?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2f91ac3e-b64c-5516-821b-d449e3e025cd
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c4c0452e-c390-52dd-adfd-e295f85b6fbb
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The people you meet on the first call. We do not staff a review with anyone you have not met.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-service-detail-faq-service-i1-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Who comes to our office?'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-service-detail-faq-service-i1 pb-sl-accordion pb-sl-accordion--faq'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ffc65948-b12f-5a6f-8653-b3d0101fd734
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-call-957c29'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-detail-faq-service-i2
+          pb_content_title:
+            -
+              value: 'Questions about a review'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 70bbdf1d-3597-59f5-8055-c35d4be66e24
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce9c8680-de1c-5591-b7af-c85194287a40
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b1c1204d-de49-5672-9cba-e06a8717f6c6
+                      uri: 'internal:/services/process-design'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_studio:studio-service-process-1b9f6d'
+                  pb_content_title:
+                    -
+                      value: 'Process design and rollout: quoted per engagement'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: badf9775-363f-5b0a-987e-9e71e96ad130
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 35003647-3b74-5798-830b-f64ba2919315
+                      uri: 'internal:/services/advisory'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_studio:studio-service-advisory-69e572'
+                  pb_content_title:
+                    -
+                      value: 'Ongoing advisory: $4,000 a month'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'The other two services'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 95ad46b0-595b-5a35-a904-de5c61b83b27
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>Start with thirty minutes on the phone. If a review is the wrong thing to buy, we will tell you.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Two weeks from now, you could know.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_starting_price:
+    -
+      value: '$14,000, fixed before we start and never billed by the hour'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'A review answers one question: where does the time go? The answer is rarely in the procedure manual, so we go and watch. By the end you know which steps slow the work, why people work around them, and what we would change first.'
+  field_meta_tags:
+    -
+      value: '{"description":"A two-week review for $14,000, fixed before we start. We watch the work, then tell your leaders where the time goes and what we would change."}'

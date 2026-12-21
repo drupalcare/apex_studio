@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7966c558-10fc-5366-be72-78060f6fd18b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-listen-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-listen-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21188
+  status:
+    -
+      value: true

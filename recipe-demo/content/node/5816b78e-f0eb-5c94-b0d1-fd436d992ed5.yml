@@ -1,0 +1,879 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5816b78e-f0eb-5c94-b0d1-fd436d992ed5
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    6755ef9d-8829-5357-9be4-241ef4b331a6: file
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+    3b89910f-337d-5c32-8f47-b6770449aeaf: node
+    5cbd50a6-1c3f-5089-a820-0073a0af992b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The two-week operations review, explained'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-two-week-review
+  path:
+    -
+      alias: /insights/two-week-review
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 3
+  apex_body:
+    -
+      value: '<p>People ask what they are buying when they buy a review. It is a fair question, because from the outside it looks like two weeks of visitors drinking your coffee. Here is what the fourteen days contain, in order, including the parts that are just reading.</p><p>By Marcus Aiello, Director of Delivery. November 17, 2026</p><h2>Days one and two: reading</h2><p>We start by reading, because your people have already written a good deal of it down. We ask for the procedure, the last month of complaints, a week of the shared inbox and whatever spreadsheet everybody says they are about to replace.</p><p>None of this tells us what happens. It tells us what people believe happens, which is worth knowing first. When the interviews disagree with the procedure, the gap is usually where the time goes.</p><h2>Days three to eight: listening and watching</h2><p>Then we talk to the people who do the work, about an hour each, at their own desks. We ask every person the same three questions. What arrives? What do you do with it? What do you wait for?</p><p>The waiting matters most. A quote that takes six days rarely holds six days of work. It holds an hour or two of work and a long row of pauses: a signature, a missing price, a file only one person can open. So we also follow real jobs from start to finish, and write down the time at each handover.</p><h2>Days nine to twelve: the map and the cost</h2><p>By now the wall is full of notes. We turn them into one map of how a job moves today, including the side routes nobody mentions in a meeting. Each wait gets a length and a reason.</p><p>Our analyst then puts a cost on the longest waits. “This takes ages” does not help anyone decide. “This step holds every order for two days, and it exists because of a form we stopped using” usually does. Before the map goes any further, we show it to the people on it and ask what we got wrong.</p><h2>Days thirteen and fourteen: saying it out loud</h2><p>The review ends with a two-hour session for your leaders. There are no slides. We put the map on the table, walk one real job across it and stop at every wait.</p><p>Then we say what we would change first, what we would leave alone and the one number we would use to tell whether it worked. Sometimes the answer is a rollout. Sometimes it is two small changes you can make without us, and we say that too. Either way, you keep the map.</p><p>A quote that takes six days rarely holds six days of work. It holds an hour or two of work and a long row of pauses.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A calendar of fourteen days beside an open book'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 6755ef9d-8829-5357-9be4-241ef4b331a6
+  apex_published_date:
+    -
+      value: '2026-11-17T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8dd91e9f-c7df-511c-a454-7d425c92189a
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e3ed97f2-e213-5253-bf9a-a9ad7c0a129c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>People ask what they are buying when they buy a review. It is a fair question, because from the outside it looks like two weeks of visitors drinking your coffee. Here is what the fourteen days contain, in order, including the parts that are just reading.</p><p><strong>By Marcus Aiello, Director of Delivery.</strong> November 17, 2026</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The two-week operations review, explained'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-two-week-review-pagehead-article-i1 pb-pattern pb-pattern--simple-lead'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17edb3b2-81c0-51b5-a1bf-771f927932c6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-two-weeks-e20cb1'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-pagehead-article-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 23dc8a79-82f1-58ff-9b34-403b407bf0c3
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1362b876-0ff7-5768-a73b-f02626a18263
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'In this article'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7bef6b16-cb7d-5efc-b0fd-a5164407ad65
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#reading'
+                              title: 'Days one and two: reading'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-week-review-prose-article-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f66f2e29-5484-5c2c-9d0b-8881d2cedec6
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#watching'
+                              title: 'Days three to eight: listening and watching'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-week-review-prose-article-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 768d215f-9622-51bf-906b-22455aeb16f5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#map'
+                              title: 'Days nine to twelve: the map and the cost'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-week-review-prose-article-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d653375a-0922-51bd-a7ee-91ef7532682a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#session'
+                              title: 'Days thirteen and fourteen: saying it out loud'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-week-review-prose-article-i1-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d560220c-b85b-5d64-84b5-ef2015ef9720
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thirty minutes on the phone will tell you whether a review is worth it.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Book a call'
+                      options: {  }
+                      target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'Two weeks is a long time to wonder'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bcba0f06-a6f3-538d-8b0c-4ec7a9169700
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="reading">Days one and two: reading</h2><p>We start by reading, because your people have already written a good deal of it down. We ask for the procedure, the last month of complaints, a week of the shared inbox and whatever spreadsheet everybody says they are about to replace.</p><p>None of this tells us what happens. It tells us what people believe happens, which is worth knowing first. When the interviews disagree with the procedure, the gap is usually where the time goes.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03141868-c9dc-5403-a8d5-e59e0f324f5c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="watching">Days three to eight: listening and watching</h2><p>Then we talk to the people who do the work, about an hour each, at their own desks. We ask every person the same three questions. What arrives? What do you do with it? What do you wait for?</p><p>The waiting matters most. A quote that takes six days rarely holds six days of work. It holds an hour or two of work and a long row of pauses: a signature, a missing price, a file only one person can open. So we also follow real jobs from start to finish, and write down the time at each handover.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 56b5e30b-46ef-5522-bb83-ee41261f409b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="map">Days nine to twelve: the map and the cost</h2><p>By now the wall is full of notes. We turn them into one map of how a job moves today, including the side routes nobody mentions in a meeting. Each wait gets a length and a reason.</p><p>Our analyst then puts a cost on the longest waits. “This takes ages” does not help anyone decide. “This step holds every order for two days, and it exists because of a form we stopped using” usually does. Before the map goes any further, we show it to the people on it and ask what we got wrong.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa28a71f-01f7-5fc9-80ad-5871b5e985b6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="session">Days thirteen and fourteen: saying it out loud</h2><p>The review ends with a two-hour session for your leaders. There are no slides. We put the map on the table, walk one real job across it and stop at every wait.</p><p>Then we say what we would change first, what we would leave alone and the one number we would use to tell whether it worked. Sometimes the answer is a rollout. Sometimes it is two small changes you can make without us, and we say that too. Either way, you keep the map.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-prose-article-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d673f4fc-18ee-5ef6-a9f7-aa3a59dfc13c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce48b544-06d2-5879-b588-fb107c7193c9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-team-marcus-38b20c'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-quote-article-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17c00a0d-c437-5c4f-bac5-131665534ae7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A quote that takes six days rarely holds six days of work. It holds an hour or two of work and a long row of pauses.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Marcus Aiello, Director of Delivery, APEX Studio'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-two-week-review-quote-article-i2 pb-pattern pb-pattern--simple-pull-quote'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 95e6b7a6-c1b3-5c99-a7fd-f9ef263beb1b
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ea6b276b-8fd4-58b7-8342-04e9a9e1c086
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The written procedure is almost never what happens, but it is still worth reading. Here is how we read one.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3b89910f-337d-5c32-8f47-b6770449aeaf
+                      uri: 'internal:/insights/process-document'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-process-a74f09'
+                  pb_content_title:
+                    -
+                      value: 'Why your process document is not your process'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-cards-more-articles-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6bae9005-e3bd-5382-91af-c6678359ba19
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Some problems are not operations problems. A review would be the wrong thing to sell you.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5cbd50a6-1c3f-5089-a820-0073a0af992b
+                      uri: 'internal:/insights/saying-no'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-no-56cad5'
+                  pb_content_title:
+                    -
+                      value: 'Why we say no to about a third of inquiries'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-week-review-cards-more-articles-i2
+          pb_content_title:
+            -
+              value: 'More articles'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5b0e5bd-bea4-561a-b5d2-ce5b5f34f803
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Thirty minutes, no slides, no obligation. If a review is the wrong thing to buy, we will say so.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Start with a conversation, not a proposal.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'People ask what they are buying when they buy a review. It is a fair question, because from the outside it looks like two weeks of visitors drinking your coffee. Here is what the fourteen days contain, in order, including the parts that are just reading.'
+  field_meta_tags:
+    -
+      value: '{"description":"What the fourteen days of an operations review contain, day by day, including the parts that are just reading. Written by Marcus Aiello."}'

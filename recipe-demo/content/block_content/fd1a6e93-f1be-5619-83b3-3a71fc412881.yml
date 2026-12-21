@@ -1,0 +1,72 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: fd1a6e93-f1be-5619-83b3-3a71fc412881
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /about/how-we-work'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b6c03669-1173-55d7-abf0-ceda9da79b46
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two weeks of listening, one fixed fee, a written handover, and a free check-in ninety days later.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'How we work'
+          pb_content_svg_hero:
+            -
+              value: 'apex_studio:studio-handover-1d8cd7'
+          pb_content_title:
+            -
+              value: 'We do not sell you a report. We stay until the change holds.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '300'

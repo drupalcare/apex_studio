@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 97b210ba-16b2-5c29-a3c3-11303bcb2f5d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-castleford-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-castleford-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23606
+  status:
+    -
+      value: true

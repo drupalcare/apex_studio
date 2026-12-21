@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 475fc87f-e548-57a1-9662-ed3d7653fa7d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-service-process-scene-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-service-process-scene-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 30858
+  status:
+    -
+      value: true

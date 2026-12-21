@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b8b6937f-5769-585e-b924-f06e8368c488
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What happens in the first two weeks?'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-happens-in-the-first-two-weeks
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>We interview the people who do the work, about an hour each, and watch how it moves. We propose nothing until that is done.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What happens in the first two weeks?'

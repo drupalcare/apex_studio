@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a39f3a22-fdc9-5a23-ab5b-4052cdf8b229
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Everything we write is now on the site'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-everything-we-write-is-now-on-the-site
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Publishing
+  fw_row_text:
+    -
+      value: '<p>No sign-up and no newsletter. You can read all of it without giving us an email address.</p>'
+      format: fw_basic

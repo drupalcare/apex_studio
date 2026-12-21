@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8bbefc80-83fe-5f7d-8971-810009942ec0
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Interview training is now a service on its own'
+  created:
+    -
+      value: 1796104800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-interview-training-is-now-a-service-on-its-own
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Services
+  fw_row_text:
+    -
+      value: '<p>We taught it inside projects for four years. Clients kept asking for just that part.</p>'
+      format: fw_basic

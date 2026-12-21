@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2bc3abb9-5b20-5e7c-b96d-cc0def041edc
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What is left when you leave?'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-is-left-when-you-leave
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>A named owner on your team and a document they helped write, so the work carries on without us.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What is left when you leave?'

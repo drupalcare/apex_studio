@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 48e21b24-7bd2-57d2-a93b-bdf44c722080
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-article-process-illustration-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-article-process-illustration-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27355
+  status:
+    -
+      value: true

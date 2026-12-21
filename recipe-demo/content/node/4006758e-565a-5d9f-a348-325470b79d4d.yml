@@ -1,0 +1,265 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4006758e-565a-5d9f-a348-325470b79d4d
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Studio is a free Drupal theme shown on an invented consulting firm. Read who made the demo and what the site is made of."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 17866cb6-f8d4-59a5-834f-e5c6ff9d061d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>This site shows APEX Studio, a free Drupal theme for small businesses and consultancies. To show it with real pages instead of filler, we made up a firm that fixes slow work, then built its website.</p><p>The firm, its people, its prices and its results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'https://www.drupal.org/project/apex_studio'
+              title: 'APEX Studio, free on Drupal.org'
+              options: {  }
+          pb_content_title:
+            -
+              value: 'A real theme, an invented consulting firm'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f4bb0a7b-4cac-58e1-9e5f-67179043b70b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72ddd385-aedc-51dd-b759-7c42b3166223
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-finished-routes-a46a9f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-intro-maker-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6bf6c08f-5884-5438-9172-09c12427143b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal websites. It also makes APEX Theme, many of the modules that draw the sections on these pages, and this demo.</p><p>Flash Web Center, LLC is a Texas limited liability company (Texas SOS file no. 0802334914).</p><p>The drawings follow one idea from the firm’s own story: tangled work goes in, and one clear route comes out.</p><p>Four pages to look at first:</p><ul><li><a href="/">Home</a>: tabs, a slideshow and doors that open</li><li><a href="/about/how-we-work">How we work</a>: a letter, and a carousel of three promises</li><li><a href="/our-work">Our work</a>: case files in folder tabs</li><li><a href="/about">About</a>: ten people on cards that turn over</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Made by Flash Web Center'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-intro-maker-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6f0d8798-8911-5326-984e-d9e532b338e7
+          bundle: wg_spec_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
+          wg_content_spec_items:
+            -
+              term: Theme
+              description: 'APEX Studio, a sub-theme of APEX Theme for small businesses and consultancies'
+            -
+              term: 'Runs on'
+              description: 'Drupal 11.3 or later, or Drupal 12, with PHP 8.3'
+            -
+              term: 'Colors on this site'
+              description: 'Deep teal, sea green and rust, the three colors of the logo'
+            -
+              term: 'Letters on this site'
+              description: 'Archivo Narrow for headings and Source Sans 3 for everything else'
+            -
+              term: 'Page regions'
+              description: '28, the same as APEX Theme'
+            -
+              term: 'Menu icons'
+              description: 'Google Material Symbols'
+          wg_content_spec_title:
+            -
+              value: 'What the site is made of'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

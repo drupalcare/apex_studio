@@ -1,0 +1,727 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5e75ae15-3dc3-507d-9487-93ec321416f3
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    d2b54b4e-d3c3-54e0-a304-ed32eed03273: node
+    bdc08c39-39b5-50b0-be69-bd554520dba0: node
+    b1c1204d-de49-5672-9cba-e06a8717f6c6: node
+    35003647-3b74-5798-830b-f64ba2919315: node
+    a6a16b21-1bc8-5999-81b0-ce956763062a: node
+    55528e1c-10dc-5fe3-822a-e5aa3ec74c93: node
+    b654917b-de69-57d6-be02-4fe9e5c472cc: node
+    ac2737aa-5290-598c-a01e-eb9df7601dbb: node
+    4f800bd5-e429-5abc-b8a2-8d6d1a2f3b44: node
+    6d14c67d-5b54-587f-bcb7-c8fefb51f02a: node
+    3aeeab69-9e09-50ee-a0c5-152eb796c521: node
+    5816b78e-f0eb-5c94-b0d1-fd436d992ed5: node
+    3b89910f-337d-5c32-8f47-b6770449aeaf: node
+    5cbd50a6-1c3f-5089-a820-0073a0af992b: node
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+    4006758e-565a-5d9f-a348-325470b79d4d: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Studio in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 03cfc9ab-0a89-5dbc-bbf7-a5f7b28d5380
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Studio, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f167f198-3911-5268-83b0-1cc572c833b4
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Services
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0c4240d-d1df-522f-a476-3febf975616f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Services
+                      options: {  }
+                      target_uuid: d2b54b4e-d3c3-54e0-a304-ed32eed03273
+                      uri: 'internal:/services'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e0aff90e-7100-56ee-8eee-c8602d31142c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Operations review'
+                      options: {  }
+                      target_uuid: bdc08c39-39b5-50b0-be69-bd554520dba0
+                      uri: 'internal:/services/operations-review'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35e07f8e-c901-5550-909b-5633e691a461
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Process design and rollout'
+                      options: {  }
+                      target_uuid: b1c1204d-de49-5672-9cba-e06a8717f6c6
+                      uri: 'internal:/services/process-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99dd45cc-2123-5479-98be-0e1af26149ec
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ongoing advisory'
+                      options: {  }
+                      target_uuid: 35003647-3b74-5798-830b-f64ba2919315
+                      uri: 'internal:/services/advisory'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-services-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 306228ca-fc01-5b6e-9be8-1430e0ec237c
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Our work'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f7433571-2e3f-59c4-bb27-ec84351e7326
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Our work'
+                      options: {  }
+                      target_uuid: a6a16b21-1bc8-5999-81b0-ce956763062a
+                      uri: 'internal:/our-work'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-our-work-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7230726d-683b-56f2-9941-dcf74dba6374
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sample case study: Halden Freight'
+                      options: {  }
+                      target_uuid: 55528e1c-10dc-5fe3-822a-e5aa3ec74c93
+                      uri: 'internal:/our-work/halden-freight'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-our-work-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a25983d5-23cc-5d82-a7ee-e09bb9476c5f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sample case study: Brannock Transport, one year on'
+                      options: {  }
+                      target_uuid: b654917b-de69-57d6-be02-4fe9e5c472cc
+                      uri: 'internal:/our-work/brannock-transport'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-our-work-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 32333222-9808-53cd-a7d3-f123245b988b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sample case study: Castleford Manufacturing'
+                      options: {  }
+                      target_uuid: ac2737aa-5290-598c-a01e-eb9df7601dbb
+                      uri: 'internal:/our-work/castleford-manufacturing'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-our-work-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 10f19221-5c7c-54dc-8557-2f35f9e50019
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: About
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c4012b4-bfc5-5721-b0be-71136642a999
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: About
+                      options: {  }
+                      target_uuid: 4f800bd5-e429-5abc-b8a2-8d6d1a2f3b44
+                      uri: 'internal:/about'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40fe8233-9260-5130-a112-e89d3f349c65
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How we work'
+                      options: {  }
+                      target_uuid: 6d14c67d-5b54-587f-bcb7-c8fefb51f02a
+                      uri: 'internal:/about/how-we-work'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i2
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 90858017-8abc-55b7-b746-bc34c040f32c
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Insights
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21090410-e735-5881-a9c6-894e10e312f2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Insights
+                      options: {  }
+                      target_uuid: 3aeeab69-9e09-50ee-a0c5-152eb796c521
+                      uri: 'internal:/insights'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c38e7d70-d79c-568d-a717-fda02dfa18f3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The two-week operations review, explained'
+                      options: {  }
+                      target_uuid: 5816b78e-f0eb-5c94-b0d1-fd436d992ed5
+                      uri: 'internal:/insights/two-week-review'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 23444261-9023-51e0-9744-4d16f2ec68d2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why your process document is not your process'
+                      options: {  }
+                      target_uuid: 3b89910f-337d-5c32-8f47-b6770449aeaf
+                      uri: 'internal:/insights/process-document'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c1a058e-2610-5627-9402-f26767a90629
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why we say no to about a third of inquiries'
+                      options: {  }
+                      target_uuid: 5cbd50a6-1c3f-5089-a820-0073a0af992b
+                      uri: 'internal:/insights/saying-no'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69b6a71d-0c64-5b5d-af18-1f4f7fd1a84d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 602efdf9-7840-564c-9142-6b8b1b20e80b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3e4079e0-5637-522a-9b79-cd9bf84b362f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Book a call'
+                      options: {  }
+                      target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfafed9a-eb94-5a51-b1bb-07a06c41f8f8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 4006758e-565a-5d9f-a348-325470b79d4d
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i3
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

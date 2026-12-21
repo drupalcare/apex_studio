@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:fd1a6e93-f1be-5619-83b3-3a71fc412881'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-about-how-we-work
+id: apex_studio_hero_about_how_we_work
+theme: apex_studio
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:fd1a6e93-f1be-5619-83b3-3a71fc412881'
+settings:
+  id: 'block_content:fd1a6e93-f1be-5619-83b3-3a71fc412881'
+  label: 'Hero: /about/how-we-work'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about/how-we-work

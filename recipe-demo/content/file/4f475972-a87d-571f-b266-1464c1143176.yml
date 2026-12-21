@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4f475972-a87d-571f-b266-1464c1143176
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-time-findings-scene-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-time-findings-scene-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26719
+  status:
+    -
+      value: true

@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:fe0145a7-f07f-52bf-81ce-2615ebf4ef00'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-services-operations-review
+id: apex_studio_hero_services_operations_review
+theme: apex_studio
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:fe0145a7-f07f-52bf-81ce-2615ebf4ef00'
+settings:
+  id: 'block_content:fe0145a7-f07f-52bf-81ce-2615ebf4ef00'
+  label: 'Hero: /services/operations-review'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /services/operations-review

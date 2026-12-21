@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ec1007a4-d34d-54ae-83a3-bd3e090e77c1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-article-no-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-article-no-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 25360
+  status:
+    -
+      value: true

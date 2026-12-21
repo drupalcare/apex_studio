@@ -1,0 +1,72 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: df724f3c-e4f9-5bde-8b9a-221c06224397
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /our-work/brannock-transport'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9c4adb4e-39df-5224-842d-d6e588675d78
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We went back to Brannock a year after we left and measured again. One of the two changes was still in use. We explain why the other did not hold.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Sample case study: Brannock Transport'
+          pb_content_svg_hero:
+            -
+              value: 'apex_studio:studio-brannock-f3f6a0'
+          pb_content_title:
+            -
+              value: 'One change held, one did not'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

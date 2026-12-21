@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ad681b4d-3565-58e3-a22e-f6ee0b8b15bd
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How much of our team’s time will this take?'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-much-of-our-team-s-time-will-this-take
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>About an hour for each person we interview, plus a two-hour findings session for the leadership team.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How much of our team’s time will this take?'

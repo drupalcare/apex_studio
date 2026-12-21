@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 59b75e43-9488-551b-a5cc-705c2d07dddb
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'We turned down more work this year than last'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-we-turned-down-more-work-this-year-than-last
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Saying no'
+  fw_row_text:
+    -
+      value: '<p>Eleven engagements. We published the reasons, because they are more useful than the number.</p>'
+      format: fw_basic

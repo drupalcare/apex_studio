@@ -1,0 +1,268 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: c5d44137-71b2-5503-b421-a8573599a8af
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Visit or call'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b1f55e8a-0749-5e39-8ba5-5669ef066323
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Visit or call</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e4fe5959-f90c-59a5-98b5-774764c916e8
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>118 Remington Street, Suite 300, Fort Collins, Colorado 80524</p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_studio:material/location_on-289c5209'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 579bc270-c9b2-5b01-b59f-e935f9e9f4a3
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Monday to Friday, 8am to 5pm Mountain</p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_studio:material/schedule-8f214f1e'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c3f16398-4303-5d57-806d-58e729a50a8a
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="tel:+19705550148">970-555-0148</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_studio:material/call-c9d15eb1'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5601914-94af-592b-a9df-abc3632877d6
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="mailto:hello@apexstudio.example">hello@apexstudio.example</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_studio:material/mail-485afa8a'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f586dcb8-c7fe-5996-b8da-f944ec000d45
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What happens after ninety days?'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-happens-after-ninety-days
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>We come back for a check-in at no charge. If the number has not moved, we keep working until it does.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What happens after ninety days?'

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 296957ad-9e06-5006-b152-2cb6cd346d5e
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Two consultants joined in July'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-two-consultants-joined-in-july
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: People
+  fw_row_text:
+    -
+      value: '<p>Both came from inside operations teams rather than from consulting, which is the only hiring rule we have.</p>'
+      format: fw_basic

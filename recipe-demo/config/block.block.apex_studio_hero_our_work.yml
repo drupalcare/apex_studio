@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:d385e22a-bcf4-5276-b536-2a9374ca480b'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-our-work
+id: apex_studio_hero_our_work
+theme: apex_studio
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:d385e22a-bcf4-5276-b536-2a9374ca480b'
+settings:
+  id: 'block_content:d385e22a-bcf4-5276-b536-2a9374ca480b'
+  label: 'Hero: /our-work'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /our-work

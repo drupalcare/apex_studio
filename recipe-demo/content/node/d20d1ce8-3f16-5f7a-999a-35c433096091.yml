@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d20d1ce8-3f16-5f7a-999a-35c433096091
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The retainer minimum is going from one month to three'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-retainer-minimum-is-going-from-one-month-to-three
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The retainer minimum is going from one month to three"}'
+  fw_row_kicker:
+    -
+      value: Fees
+  fw_row_text:
+    -
+      value: '<p>One month was not long enough to be worth the setup, and we were extending most of them anyway.</p>'
+      format: fw_basic

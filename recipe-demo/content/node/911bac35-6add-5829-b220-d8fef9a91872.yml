@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 911bac35-6add-5829-b220-d8fef9a91872
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do you sign our contract or yours?'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-you-sign-our-contract-or-yours
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yours, in almost every case. We have a two-page agreement if you would rather not draft one.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do you sign our contract or yours?'

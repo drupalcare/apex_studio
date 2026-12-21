@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:ea74320a-d18f-58ca-8017-55ee21983371'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-services-process-design
+id: apex_studio_hero_services_process_design
+theme: apex_studio
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:ea74320a-d18f-58ca-8017-55ee21983371'
+settings:
+  id: 'block_content:ea74320a-d18f-58ca-8017-55ee21983371'
+  label: 'Hero: /services/process-design'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /services/process-design

@@ -1,0 +1,48 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_studio
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_studio_page_title
+theme: apex_studio
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about
+      /about-this-design
+      /about/how-we-work
+      /contact
+      /insights
+      /insights/process-document
+      /insights/saying-no
+      /insights/two-week-review
+      /not-found
+      /our-work
+      /our-work/brannock-transport
+      /our-work/castleford-manufacturing
+      /our-work/halden-freight
+      /search
+      /services
+      /services/advisory
+      /services/operations-review
+      /services/process-design
+      /sitemap
+      /user/login

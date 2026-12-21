@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7df47f82-86b0-5356-b2ed-c0240c73a1df
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-brannock-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-brannock-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14469
+  status:
+    -
+      value: true

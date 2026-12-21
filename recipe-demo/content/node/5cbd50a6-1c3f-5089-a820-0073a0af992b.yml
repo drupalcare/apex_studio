@@ -1,0 +1,870 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5cbd50a6-1c3f-5089-a820-0073a0af992b
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    ec1007a4-d34d-54ae-83a3-bd3e090e77c1: file
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+    5816b78e-f0eb-5c94-b0d1-fd436d992ed5: node
+    3b89910f-337d-5c32-8f47-b6770449aeaf: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why we say no to about a third of inquiries'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-saying-no
+  path:
+    -
+      alias: /insights/saying-no
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>When someone calls to ask about a review, we spend the first half hour trying to find out whether it is the right thing to buy. About a third of the time it is not, and we say so. This is how we decide, and what we do instead.</p><h2>Some problems are not ours to fix</h2><p>A review looks at how work moves through a business. It does not fix a pricing problem, a hiring problem or a disagreement between two owners, however much those problems show up as slow work.</p><p>If the real trouble sits there, a review would find it, hand you a map and leave you with the same trouble. It is better to hear that on the first call than in the findings session.</p><h2>When software is the answer</h2><p>Sometimes the slow step is slow because the tool is wrong. Then the honest advice is to change the tool, and a process project would be a poor use of your money.</p><p>We do not resell software and take no commission from any vendor, so we can say this plainly. Our systems consultant checks whether new software would help, and has talked more clients out of it than into it.</p><h2>When the timing is wrong</h2><p>A review needs about an hour from each person we interview and two hours from your leaders. In the middle of a move, a merger or the busiest month of the year, that hour is hard to find.</p><p>We would rather suggest a later date than run a review that people resent. A review that nobody has time for produces a map that nobody reads.</p><h2>What we do instead</h2><p>If we are not the right people, we say so and, where we can, suggest who is.</p><p>Sometimes the answer is smaller than a review: two or three changes you can make yourselves. We say that too. It does not make us money, but it is what we would want to hear if we were calling someone like us.</p><p>If a review would be the wrong thing to buy, the kindest thing we can do is say so on the first call.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'Two letters in a tray and a third set aside'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: ec1007a4-d34d-54ae-83a3-bd3e090e77c1
+  apex_published_date:
+    -
+      value: '2026-09-08T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e233f894-6454-5c6c-b7ba-eecfc278cf97
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 06b5cce8-b462-546c-9d1a-020247353b81
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>When someone calls to ask about a review, we spend the first half hour trying to find out whether it is the right thing to buy. About a third of the time it is not, and we say so. This is how we decide, and what we do instead.</p><p>By Grace Lindqvist, Operations Manager.</p><p>September 8, 2026</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Why we say no to about a third of inquiries'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-saying-no-lead-beside-the-article-drawing-i1 pb-pattern pb-pattern--simple-lead'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dcac8c9e-8fad-5d12-aa80-704916c07819
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-no-56cad5'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-lead-beside-the-article-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2e97b4fe-e0ea-574f-b6bd-d3babc218938
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4db6d276-53cb-55f6-81cb-399dace758ef
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'In this article'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d95f937b-af2e-54e2-8e59-f796cc6a916a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#some-problems-are-not-ours-to-fix'
+                              title: 'Some problems are not ours to fix'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 00045b8a-b57c-5b16-84b8-b08ec9f3ef8d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#when-software-is-the-answer'
+                              title: 'When software is the answer'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b697f4c5-94d4-5d22-85fc-fc75e448e667
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#when-the-timing-is-wrong'
+                              title: 'When the timing is wrong'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f91f19a0-a860-5177-a7b1-1dabf7b2f705
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#what-we-do-instead'
+                              title: 'What we do instead'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i1-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59af319d-a0e3-5644-9f20-82484e217d90
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thirty minutes on the phone will tell you, and we will say so if it is not.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Book a call'
+                      options: {  }
+                      target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'Not sure it is an operations problem?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3f9bc1ba-7ecd-5ecb-a895-97c8742e7fca
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="some-problems-are-not-ours-to-fix">Some problems are not ours to fix</h2><p>A review looks at how work moves through a business. It does not fix a pricing problem, a hiring problem or a disagreement between two owners, however much those problems show up as slow work.</p><p>If the real trouble sits there, a review would find it, hand you a map and leave you with the same trouble. It is better to hear that on the first call than in the findings session.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7cbbde36-af37-5c56-a3dc-519bd7fcd795
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="when-software-is-the-answer">When software is the answer</h2><p>Sometimes the slow step is slow because the tool is wrong. Then the honest advice is to change the tool, and a process project would be a poor use of your money.</p><p>We do not resell software and take no commission from any vendor, so we can say this plainly. Our systems consultant checks whether new software would help, and has talked more clients out of it than into it.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d867545a-843b-5590-b5f8-1fa58d50b73f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="when-the-timing-is-wrong">When the timing is wrong</h2><p>A review needs about an hour from each person we interview and two hours from your leaders. In the middle of a move, a merger or the busiest month of the year, that hour is hard to find.</p><p>We would rather suggest a later date than run a review that people resent. A review that nobody has time for produces a map that nobody reads.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65127df9-0a92-58a0-8b3a-4a2d755c53c9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="what-we-do-instead">What we do instead</h2><p>If we are not the right people, we say so and, where we can, suggest who is.</p><p>Sometimes the answer is smaller than a review: two or three changes you can make yourselves. We say that too. It does not make us money, but it is what we would want to hear if we were calling someone like us.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-body-beside-a-sticky-aside-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5703f20a-6104-55fd-a039-7fd4ffb7e1f5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4efd3efd-7ccf-55ce-87e2-ef01af7bc897
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-team-grace-60ba53'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-pull-quote-on-teal-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fe83f8ca-43f0-5653-a30e-cd7a95e36316
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<blockquote><p>If a review would be the wrong thing to buy, the kindest thing we can do is say so on the first call.</p></blockquote><p>Grace Lindqvist, Operations Manager, APEX Studio</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-saying-no-pull-quote-on-teal-i2 pb-pattern pb-pattern--simple-pull-quote'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2088b426-d71a-5fc0-8cc6-ad2f152474ab
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf9474a2-088b-5688-9a2d-2759eabc0c79
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What the fourteen days contain, day by day, including the parts that are just reading.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5816b78e-f0eb-5c94-b0d1-fd436d992ed5
+                      uri: 'internal:/insights/two-week-review'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-two-weeks-e20cb1'
+                  pb_content_title:
+                    -
+                      value: 'The two-week operations review, explained'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-more-articles-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f3c1ab4b-4e11-5d81-a20e-ac8accb6425b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The written procedure is almost never what happens, but it is still worth reading.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3b89910f-337d-5c32-8f47-b6770449aeaf
+                      uri: 'internal:/insights/process-document'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-process-a74f09'
+                  pb_content_title:
+                    -
+                      value: 'Why your process document is not your process'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-saying-no-more-articles-i2
+          pb_content_title:
+            -
+              value: 'More articles'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 68d20c75-556e-5a61-822e-f1d0d88eabe7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Thirty minutes, no slides, no obligation. If a review is the wrong thing to buy, we will say so.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Start with a conversation, not a proposal.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'When someone calls to ask about a review, we spend the first half hour trying to find out whether it is the right thing to buy. About a third of the time it is not, and we say so. This is how we decide, and what we do instead.'
+  field_meta_tags:
+    -
+      value: '{"description":"Some problems are not operations problems, and a review would be the wrong thing to sell. Grace Lindqvist on why we turn some inquiries away."}'

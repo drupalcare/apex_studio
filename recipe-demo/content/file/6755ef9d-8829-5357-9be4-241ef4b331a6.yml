@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6755ef9d-8829-5357-9be4-241ef4b331a6
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: studio-article-two-weeks-art.png
+  uri:
+    -
+      value: 'public://hatchout/studio-article-two-weeks-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22798
+  status:
+    -
+      value: true

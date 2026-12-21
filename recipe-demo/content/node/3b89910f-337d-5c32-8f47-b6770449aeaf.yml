@@ -1,0 +1,810 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3b89910f-337d-5c32-8f47-b6770449aeaf
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    48e21b24-7bd2-57d2-a93b-bdf44c722080: file
+    3394f42d-0950-51da-b0e4-f61a580d620b: node
+    5816b78e-f0eb-5c94-b0d1-fd436d992ed5: node
+    5cbd50a6-1c3f-5089-a820-0073a0af992b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why your process document is not your process'
+  created:
+    -
+      value: 1797226883
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-process-document
+  path:
+    -
+      alias: /insights/process-document
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Most businesses have a process document somewhere, and many of them are out of date soon after they are printed. That is not a failure of the people who wrote it. It is what writing things down does, and it is why we read the document and then go and watch.</p><h2>What the document is for</h2><p>A process document records what a group of people agreed to do at one moment. That has real value. It is how a new hire learns the rules, and it is what you point to when two people remember a decision differently.</p><p>What it cannot do is stay current by itself. The day after it is approved, somebody finds a faster way to do one step, and nobody goes back to change the page.</p><h2>Where it and the work part ways</h2><p>The gaps are small at first. A step is skipped because the person who used to check it left. A form is filled in twice because the second system is the one people trust. An approval is given by message because the approver is rarely at a desk.</p><p>None of these is careless. Each one was a sensible answer to a real problem, and each one stays invisible until somebody sits with the work for a day and writes down what happens.</p><h2>How we read one</h2><p>We read the document first, and slowly, because it tells us what the business believes. Then we mark every step that we cannot see anyone doing and every step we see that is not on the page.</p><p>We do not treat the differences as errors. They are questions. Why does this step exist? Who asked for it? What would break if we dropped it? The answers are usually more useful than the document.</p><h2>What to do with the gap</h2><p>Sometimes the document is right and the work has drifted, and the fix is to bring the work back. More often the work found something better, and the document should catch up.</p><p>Either way, the person who owns the document should be the person who does the work, or sits next to them. A document owned by someone far from the work is likely to be wrong again within a season.</p><p>A process document tells you what people agreed to do. Watching the work tells you what they do.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A tidy printed flowchart beside the winding route people really take'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 48e21b24-7bd2-57d2-a93b-bdf44c722080
+  apex_published_date:
+    -
+      value: '2026-10-06T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b7445e0-09f3-5e67-bc2b-fa2f397cd5bb
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99969dc1-55cd-58c4-83de-ed02fe25c064
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>Most businesses have a process document somewhere, and many of them are out of date soon after they are printed. That is not a failure of the people who wrote it. It is what writing things down does, and it is why we read the document and then go and watch.</p><p>By Tom Brennan, Senior Consultant.</p><p>October 6, 2026</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Why your process document is not your process'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-process-document-lead-beside-the-article-drawing-i1 pb-pattern pb-pattern--simple-lead'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bd9addc5-6f5c-5803-a785-21386291a920
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-process-a74f09'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-lead-beside-the-article-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2ca7f9d8-9ef5-5ee9-aaaf-9eecad92485c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 57d9ab6e-3195-542a-a2d9-a753e71cbefa
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_title:
+                    -
+                      value: 'In this article'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 812b47e6-be6e-5ec2-836d-a172a1a47fe2
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#what-the-document-is-for'
+                              title: 'What the document is for'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a9bbd4d5-36a7-59b5-8fd3-bc3d56ef1c8d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#where-it-and-the-work-part-ways'
+                              title: 'Where it and the work part ways'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 24e2ff3a-63f4-5a64-b08c-a3c46956ce92
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#how-we-read-one'
+                              title: 'How we read one'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1f9c32c-1fdd-5f97-b17f-ceb9cf84a1f4
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#what-to-do-with-the-gap'
+                              title: 'What to do with the gap'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i1-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8489fffb-f53f-54da-bd85-9a20cd3028ca
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>Thirty minutes on the phone will tell you whether a review is worth it.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Book a call'
+                      options: {  }
+                      target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'Not sure what really happens?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5dd7d6f7-1338-5402-86a0-33ee1bf65610
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="what-the-document-is-for">What the document is for</h2><p>A process document records what a group of people agreed to do at one moment. That has real value. It is how a new hire learns the rules, and it is what you point to when two people remember a decision differently.</p><p>What it cannot do is stay current by itself. The day after it is approved, somebody finds a faster way to do one step, and nobody goes back to change the page.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f73279d5-940e-5b0f-a9b6-1e405638b5b7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="where-it-and-the-work-part-ways">Where it and the work part ways</h2><p>The gaps are small at first. A step is skipped because the person who used to check it left. A form is filled in twice because the second system is the one people trust. An approval is given by message because the approver is rarely at a desk.</p><p>None of these is careless. Each one was a sensible answer to a real problem, and each one stays invisible until somebody sits with the work for a day and writes down what happens.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93b51d28-3dc1-5746-a452-1786640c9926
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="how-we-read-one">How we read one</h2><p>We read the document first, and slowly, because it tells us what the business believes. Then we mark every step that we cannot see anyone doing and every step we see that is not on the page.</p><p>We do not treat the differences as errors. They are questions. Why does this step exist? Who asked for it? What would break if we dropped it? The answers are usually more useful than the document.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 74569edc-1abc-5a45-ae99-79cfa15fed20
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="what-to-do-with-the-gap">What to do with the gap</h2><p>Sometimes the document is right and the work has drifted, and the fix is to bring the work back. More often the work found something better, and the document should catch up.</p><p>Either way, the person who owns the document should be the person who does the work, or sits next to them. A document owned by someone far from the work is likely to be wrong again within a season.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-body-beside-a-sticky-aside-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a8b2ba2c-fe95-5f8f-a448-f842944d649b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 207a0727-94f4-5e89-ab64-cd9fef011113
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-team-tom-7098bd'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-pull-quote-on-teal-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df917498-01db-55f1-b135-af44e6431165
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<blockquote><p>A process document tells you what people agreed to do. Watching the work tells you what they do.</p></blockquote><p>Tom Brennan, Senior Consultant, APEX Studio</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-process-document-pull-quote-on-teal-i2 pb-pattern pb-pattern--simple-pull-quote'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9b902b64-588f-51a1-86b2-3002781581f9
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67b2a955-8590-55d8-9aa6-8aaba0ed0120
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>What the fourteen days contain, day by day, including the parts that are just reading.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5816b78e-f0eb-5c94-b0d1-fd436d992ed5
+                      uri: 'internal:/insights/two-week-review'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-two-weeks-e20cb1'
+                  pb_content_title:
+                    -
+                      value: 'The two-week operations review, explained'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-more-articles-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bea5dab3-5a8b-5214-8217-9656eabe3373
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>Some problems are not operations problems. A review would be the wrong thing to sell you.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5cbd50a6-1c3f-5089-a820-0073a0af992b
+                      uri: 'internal:/insights/saying-no'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_studio:studio-article-no-56cad5'
+                  pb_content_title:
+                    -
+                      value: 'Why we say no to about a third of inquiries'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-process-document-more-articles-i2
+          pb_content_title:
+            -
+              value: 'More articles'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 396fc7ae-e8b5-59a4-ae6f-f678fd9f1cc1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>Thirty minutes, no slides, no obligation. If a review is the wrong thing to buy, we will say so.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a call'
+              options: {  }
+              target_uuid: 3394f42d-0950-51da-b0e4-f61a580d620b
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Start with a conversation, not a proposal.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Most businesses have a process document somewhere, and many of them are out of date soon after they are printed. That is not a failure of the people who wrote it. It is what writing things down does, and it is why we read the document and then go and watch.'
+  field_meta_tags:
+    -
+      value: '{"description":"The written procedure is almost never what happens, but it is still worth reading. Tom Brennan explains how we read one, and what to do with the gap."}'

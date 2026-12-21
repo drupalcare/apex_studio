@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d6ca3aa3-5b99-560b-b58f-de24eb52e483
+  bundle: fw_list_row
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'We are not putting an AI notetaker in your meetings'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-we-are-not-putting-an-ai-notetaker-in-your-meetings
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Client privacy'
+  fw_row_text:
+    -
+      value: '<p>Several clients asked. The answer is no, because people speak differently when a recorder is running.</p>'
+      format: fw_basic
