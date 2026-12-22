@@ -252,7 +252,6 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-method .hx-sc-features-two-columns-layout:nth-child(4),
@@ -277,7 +276,6 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-method .hx-sc-prose-simple-action-band,
@@ -303,7 +301,6 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-home .hx-sc-features-two-columns-kinetic {
@@ -321,7 +318,6 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-method .hx-sc-features-grid-layout,
@@ -341,7 +337,6 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 /* Prices: the amount in the accent, light rules between the rows. */

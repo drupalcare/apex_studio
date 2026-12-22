@@ -422,22 +422,6 @@
   margin-block-end: 0.35rem;
 }
 
-@media (min-width: 992px) {
-  .hx-pg-contact.hx-pg-contact .pb-sl-two-col--sticky-aside .pb-two-columns {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    column-gap: 3rem;
-  }
-}
-
-.hx-pg-contact.hx-pg-contact .paragraphs-bundles.pb-sl-two-col--sticky-aside {
-  padding-block: clamp(56px, 6.6vw, 100px);
-}
-
-.hx-pg-contact.hx-pg-contact .pb-sl-two-col--sticky-aside .pb-two-columns h2.pb-content__title {
-  margin: 0 0 16px;
-  font-size: 1.75rem;
-}
-
 .hx-pg-error-page.hx-pg-error-page .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
   grid-template-columns: minmax(0, 1fr);
   padding: 0;
@@ -685,7 +669,7 @@
 
 /* The fluid base size is set on body, so main takes the base token explicitly. */
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.125rem;
 
     font-size: var(--apex-text-base);
@@ -2424,4 +2408,43 @@ body[class] .apex-page .apex-main .apex-main__slot-inner.apex-main__slot-inner:h
   body .apex-page .apex-main .hx-pg-contact-book-a-call .pb-sl-text--lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede h1.pb-content__title {
     font-size: clamp(2.5rem, 1.4rem + 3.9vw, 4.5rem);
   }
+}
+
+/* The band bleeds to the full width of the page; the colour of each band is in the scheme file. */
+.apex-page .hx-pg-about-design .hx-sc-facts-widget-spec,
+.apex-page .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio,
+.apex-page .hx-pg-about .hx-sc-band-tabs-contents,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-layout:nth-child(1),
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-features-grid-icon-stats,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-cards-card-pair,
+.apex-page .hx-pg-listing-insights .hx-sc-features-grid-media-cards,
+.apex-page .hx-pg-listing-our-work .hx-sc-band-tabs-folder,
+.apex-page .hx-pg-service-detail .hx-sc-band-tabs-contents,
+.apex-page .hx-pg-service-detail .hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-landing-services .hx-sc-intro-simple-table,
+.apex-page .hx-pg-landing-services .hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-home .hx-sc-band-tabs-folder,
+.apex-page .hx-pg-about-method .hx-sc-features-two-columns-layout:nth-child(4),
+.apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-about .hx-sc-rows-vvjb-ledger,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-layout:nth-child(3),
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-contact-book-a-call .hx-sc-intro-simple-lede,
+.apex-page .hx-pg-listing-our-work .hx-sc-features-grid-figures,
+.apex-page .hx-pg-home .hx-sc-features-two-columns-layout:nth-child(4),
+.apex-page .hx-pg-about-method .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-about .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-insights .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-our-work .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-service-detail .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-services .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-home .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-home .hx-sc-features-two-columns-kinetic,
+.apex-page .hx-pg-about-method .hx-sc-features-grid-layout,
+.apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-about .hx-sc-band-grid {
+  clip-path: inset(0 -100vmax);
 }
