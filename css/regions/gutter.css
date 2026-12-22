@@ -1,13 +1,6 @@
 /**
  * @file
- * APEX Studio: the side gutter of every region, fluid as in the mockup.
- *
- * Source: the approved mockup, mockups/view/studio/v001/home.html (--st-edge:
- * clamp(1.25rem, 4vw, 3rem); the 90rem centring part is APEX's own max width).
- * Verdict (CSS-10): SUB; APEX's region padding setting is one fixed value or a
- * fluid scale that stays near 16px. This sets the variable APEX's regions read
- * (--apex-region-padding-inline, apex_theme/css/base/apex-tokens.css:191),
- * inside the page only (.apex-page), as apex_government/css/regions/gutter.css does.
+ * APEX Studio: the side gutter of every region, fluid.
  */
 
 @layer apex.subtheme {

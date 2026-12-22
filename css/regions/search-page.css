@@ -1,10 +1,6 @@
 /**
  * @file
- * APEX Studio: the search form on the search page (/search, APEX's apex_search view), layout and type only.
- * Values from the mockup's search page (hatchout_eggs/mockups/sites/s/studio/_work/search-results.html, .apex-wg-search):
- * label 17px bold above a full-width 48px field, a 48px button beside it, 16px apart. Colors: the region roles (CSS-98).
- * Every selector names the search view, so no other form changes.
- * Outside any cascade layer: core's .form--inline .form-item float and display rules sit in no layer, so layered rules lose.
+ * APEX Studio: the search form on the search page, layout and type only.
  */
 
 /* The form is a flex row in APEX; its one child takes the whole row. */
@@ -15,7 +11,6 @@
   gap: 1rem;
 }
 
-/* Core's clearfix ::after is a flex item here and would add one more 16px gap. */
 .view-apex-search .views-exposed-form .exposed-form::after {
   display: none;
 }
@@ -46,7 +41,6 @@
 
 .view-apex-search .views-exposed-form .form-actions {
   margin: 0;
-  /* The actions wrapper holds one visible button; APEX's flex gap would add 14px after it. */
   gap: 0;
 }
 
@@ -61,7 +55,7 @@
   min-block-size: 48px;
 }
 
-/* Phones: the button drops under the field (mockup at 390: form 139px tall). */
+/* Phones: the button drops under the field. */
 @media (max-width: 47.99rem) {
   .view-apex-search .views-exposed-form .exposed-form {
     flex-direction: column;
@@ -73,14 +67,10 @@
   }
 }
 
-/* The search page has no Paragraphs Bundles section to break out of the main slot, so the slot's own side padding
- * doubles the page gutter (96px at 1440). The mockup keeps one gutter: 48px at 1440. */
 .apex-main__slot-inner:has(.view-apex-search) {
   padding-inline: 0;
 }
 
-/* The search page heading is the mockup's system-page title (.sys__title): fluid 33.6px to 51.2px, bold, line 1.1,
- * on the page gutter with no extra inset. The block class is the search page's own (package above_search block). */
 .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro,
 .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro .pb-simple__inner,
 .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro .pb-content__full {
@@ -88,7 +78,6 @@
   padding-inline: 0;
 }
 
-/* One class above pb/page-title.css's intro title rule (0,4,1), which sets the larger page-head size. */
 .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
   margin: 0;
   font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);

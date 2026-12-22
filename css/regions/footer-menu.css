@@ -1,21 +1,14 @@
 /* cspell:ignore fmenu */
 /**
  * @file
- * APEX Studio: the footer menu (the nav_footer region), layout and type only.
- *
- * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-fmenu).
- * Verdicts (CSS-10): SUB; no APEX setting gives the row spacing or the underline.
- * Scoped by the region class: the block class hx-sc-menu is shared with the
- * off-canvas menu (CSS-23, CSS-68). At most 0,2,0 (CSS-88).
+ * APEX Studio: the footer menu, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* The region's own padding goes; the row carries 20px above and below, under the 1px line (mockup .st-fmenu: padding-block 1.25rem, 81px in all). */
   .apex-nav-footer .apex-container__inner {
     padding-block: 0;
   }
 
-  /* One row from the left, 8px between rows and 32px between links, a 1px line on top (its color: the scheme file). */
   .apex-nav-footer .apex-menu__menubar {
     justify-content: flex-start;
     gap: var(--apex-px8) var(--apex-px32);
@@ -24,9 +17,6 @@
     border-style: solid;
   }
 
-  /* Links with no padding, 40px rows, underlined, regular weight, as in the mockup (it measured 12px and 8px padding, 50px rows,
-     no underline, Home at 700). The variables are scoped to .apex-menu (apex_menu/css/base/apex-menu-variables.css:30-49).
-     The old rule named .apex-menu__url-title, which the menu templates do not output, so it matched nothing. */
   .apex-nav-footer .apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -39,7 +29,6 @@
     text-decoration-line: underline;
   }
 
-  /* Icons 1.2em (21px at 18px) with 8px before the label, as in the mockup (.st-fmenu a: gap .5rem). Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
   .apex-nav-footer .apex-menu__icon {
     inline-size: 1.2em;
     block-size: 1.2em;

@@ -3,12 +3,7 @@
  * @file
  * APEX Studio: PB Content in the teaser view mode (search results).
  *
- * PB Content is an open-layout content type: all of its content is the
- * pb_content_type_body paragraphs field, and Paragraphs Bundles ships its
- * teaser display disabled, so a teaser fell back to the whole page. This
- * prints the same markup as apex_theme's node.html.twig, but its content is
- * only the apex_search excerpt: PB Content's display fields (width, opacity,
- * background) and links are layout settings, not text for a result row.
+ * Prints apex_theme's node markup with only the apex_search excerpt as content.
  */
 #}
 {% set classes = [
@@ -46,15 +41,7 @@
           {{ author_picture }}
         </div>
       {% endif %}
-        {#
-          `date` is the rendered `created` field (NodeThemeHooks.php:159), a
-          human-formatted string with no machine-readable half, so
-          `<time datetime>` carries the timestamp from
-          `node.getCreatedTime()` (same pattern as comment.html.twig:147).
-          It is guarded because core sets `date` to '' when the `created`
-          element is not in the display, which would otherwise yield an empty
-          <time>.
-        #}
+        {# The date string has no machine-readable half; core sets it to '' when created is not displayed. #}
         <div{{ author_attributes.addClass('node__author-info') }}>
           {{ 'By'|t }} {{ author_name }}
           {%- if date %} |

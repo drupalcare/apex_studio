@@ -2,28 +2,9 @@
  * @file
  * APEX Studio: keeps "Book a call" in reach on small screens.
  *
- * Below the main menu's collapse breakpoint the header's "Book a call" link
- * sits inside the collapsed menu. This behavior copies that link's words and
- * address into one small fixed link at the bottom of the screen. The copy
- * steps aside (the hidden attribute) while:
- * - any other link to the same page is on screen, in any region (hero,
- *   main, footer), or the header link itself is on screen (the open menu);
- * - text or a control would sit under it, or within GAP pixels of it (owner
- *   rule: a button never sits on or touches text);
- * - the focused element would sit under it (WCAG 2.4.11).
- * While it is shown, html gets scroll-padding-block-end equal to the space it
- * takes, so content scrolled into view by focus is not hidden behind it.
- *
- * Hook: .hx-sc-main-menu .hx-sc-menu-call, the class this theme already
- * styles (css/regions/main-menu.css). No hook link, no markup. No JavaScript,
- * the page is as before.
- *
- * Breakpoint: the menu's own data-breakpoint (apex_menu reads the same,
- * apex/modules/apex_menu/js/components/apex-menu-utils.js:662-692), else
- * data-apex-breakpoint on html (apex/modules/apex_layout/src/Hook/
- * ApexLayoutHooks.php:156). "Below" uses APEX's 0.02px offset
- * (apex/modules/apex_layout/js/apex-sidebar-collapse.js, LayoutCssGenerator
- * MAX_WIDTH_OFFSET) so the two never both apply at the breakpoint itself.
+ * Below the menu's collapse breakpoint, copies the header's "Book a call" link
+ * into a fixed link that steps aside when it would cover text, a control or the
+ * focused element (owner rule: a button never sits on or touches text; WCAG 2.4.11).
  *
  * @param {Object} Drupal
  *   The Drupal global object.
@@ -147,8 +128,7 @@
     dock.href = href;
     dock.textContent = label;
     dock.hidden = true;
-    // Inside .apex-page, where the scheme's --r-button-* colors are defined
-    // (apex_theme/css/base/apex-variables-regions.css:81-92); body has none.
+    // Inside .apex-page, where the scheme's --r-button-* colors are defined.
     (document.querySelector('.apex-page') || document.body).appendChild(dock);
 
     const html = document.documentElement;

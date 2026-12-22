@@ -1,42 +1,31 @@
 /**
  * @file
- * APEX Studio: the main menu (in the header region), layout and type only.
- *
- * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-menu).
- * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
- * no APEX setting gives the label weight or the underline. Colors of the
- * underline are in css/scheme/apex_studio-scheme.css (CSS-87).
+ * APEX Studio: the main menu, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Semibold labels and an underline, shown on the current page (mockup 3px; 2px is the nearest token, CSS-36). */
   .hx-sc-main-menu .apex-menu__link {
     border-width: 0 0 var(--apex-px2);
     border-style: solid;
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Icons 21px (1.2em at 18px) with 7px before the label, as in the mockup. Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
   .hx-sc-main-menu .apex-menu__icon {
     inline-size: 1.2em;
     block-size: 1.2em;
     margin-inline-end: calc(var(--apex-px6) + var(--apex-border-thin));
   }
 
-  /* Main menu: 44px links with a 3px underline, as in the mockup (gap: see the 1200px block below). */
   .hx-sc-main-menu .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     border-block-end-width: calc(var(--apex-px2) + var(--apex-border-thin));
   }
 
-  /* "Book a call": a filled button with no underline, as in the mockup (colors: css/scheme/apex_studio-scheme.css). */
   .hx-sc-main-menu .hx-sc-menu-call {
     padding-inline: calc(var(--apex-px16) * 1.2);
     border-block-end-width: 0;
   }
 
-  /* Links with no padding, 44px high, 1.6vw apart (23px at 1440), as in the mockup (it measured 12px and 8px padding, 53px high).
-     Set only from the 1200px fold; the phone menu keeps APEX's padding (not measured). The variables are scoped to .apex-menu (apex_menu/css/base/apex-menu-variables.css:30-49). */
   @media (min-width: 75rem) {
     .hx-sc-main-menu.apex-menu {
       --apex-menu-padding-block: 0;
@@ -53,24 +42,16 @@
     }
   }
 
-  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (95px
-   * "Menu"); the open list drops under the header at full width. APEX puts the whole
-   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
-   * (apex_theme css/base/apex-svg-toggle.css:21). */
   @media (max-width: 74.9988rem) {
-    /* The open list's links are 18px with no padding above or below on every screen below the fold, as in the mockup (APEX's fluid base gives 14 to 15px). */
     .hx-sc-main-menu.apex-menu {
       --apex-menu-font-size: 1.125rem;
       --apex-menu-padding-block: 0;
     }
 
-    /* Below the fold no APEX rule reads that variable on the link (measured 15px at 390, the body size), so the link
-     * reads it here. */
     .hx-sc-main-menu .apex-menu__link {
       font-size: var(--apex-menu-font-size);
     }
 
-    /* 44px rows, as in the mockup. */
     .hx-sc-main-menu .apex-menu__responsive .apex-menu__link {
       min-block-size: calc(var(--apex-px48) - var(--apex-px4));
     }

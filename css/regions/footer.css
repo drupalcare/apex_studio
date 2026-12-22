@@ -1,23 +1,15 @@
 /**
  * @file
- * APEX Studio: the footer columns (footer first, second and third), layout and type only.
- *
- * Source: the approved mockup, mockups/view/studio/v001/home.html (.st-foot).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB; no APEX or PB setting gives these heading sizes or the
- * link underline. Selectors start from the blocks' own classes from the package
- * (CSS-74), at most 0,2,0 (CSS-88); no region box is styled (CSS-28, CSS-85).
+ * APEX Studio: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
   :where(.apex-footer, .apex-nav-footer) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* Footer box: 64px above and 48px below the columns, no padding inside a column (mockup .st-foot: padding-block 4rem 3rem). */
   .apex-footer .apex-footer__inner {
     padding-block: calc(var(--apex-px48) + var(--apex-px16)) var(--apex-px48);
   }
@@ -26,7 +18,6 @@
     padding-block: 0;
   }
 
-  /* Copyright bar: 20px above and below, 16px text, text and credit wrap as whole pieces 8px / 32px apart (mockup .st-copy and its flex row). */
   .apex-copyright .apex-container__inner {
     padding-block: var(--apex-px20);
   }
@@ -44,7 +35,6 @@
     flex: 0 1 auto;
   }
 
-  /* Column headings: 24px (1.5rem, as in the mockup) with 16px below. */
   .hx-sc-footer-block-block-studio-footer-brand h2,
   .hx-sc-footer-block-block-studio-footer-visit h2,
   .hx-sc-social-links h2 {
@@ -53,12 +43,11 @@
     line-height: 1.1;
   }
 
-  /* The brand text holds to 40 characters a line, as in the mockup (it measured 540px wide against 358px). */
   .hx-sc-footer-block-block-studio-footer-brand p {
     max-inline-size: 40ch;
   }
 
-  /* Contact lines: the icon beside its words, as in the mockup (the icon size is the PB field, its smallest). */
+  /* Contact lines: the icon beside its words. */
   .hx-sc-footer-block-block-studio-footer-visit :where(.pb-icon) .pb-icon__inner {
     justify-content: flex-start;
   }
@@ -74,7 +63,6 @@
     margin: 0;
   }
 
-  /* Social links: one per line, labels underlined like the other footer links. */
   .hx-sc-social-links .apex-social__list {
     flex-direction: column;
     align-items: flex-start;
@@ -82,7 +70,6 @@
     padding: 0;
   }
 
-  /* Each link 42px high (6px above and below the 30px line), a 28px icon and .7em before the 18px label, no padding, as in the mockup (.st-foot li a: min-height 2.6rem, gap .7rem). */
   .hx-sc-social-links .apex-social__link {
     gap: 0.7em;
     padding-block: var(--apex-px6);
@@ -99,7 +86,6 @@
     text-decoration-line: underline;
   }
 
-  /* Footer logo: a 72px light tile (10px around a 52px logo), 24px above the name, as in the mockup (the logo: a 72px image box with .6rem padding, 1rem margin and the line gap under an inline image). The link is a block so no empty text line is added under the tile (tile color: css/scheme/apex_studio-scheme.css). */
   .hx-sc-site-logo-footer .site-logo {
     display: block;
   }
@@ -117,7 +103,7 @@
     block-size: calc(var(--apex-px48) + var(--apex-px4));
   }
 
-  /* Footer columns 5fr, 4fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  /* APEX's three-column presets are equal or 1-2-1, so the footer sets its own columns. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr);
@@ -125,9 +111,7 @@
     }
   }
 
-  /* Below the 992px footer breakpoint the brand text runs to 70 characters, as in the mockup. */
   @media (max-width: 61.99rem) {
-    /* The stacked columns sit 32px apart (the mockup's footer gap); APEX's fluid gap was about 14px. */
     .apex-footer__inner.apex-grid {
       row-gap: var(--apex-px32);
     }
@@ -137,7 +121,6 @@
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;
