@@ -195,7 +195,7 @@ body.hx-pg-about-method .apex-main .pb-3d-carousel:is(.hx-sc-band-three-d-carous
 }
 
 @container pb-pattern-region (min-width: 68.75rem) {
-  body:is(.hx-pg-about, .hx-pg-about-method, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-case-study, .hx-pg-service-detail) .apex-main .pb-tabs.pb-pattern--tabs-contents:is(.hx-sc-band-tabs-contents, .hx-sc-band-tabs-contents *) .pb-tabs__panels > .pb-tabs__panel {
+  body:is(.hx-pg-about, .hx-pg-about-method, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing, .hx-pg-service-detail) .apex-main .pb-tabs.pb-pattern--tabs-contents:is(.hx-sc-band-tabs-contents, .hx-sc-band-tabs-contents *) .pb-tabs__panels > .pb-tabs__panel {
     align-items: center;
   }
 }
@@ -284,49 +284,49 @@ body.hx-pg-about .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-ite
   }
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-layout, .hx-sc-features-two-columns-layout *) {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-layout, .hx-sc-features-two-columns-layout *) {
   padding: 0;
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-simple__inner.pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-simple__inner.pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
   padding: 0;
   border: 0;
 }
 
-body.hx-pg-article-two-week-review .apex-main h2.pb-content__title.pb-content__title:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main h2.pb-content__title.pb-content__title:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
   margin: 0 0 1rem;
   font-size: 1.75rem;
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-col-right:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-simple__inner .pb-content__full {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-col-right:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-simple__inner .pb-content__full {
   padding-top: 1.5rem;
   border-top: 1px solid;
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-sl-grid--media-cards:is(.hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) .pb-image__inner {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-sl-grid--media-cards:is(.hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) .pb-image__inner {
   align-content: start;
   justify-content: flex-start;
 }
 
-body:is(.hx-pg-article-two-week-review, .hx-pg-landing-services) .apex-main .pb-sl-grid--media-cards:is(.hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) .pb-image__inner .pb-content__title.pb-content__title {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no, .hx-pg-landing-services) .apex-main .pb-sl-grid--media-cards:is(.hx-sc-features-grid-media-cards, .hx-sc-features-grid-media-cards *) .pb-image__inner .pb-content__title.pb-content__title {
   font-size: 1.625rem;
 }
 
-body.hx-pg-project-case-study .apex-main .pb-sl-grid--stats.pb-sl:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon .pb-content__title {
+body:is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .apex-main .pb-sl-grid--stats.pb-sl:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon .pb-content__title {
   font-size: clamp(2.75rem, 2rem + 2vw, 4rem);
 }
 
-body.hx-pg-project-case-study .apex-main .pb-sl-grid--stats:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon__inner .field--name-pb-content-body p {
+body:is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .apex-main .pb-sl-grid--stats:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon__inner .field--name-pb-content-body p {
   text-align: center;
   font-size: 1.25rem;
 }
 
-body.hx-pg-project-case-study .apex-main .pb-sl-grid--stats:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon__inner .pb-content__full {
+body:is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .apex-main .pb-sl-grid--stats:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon__inner .pb-content__full {
   align-content: start;
   justify-content: flex-start;
 }
 
-body:is(.hx-pg-error-page, .hx-pg-listing-our-work, .hx-pg-page-sitemap, .hx-pg-project-case-study, .hx-pg-service-detail) .apex-main .pb-tabs:is(.hx-sc-band-tabs-contents, .hx-sc-band-tabs-contents *, .hx-sc-band-tabs-folder, .hx-sc-band-tabs-folder *) .pb-tabs__panel .pb-simple__inner p {
+body:is(.hx-pg-error-page, .hx-pg-listing-our-work, .hx-pg-page-sitemap, .hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing, .hx-pg-service-detail) .apex-main .pb-tabs:is(.hx-sc-band-tabs-contents, .hx-sc-band-tabs-contents *, .hx-sc-band-tabs-folder, .hx-sc-band-tabs-folder *) .pb-tabs__panel .pb-simple__inner p {
   font-size: 1.25rem;
 }
 

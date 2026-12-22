@@ -40,6 +40,11 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
+.hx-sc-main-menu .hx-sc-menu-call .apex-menu__url-title {
+  color: inherit;
+}
+
 /* "Book a call" dock on small screens (js/call-dock.js): the page's button colors. */
 .apex-studio-call-dock {
   color: var(--r-button-text);
@@ -233,11 +238,11 @@ body.hx-pg-about .apex-main .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger {
   background: var(--r-background);
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-layout, .hx-sc-features-two-columns-layout *) {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-simple__inner.pb-simple__inner:is(.hx-sc-features-two-columns-layout, .hx-sc-features-two-columns-layout *) {
   background: none;
 }
 
-body.hx-pg-article-two-week-review .apex-main .pb-col-right:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-simple__inner .pb-content__full {
+body:is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .apex-main .pb-col-right:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-simple__inner .pb-content__full {
   border-top-color: var(--r-border);
 }
 
@@ -251,10 +256,10 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
 .apex-page .hx-pg-about-design .hx-sc-facts-widget-spec,
 .apex-page .hx-pg-about-method .hx-sc-band-three-d-carousel-portfolio,
 .apex-page .hx-pg-about .hx-sc-band-tabs-contents,
-.apex-page .hx-pg-article-two-week-review .hx-sc-features-two-columns-layout:nth-child(1),
-.apex-page .hx-pg-article-two-week-review .hx-sc-features-grid-media-cards,
-.apex-page .hx-pg-project-case-study .hx-sc-features-grid-icon-stats,
-.apex-page .hx-pg-project-case-study .hx-sc-cards-card-pair,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-layout:nth-child(1),
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-features-grid-icon-stats,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-cards-card-pair,
 .apex-page .hx-pg-listing-insights .hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-listing-our-work .hx-sc-band-tabs-folder,
 .apex-page .hx-pg-service-detail .hx-sc-band-tabs-contents,
@@ -282,8 +287,8 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
 .apex-page .hx-pg-about-method .hx-sc-features-two-columns-layout:nth-child(4),
 .apex-page .hx-pg-about .hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-about .hx-sc-rows-vvjb-ledger,
-.apex-page .hx-pg-article-two-week-review .hx-sc-features-two-columns-layout:nth-child(3),
-.apex-page .hx-pg-project-case-study .hx-sc-features-two-columns-layout,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-layout:nth-child(3),
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-features-two-columns-layout,
 .apex-page .hx-pg-contact-book-a-call .hx-sc-intro-simple-lede,
 .apex-page .hx-pg-listing-our-work .hx-sc-features-grid-figures,
 .apex-page .hx-pg-home .hx-sc-features-two-columns-layout:nth-child(4) {
@@ -306,8 +311,8 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
 
 .apex-page .hx-pg-about-method .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-about .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-article-two-week-review .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-project-case-study .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-insights .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-our-work .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-service-detail .hx-sc-prose-simple-action-band,
@@ -397,7 +402,7 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
 }
 
 /* Inner pages, round 27: the aside button, and white form fields. */
-body[class] .apex-page .apex-main .hx-pg-article-two-week-review .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .field--name-pb-content-link > a {
+body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .field--name-pb-content-link > a {
   color: #fff;
   background-color: #cf3907;
 }
