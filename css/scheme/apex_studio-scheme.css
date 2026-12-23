@@ -549,3 +549,10 @@ body:not(.path-admin) .apex-page .apex-hero.apex-hero:has(.hx-sc-hero-block-hero
   color: var(--apex-scheme-ink-light);
   background-color: var(--apex-scheme-primary);
 }
+
+/* Footer social icons take the footer's light ink; the brand colors fall below 3:1 on the teal ground. */
+.apex-page .apex-footer .hx-sc-social-links .apex-social.apex-social--brand-colors {
+  --apex-social-linkedin: var(--apex-scheme-ink-light);
+  --apex-social-youtube: var(--apex-scheme-ink-light);
+  --apex-social-bluesky: var(--apex-scheme-ink-light);
+}

@@ -98,3 +98,4 @@ xlarge
 xxlarge
 xxlg
 zindex
+changefreq

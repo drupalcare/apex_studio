@@ -20,5 +20,6 @@ install:
   - apex_theme_settings
   - apex_block
   - apex_copyright
+  - simple_sitemap
 config:
   strict: true
