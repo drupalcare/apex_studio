@@ -1,0 +1,15 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Service and programme pages.
+ */
+
+/* Plain ruled lists. */
+body[class] .apex-page .apex-main .hx-pg-service-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right li::marker {
+  content: "";
+}
+
+body[class] .apex-page .apex-main .hx-pg-service-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right ul {
+  padding-inline-start: 0;
+  list-style: none;
+}

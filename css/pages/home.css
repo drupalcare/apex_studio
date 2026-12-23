@@ -1,0 +1,104 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: The home page.
+ */
+
+@media (max-width: 61.99rem) {
+  .hx-pg-home main {
+    --apex-text-base: 1.125rem;
+    --apex-text-xs: 0.875rem;
+    --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+    --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+    --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* Case study: the left-column h3 keeps the display size and is not capped to 11ch. */
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-kinetic.pb-sl-two-col--kinetic .pb-col-left .pb-simple__inner h3 {
+  max-inline-size: none;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-kinetic > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-kinetic > .pb-ui-inner > .pb-content__full > .pb-content__title {
+  margin: 0 0 2rem;
+  font-size: 1.625rem;
+  line-height: 1.08;
+}
+
+/* Home FAQ: the accordion sits flush in its column. */
+.hx-pg-home .hx-sc-features-two-columns-layout .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+  margin-block-start: 0;
+  padding: 0;
+}
+
+.hx-pg-home .hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout:has(.hx-it-content-home-faq-first-call-i1) .pb-content__full > .pb-content__title {
+  margin-block-end: 2rem;
+  line-height: 1.08;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper .field--name-pb-content-body h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.625rem;
+  line-height: 1.08;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper .field--name-pb-content-body p {
+  margin: 0;
+}
+
+/* Home case study: apex_patterns gives the kinetic two-column section side padding through a zero-specificity :where rule. */
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-kinetic {
+  padding-inline: 0;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-kinetic > .pb-ui-inner {
+    padding-inline: 1.25rem;
+  }
+}
+
+/* Home case study: apex_patterns gives the kinetic two-column section side padding through a zero-specificity :where rule. */
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-grid) .pb-content__full p {
+  margin: -1.25rem 0 0;
+  font-size: 1.25rem;
+}
+
+/* Home quote: the two-column section rule beats the pull-quote pattern's text sizes. */
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.pb-sl-two-col .pb-pattern--simple-pull-quote .field--name-pb-content-body {
+  font-size: clamp(1.375rem, 1rem + 2.2cqi, 2.5rem);
+  line-height: 1.3;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.pb-sl-two-col .pb-pattern--simple-pull-quote .field--name-pb-content-body p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.pb-sl-two-col .pb-pattern--simple-pull-quote .pb-content__title {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Article cards: the linked titles are underlined on hover and focus only. */
+.hx-pg-home .apex-main .paragraphs-bundles [class*="cards-articles"] h3 a:not(:hover, :focus-visible) {
+  text-decoration-line: none;
+}
+/* The figure that is a zero is a heading inside the words. */
+@media (min-width: 62rem) {
+  /* Home: the case study lead-in size. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-kinetic.hx-sc-features-two-columns-kinetic.hx-sc-features-two-columns-kinetic.hx-sc-features-two-columns-kinetic .pb-col-left .pb-simple__inner h3 + p {
+    padding-inline-start: 1.5rem;
+    font-size: 1.25rem;
+    line-height: 1.65;
+  }
+}

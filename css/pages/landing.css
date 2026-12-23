@@ -1,0 +1,84 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Landing pages: one topic, sector or campaign each.
+ */
+
+/* The figure that is a zero is a heading inside the words. */
+@media (min-width: 62rem) {
+  /* Services: card pictures are cropped to a wide frame. */
+  body .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg svg {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    block-size: auto;
+    max-inline-size: none;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block-end: 6rem;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__title {
+    margin-block-end: 2rem;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left .pb-sl.pb-sl {
+    padding-block: 3rem;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__heading.pb-accordion__heading {
+    margin-block: 0;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-content__full > h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+}
+
+/* The opening title, line and tabs sit closer. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-content__full > h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+    position: relative;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper > .pb-svg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper > .pb-svg svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__heading.pb-accordion__heading {
+    margin-block: 0;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-services .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+}

@@ -1,0 +1,49 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Listing pages: a list of records.
+ */
+
+/* The case drawing is cropped to 4:3. */
+.apex-page .apex-main .hx-pg-listing-our-work .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__panel .pb-image__wrapper > .pb-svg {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.apex-page .apex-main .hx-pg-listing-our-work .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__panel .pb-image__wrapper > .pb-svg > svg {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+}
+/* The opening title, line and tabs sit closer. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-our-work .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__title {
+    margin-block-end: 0.75rem;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-our-work .hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > p:first-child {
+    margin-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-our-work .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder > .pb-ui-inner {
+    padding-block-start: 0.8rem;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-insights .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+}
+
+/* Insights listing: masthead hero full width, heading gap. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-insights .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h2.pb-content__title {
+    margin-block-end: 2rem;
+  }
+}

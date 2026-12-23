@@ -1,0 +1,72 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Site map: the contents lists sit in columns. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: clamp(16px, 3vw, 40px);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text {
+  column-span: all;
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links {
+  break-inside: avoid;
+  padding-block: 0 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__title {
+  margin-block: 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-link-section a {
+  font-size: 1.125rem;
+}
+
+/* Site map lists: the contents pattern's two columns are reset inside each list. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
+  columns: auto;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-content__title {
+  column-span: none;
+  break-after: avoid;
+  line-height: 1.12;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links .pb-link-section {
+  padding-block: calc(0.5625rem + 0.21vw);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
+}
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 2rem;
+  }
+}
+
+/* Site map: the title has no frame and starts on the page margin. */
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 48px;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(.pb-ui-inner, .pb-content__full, .pb-content__title, p, div) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
+}

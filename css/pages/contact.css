@@ -1,0 +1,117 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Contact pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-start: 8rem;
+  }
+
+  /* Contact: a wider aside, the form in a frame. */
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: 96px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns--l3-l9 {
+    grid-template-columns: 442px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside form > * {
+    grid-column: 1 / -1;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside form > .form-item:nth-child(-n + 2) {
+    grid-column: auto;
+  }
+}
+
+/* Plain ruled lists. */
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right {
+  padding: 32px;
+  border: 1px solid var(--r-border);
+}
+
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content > :last-child,
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content > :last-child > .pb-ui-inner {
+  padding: 0;
+  border: 0;
+}
+
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside textarea {
+  min-block-size: 218px;
+}
+
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left ol > li {
+  margin: 0;
+  padding: 10px 0;
+  border-block-start: 1px solid var(--r-border);
+}
+/* Contact: left column rhythm, name and email on one row, page padding. */
+@media (min-width: 62rem) {
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-layout-col__content {
+    gap: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-simple__inner .pb-content__title {
+    margin-block-end: 0.75rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-simple__inner .apex-field--text-formatted p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right form > :not(.js-webform-type-textfield, .js-webform-type-email) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-layout-col__content {
+    gap: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-simple__inner .pb-content__title {
+    margin-block-end: 0.75rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-contact-book-a-call .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-simple__inner .apex-field--text-formatted p {
+    margin-block: 0;
+  }
+}
+
+/* Contact: left column rhythm, name and email on one row, page padding. */
+body[class] .apex-page .apex-main .apex-main__slot-inner.apex-main__slot-inner:has(.hx-pg-contact-book-a-call) {
+  padding-block: 0;
+}
+/* Insights listing: masthead hero full width, heading gap. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-book-a-call .pb-sl-text--lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede h1.pb-content__title {
+    font-size: clamp(2.5rem, 1.4rem + 3.9vw, 4.5rem);
+  }
+}

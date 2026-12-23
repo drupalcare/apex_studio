@@ -1,0 +1,46 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Error pages (403, 404).
+ */
+
+/* System pages: contact, login, error page. */
+.hx-pg-error-page.hx-pg-error-page .node__content > .paragraphs-bundles.pb-sl-links .pb-content__full {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+}
+
+.hx-pg-error-page.hx-pg-error-page .node__content > .paragraphs-bundles.pb-sl-links .pb-link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.hx-pg-error-page.hx-pg-error-page .node__content > .paragraphs-bundles.pb-sl-links .field--name-pb-content-link-section-title {
+  order: 1;
+  padding-block-end: 0.75rem;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--r-text);
+  font: inherit;
+  font-size: 1.0625rem;
+}
+
+.hx-pg-error-page.hx-pg-error-page .node__content {
+  margin-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(2.5rem, 2rem + 2vw, 4rem);
+  margin-inline: clamp(16px, 3vw, 40px);
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+  padding-block-start: 2rem;
+}
+
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 3rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 4.5rem;
+  }
+}

@@ -1,0 +1,164 @@
+/* cspell:ignore halden */
+/**
+ * @file
+ * APEX Studio: Articles, news and insights.
+ */
+
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) {
+    padding-block-start: 3rem;
+  }
+
+  /* Article: each heading at left, its text at right. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body:has(> h2) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 16px;
+    max-inline-size: none;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2 {
+    grid-row: 1 / span 12;
+    margin: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > :not(h2) {
+    grid-column: 2;
+    max-inline-size: none;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body::after {
+    display: none;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns--l3-l9 {
+    grid-template-columns: 316px minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+/* The call link in the article aside is a button. */
+body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .field--name-pb-content-link > a {
+  display: inline-block;
+  padding: 10px 22px;
+  text-decoration: none;
+  font-weight: 700;
+}
+/* The figure that is a zero is a heading inside the words. */
+@media (min-width: 62rem) {
+  /* Article: paragraphs in a step sit one line gap apart, not two. */
+  body .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body {
+    row-gap: 1rem;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2 {
+    grid-row: 1 / span 2;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-two-columns {
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper svg {
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+/* The opening title, line and tabs sit closer. */
+@media (max-width: 47.9375rem) {
+  /* The contents links read at the body size. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) [class*="prose-article-i1-i"] a {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > h2 {
+    margin-block-end: 1rem;
+    line-height: 1.15;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) :is(.hx-it-content-article-two-week-review-prose-article-i3, .hx-it-content-article-two-week-review-prose-article-i4, .hx-it-content-article-two-week-review-prose-article-i5, .hx-it-content-article-two-week-review-prose-article-i6) .pb-content__full > .field--name-pb-content-body > p + p {
+    margin-block-start: 1rem;
+  }
+
+  /* Contents items: side padding and block gap. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) [class*="prose-article-i1-i"] {
+    padding-inline: 0.61rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content {
+    row-gap: 1.25rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-it-content-article-two-week-review-prose-article-i2 {
+    margin-block-start: 0.6875rem;
+  }
+
+  /* The last paragraph keeps 1rem above the section edge. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-it-content-article-two-week-review-prose-article-i6 .pb-content__full > .field--name-pb-content-body > p:last-child {
+    margin-block-end: 1rem;
+  }
+
+  /* The quote band picture is cropped to 22rem. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: 22rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3) .pb-col-left .pb-image__wrapper svg {
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+
+  /* The quote has its own side padding. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-it-content-article-two-week-review-quote-article-i2 .pb-simple__inner {
+    padding: 1.5rem 1.25rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-it-content-article-two-week-review-quote-article-i2 .pb-content__title {
+    margin-block-start: 1rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  /* The "More articles" heading keeps 2rem above the first card. */
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-grid__inner > .pb-content__full > .pb-content__title {
+    margin-block-end: 2rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) [class*="cards-more-articles-i"] .pb-content__title {
+    padding-block-start: 0.8125rem;
+    padding-inline: 1.219rem;
+    letter-spacing: normal;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) [class*="cards-more-articles-i"] p {
+    line-height: 1.55;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-prose-simple-action-band .pb-content__title {
+    font-size: 1.4219rem;
+    line-height: 1.2;
+  }
+}
