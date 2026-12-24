@@ -42,7 +42,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"Operations consulting in Fort Collins for businesses that outgrew their spreadsheets: fixed fees, two weeks of listening, and a measured result.","robots":"index, follow"}'
+      value: '{"description":"Operations consulting in Fort Collins for businesses that outgrew their spreadsheets: fixed fees, two weeks of listening, and a measured result."}'
   pb_content_type_body:
     -
       entity:

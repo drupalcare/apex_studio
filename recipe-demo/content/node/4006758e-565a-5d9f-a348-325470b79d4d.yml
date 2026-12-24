@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Studio is a free Drupal theme shown on an invented consulting firm. Read who made the demo and what the site is made of.","robots":"index, follow"}'
+      value: '{"description":"APEX Studio is a free Drupal theme shown on an invented consulting firm. Read who made the demo and what the site is made of."}'
   pb_content_type_body:
     -
       entity:
