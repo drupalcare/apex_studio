@@ -21,7 +21,7 @@ default:
       value: 'Operations review'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -61,6 +61,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -77,6 +80,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-time-findings-e3352f'
@@ -105,6 +111,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A review answers one question: where does the time go? The answer is rarely in the procedure manual, so we go and watch. By the end you know which steps slow the work, why people work around them, and what we would change first.</p><ul><li>Two weeks of interviews and observation</li><li>About an hour from each person we interview</li><li>A two-hour findings session for your leaders</li></ul>'
@@ -187,6 +196,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -203,6 +215,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -219,6 +234,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-time-hour-511a1b'
@@ -246,6 +264,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We interview the people who do the work, about an hour each.</p>'
@@ -277,6 +298,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -293,6 +317,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-worn-path-d94cdc'
@@ -320,6 +347,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We follow real jobs from start to finish and note where they wait.</p>'
@@ -351,6 +381,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -367,6 +400,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-one-number-2f8061'
@@ -394,6 +430,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We set out what we saw, what it costs you and what we would change.</p>'
@@ -425,6 +464,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -441,6 +483,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-time-steps-be2623'
@@ -468,6 +513,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Two hours with your leaders, with no slides, to decide what comes next.</p>'
@@ -526,6 +574,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<table><caption>What you agree to before a review starts</caption><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><th scope="row">Fee</th><td>$14,000, fixed before we start and never billed by the hour</td></tr><tr><th scope="row">Scope</th><td>Two weeks of interviews and observation, and one findings session for your leaders</td></tr><tr><th scope="row">Exclusions</th><td>The rollout, which is quoted separately, and any software: we do not resell it or take a commission on it</td></tr><tr><th scope="row">What we measure</th><td>Where the work waits today, and the one number a rollout should change</td></tr></tbody></table>'
@@ -560,6 +611,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -576,6 +630,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_section:
                     -
                       entity:
@@ -592,6 +649,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -608,6 +668,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>About an hour for each person we interview, plus a two-hour findings session for your leadership team.</p>'
@@ -636,6 +699,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -652,6 +718,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Most of our clients have between 20 and 400 staff. Below that, a full review is usually more than you need, and we will say so.</p>'
@@ -680,6 +749,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -696,6 +768,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>No. A rollout is scoped and priced separately, after you have heard the findings.</p>'
@@ -724,6 +799,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -740,6 +818,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The people you meet on the first call. We do not staff a review with anyone you have not met.</p>'
@@ -787,6 +868,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-call-957c29'
@@ -871,6 +955,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_card_left:
             -
               entity:
@@ -887,6 +974,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -927,6 +1017,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -987,6 +1080,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Start with thirty minutes on the phone. If a review is the wrong thing to buy, we will tell you.</p>'

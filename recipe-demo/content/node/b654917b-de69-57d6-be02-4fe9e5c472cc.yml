@@ -22,7 +22,7 @@ default:
       value: 'Sample case study: Brannock Transport, one year on'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -62,6 +62,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -78,6 +81,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>2 changes</p><h3>made together with the dispatch team</h3>'
@@ -130,6 +136,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>1 of 2</p><h3>still in use when we came back after twelve months</h3>'
@@ -182,6 +191,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>1 of 2</p><h3>set aside by the team, for a reason we explain below</h3>'
@@ -258,6 +270,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -274,6 +289,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -290,6 +308,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We spent two weeks with the dispatch desk and the drivers at Brannock. Each person gave us about an hour, and we followed loads from the first call to the delivery.</p>'
@@ -327,6 +348,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -343,6 +367,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We agreed one measure with Brannock and wrote it down beside the scope and the fee. Two changes to how work passes from dispatch to the drivers were meant to move it.</p>'
@@ -380,6 +407,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -396,6 +426,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The dispatch team helped write both changes. A consultant was on site for the first two weeks, when the unusual loads arrive, and fixed what the first days showed.</p>'
@@ -433,6 +466,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -449,6 +485,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We went back at ninety days, at no charge, as agreed. A year later we measured again. One change held. The other did not, because the drivers had found a simpler way, and we wrote that down.</p>'
@@ -513,6 +552,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -529,6 +571,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-client-tomas-7956e9'
@@ -557,6 +602,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>They told us which change had not lasted, and why. That was more useful to us than a report that said everything had worked.</p></blockquote>'
@@ -645,6 +693,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_card_left:
             -
               entity:
@@ -661,6 +712,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -701,6 +755,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -761,6 +818,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Tell us what you are planning to change. Thirty minutes on the phone is enough to talk it through.</p>'

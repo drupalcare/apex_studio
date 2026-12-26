@@ -18,17 +18,11 @@ field_settings:
     datasource_id: 'entity:node'
     property_path: changed
     type: date
-    dependencies:
-      module:
-        - node
   created:
     label: 'Authored on'
     datasource_id: 'entity:node'
     property_path: created
     type: date
-    dependencies:
-      module:
-        - node
   node_grants:
     label: 'Node access information'
     property_path: search_api_node_grants
@@ -53,59 +47,30 @@ field_settings:
     type: boolean
     indexed_locked: true
     type_locked: true
-    dependencies:
-      module:
-        - node
   title:
     label: Title
     datasource_id: 'entity:node'
     property_path: title
     type: text
     boost: 8.0
-    dependencies:
-      module:
-        - node
   type:
     label: 'Content type'
     datasource_id: 'entity:node'
     property_path: type
     type: string
-    dependencies:
-      module:
-        - node
-  uid:
-    label: 'Entity reference'
-    datasource_id: 'entity:node'
-    property_path: uid
-    type: integer
-    indexed_locked: true
-    type_locked: true
-    dependencies:
-      module:
-        - node
 datasource_settings:
-  'entity:node':
-    bundles:
-      default: true
-      selected:
-        - fw_list_row
-    languages:
-      default: true
-      selected: {  }
+  'entity:node': {  }
 processor_settings:
   add_url:
     weights:
       preprocess_index: -30
-  aggregated_field: {  }
   content_access:
     weights:
       preprocess_index: -6
       preprocess_query: -4
-  custom_value: {  }
   entity_status:
     weights:
       preprocess_index: -10
-  entity_type: {  }
   highlight:
     weights:
       postprocess_query: 0
@@ -116,12 +81,10 @@ processor_settings:
     excerpt_length: 256
     exclude_fields: {  }
     highlight: always
-    highlight_partial: false
   html_filter:
     weights:
       preprocess_index: -3
       preprocess_query: -6
-    all_fields: false
     fields:
       - rendered_item
     title: true
@@ -136,11 +99,9 @@ processor_settings:
     weights:
       preprocess_index: -5
       preprocess_query: -8
-    all_fields: false
     fields:
       - rendered_item
       - title
-  language_with_fallback: {  }
   rendered_item:
     weights:
       add_properties: 0
@@ -149,25 +110,21 @@ processor_settings:
     weights:
       preprocess_index: -2
       preprocess_query: -5
-    all_fields: false
     fields:
       - rendered_item
       - title
     spaces: ''
-    ignored: ._-
     overlap_cjk: 1
     minimum_word_size: '3'
   transliteration:
     weights:
       preprocess_index: -4
       preprocess_query: -7
-    all_fields: false
     fields:
       - rendered_item
       - title
 tracker_settings:
-  default:
-    indexing_order: fifo
+  default: {  }
 options:
   cron_limit: 50
   delete_on_fail: true

@@ -21,7 +21,7 @@ default:
       value: 'Why your process document is not your process'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -71,6 +71,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -87,6 +90,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Most businesses have a process document somewhere, and many of them are out of date soon after they are printed. That is not a failure of the people who wrote it. It is what writing things down does, and it is why we read the document and then go and watch.</p><p>By Tom Brennan, Senior Consultant.</p><p>October 6, 2026</p>'
@@ -122,6 +128,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-article-process-a74f09'
@@ -197,6 +206,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -213,6 +225,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: 'In this article'
@@ -244,6 +259,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#what-the-document-is-for'
@@ -267,6 +285,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#where-it-and-the-work-part-ways'
@@ -290,6 +311,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#how-we-read-one'
@@ -313,6 +337,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#what-to-do-with-the-gap'
@@ -336,6 +363,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Thirty minutes on the phone will tell you whether a review is worth it.</p>'
@@ -377,6 +407,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="what-the-document-is-for">What the document is for</h2><p>A process document records what a group of people agreed to do at one moment. That has real value. It is how a new hire learns the rules, and it is what you point to when two people remember a decision differently.</p><p>What it cannot do is stay current by itself. The day after it is approved, somebody finds a faster way to do one step, and nobody goes back to change the page.</p>'
@@ -402,6 +435,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="where-it-and-the-work-part-ways">Where it and the work part ways</h2><p>The gaps are small at first. A step is skipped because the person who used to check it left. A form is filled in twice because the second system is the one people trust. An approval is given by message because the approver is rarely at a desk.</p><p>None of these is careless. Each one was a sensible answer to a real problem, and each one stays invisible until somebody sits with the work for a day and writes down what happens.</p>'
@@ -427,6 +463,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="how-we-read-one">How we read one</h2><p>We read the document first, and slowly, because it tells us what the business believes. Then we mark every step that we cannot see anyone doing and every step we see that is not on the page.</p><p>We do not treat the differences as errors. They are questions. Why does this step exist? Who asked for it? What would break if we dropped it? The answers are usually more useful than the document.</p>'
@@ -452,6 +491,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="what-to-do-with-the-gap">What to do with the gap</h2><p>Sometimes the document is right and the work has drifted, and the fix is to bring the work back. More often the work found something better, and the document should catch up.</p><p>Either way, the person who owns the document should be the person who does the work, or sits next to them. A document owned by someone far from the work is likely to be wrong again within a season.</p>'
@@ -525,6 +567,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -541,6 +586,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-team-tom-7098bd'
@@ -569,6 +617,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>A process document tells you what people agreed to do. Watching the work tells you what they do.</p></blockquote><p>Tom Brennan, Senior Consultant, APEX Studio</p>'
@@ -661,6 +712,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>What the fourteen days contain, day by day, including the parts that are just reading.</p>'
@@ -707,6 +761,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Some problems are not operations problems. A review would be the wrong thing to sell you.</p>'
@@ -777,6 +834,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Thirty minutes, no slides, no obligation. If a review is the wrong thing to buy, we will say so.</p>'

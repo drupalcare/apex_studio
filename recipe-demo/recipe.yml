@@ -23,3 +23,36 @@ install:
   - simple_sitemap
 config:
   strict: true
+  actions:
+    views.view.apex_vl_article:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (card layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (row layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Article (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (compact layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Article (compact layout) | [site:name]'
+    views.view.apex_vl_case_study:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Case study (card layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Case study (row layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Case study (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Case study (compact layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Case study (compact layout) | [site:name]'
+    views.view.apex_vl_faq:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (card layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (row layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (compact layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ (compact layout) | [site:name]'
+    views.view.apex_vl_faq_index:
+      setProperties:
+        display.page_index.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ index on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_index.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ index | [site:name]'
+    views.view.apex_vl_service:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Service (card layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Service (row layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Service (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Service (compact layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Service (compact layout) | [site:name]'

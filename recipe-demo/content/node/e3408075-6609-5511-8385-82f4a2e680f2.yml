@@ -23,7 +23,7 @@ default:
       value: 'APEX Studio'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -42,7 +42,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"Operations consulting in Fort Collins for businesses that outgrew their spreadsheets: fixed fees, two weeks of listening, and a measured result."}'
+      value: '{"description":"Operations consulting in Fort Collins for businesses that outgrew their spreadsheets: fixed fees, two weeks of listening, and a measured result.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -59,6 +59,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Every price is agreed before we start, with the scope and the exclusions written down.</p>'
@@ -90,6 +93,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -106,6 +112,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -122,6 +131,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-service-review-42c36d'
@@ -149,6 +161,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>$14,000</strong> fixed fee</p><p>We interview and watch the people who do the work, then tell your leaders what we found.</p><ul><li>Two weeks of interviews and observation</li><li>About an hour from each person we interview</li><li>A two-hour findings session for your leaders</li></ul>'
@@ -195,6 +210,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -211,6 +229,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-service-process-1b9f6d'
@@ -238,6 +259,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>Quoted</strong> per engagement, fixed before we start</p><p>We rebuild the way the work moves, with your own team helping to write each step.</p><ul><li>New workflows your own team helps write</li><li>A consultant on site for the first two weeks</li><li>A ninety-day check-in at no charge</li></ul>'
@@ -284,6 +308,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -300,6 +327,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-service-advisory-69e572'
@@ -327,6 +357,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p><strong>$4,000</strong> a month</p><p>A senior operator looks at the decisions in front of you before you make them.</p><ul><li>A senior operator on call every month</li><li>A three-month minimum</li><li>No hourly invoices</li></ul>'
@@ -391,6 +424,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -407,6 +443,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3>Six days became <em>nine hours</em></h3><p>Halden Freight was slow to quote. We listened for two weeks, agreed one number to change, and stayed until it moved.</p>'
@@ -432,6 +471,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-halden-308660'
@@ -460,6 +502,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>6</strong> days to send a customer a quote, before we started.</p><p><strong>9</strong> hours to send the same quote, after the rollout.</p><p><strong>90</strong> days later, our free check-in on the number we agreed.</p>'
@@ -557,6 +602,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -573,6 +621,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-client-renata-a936f0'
@@ -601,6 +652,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>They spent the first two weeks listening instead of selling. By the time they proposed anything, they knew our business better than most of our new hires.</p>'
@@ -689,6 +743,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -705,6 +762,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -721,6 +781,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-listen-a01fce'
@@ -748,6 +811,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Two weeks with the people who do the work, before we propose anything. About an hour from each person is enough.</p>'
@@ -785,6 +851,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -801,6 +870,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-one-number-ff4909'
@@ -828,6 +900,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We write down the scope, the fee and the one result we will measure. You know the price before we start.</p>'
@@ -865,6 +940,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -881,6 +959,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-roll-out-f7798a'
@@ -908,6 +989,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>A consultant is on site for the first two weeks, when the exceptions arrive. Your own team helps write each new step.</p>'
@@ -945,6 +1029,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -961,6 +1048,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-ninety-days-d4c1fa'
@@ -988,6 +1078,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We come back at no charge and measure the number we agreed. If it has not moved, we keep at it until it does.</p>'
@@ -1037,6 +1130,9 @@ default:
           pb_display_slide_prev_next:
             -
               value: true
+          pb_display_slide_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:
@@ -1052,6 +1148,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Four things we turn down. Open each door to see what you get instead.</p>'
@@ -1083,6 +1182,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1099,6 +1201,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1115,6 +1220,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Agreed before we start, with the exclusions written down. If the project runs long, that is our problem and not yours.</p>'
@@ -1150,6 +1258,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-no-hourly-6675df'
@@ -1198,6 +1309,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1214,6 +1328,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We take no commission from any vendor. Our systems consultant has talked more clients out of software than into it.</p>'
@@ -1249,6 +1366,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-no-software-d0c7e1'
@@ -1297,6 +1417,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1313,6 +1436,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The consultants who take your first call do the work. They have run operations, not only advised on them.</p>'
@@ -1348,6 +1474,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-no-strangers-d838a9'
@@ -1396,6 +1525,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1412,6 +1544,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Every engagement ends with a document your team helped write, a named owner and a free check-in at ninety days.</p>'
@@ -1447,6 +1582,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-no-deck-d77432'
@@ -1510,6 +1648,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -1526,6 +1667,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_views:
                     -
                       target_id: fw_faq_vvja_faq_home
@@ -1553,6 +1697,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-call-957c29'
@@ -1637,6 +1784,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1653,6 +1803,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_one_column:
                     -
                       entity:
@@ -1669,6 +1822,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-article-two-weeks-e20cb1'
@@ -1696,6 +1852,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<h3><a href="/insights/two-week-review">The two-week operations review, explained</a></h3><p>What the fourteen days contain, day by day, including the parts that are just reading.</p>'
@@ -1727,6 +1886,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_one_column:
                     -
                       entity:
@@ -1743,6 +1905,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-article-process-a74f09'
@@ -1770,6 +1935,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<h3><a href="/insights/process-document">Why your process document is not your process</a></h3><p>The written procedure is almost never what happens, but it is still worth reading.</p>'
@@ -1801,6 +1969,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_one_column:
                     -
                       entity:
@@ -1817,6 +1988,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_studio:studio-article-no-56cad5'
@@ -1844,6 +2018,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<h3><a href="/insights/saying-no">Why we say no to about a third of inquiries</a></h3><p>Some problems are not operations problems. A review would be the wrong thing to sell you.</p>'
@@ -1899,6 +2076,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Thirty minutes, no slides, no obligation. If we are not the right people, we will say so and suggest who is.</p>'

@@ -22,7 +22,7 @@ default:
       value: 'Sample case study: Halden Freight'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false

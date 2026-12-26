@@ -21,7 +21,7 @@ default:
       value: 'Process design and rollout'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -61,6 +61,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -77,6 +80,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-service-process-1b9f6d'
@@ -105,6 +111,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A rollout takes one slow process and replaces it with a written one that your own people helped write. We do not hand over a report and leave. A consultant is on site for the first two weeks, when the unusual cases arrive, and we come back after ninety days to measure the number we agreed.</p><ul><li>New workflows your own team helps write</li><li>A consultant on site for the first two weeks</li><li>A ninety-day check-in at no charge</li></ul>'
@@ -187,6 +196,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -203,6 +215,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -219,6 +234,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We write down the scope, the fee and the one result we will measure.</p>'
@@ -256,6 +274,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -272,6 +293,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Your own people help write each new step, so it fits the way you work.</p>'
@@ -309,6 +333,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -325,6 +352,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>A consultant is with you for the first two weeks, when the exceptions arrive.</p>'
@@ -362,6 +392,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -378,6 +411,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We come back at no charge and measure the number we agreed.</p>'
@@ -442,9 +478,12 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
-              value: '<p>What you agree to before a rollout starts</p><table><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><td>Fee</td><td>Quoted for your project and fixed before we start, and never billed by the hour</td></tr><tr><td>Scope</td><td>New workflows written with your team, a consultant on site for the first two weeks, and a ninety-day check-in at no charge</td></tr><tr><td>Exclusions</td><td>Any software, which we do not resell or take a commission on, and work outside the processes we agree</td></tr><tr><td>What we measure</td><td>The one number we agree before the work starts, measured again at ninety days</td></tr></tbody></table>'
+              value: '<p>What you agree to before a rollout starts</p><table><caption>Rollout fee, scope, exclusions and what we measure</caption><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><td>Fee</td><td>Quoted for your project and fixed before we start, and never billed by the hour</td></tr><tr><td>Scope</td><td>New workflows written with your team, a consultant on site for the first two weeks, and a ninety-day check-in at no charge</td></tr><tr><td>Exclusions</td><td>Any software, which we do not resell or take a commission on, and work outside the processes we agree</td></tr><tr><td>What we measure</td><td>The one number we agree before the work starts, measured again at ninety days</td></tr></tbody></table>'
               format: fw_full
           pb_content_title:
             -
@@ -476,6 +515,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_svg_image:
             -
               value: 'apex_studio:studio-call-09e999'
@@ -503,6 +545,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_accordion_section:
             -
               entity:
@@ -519,6 +564,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -535,6 +583,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>It depends on the process. The length is set in the quote, with the fee, before you agree to anything.</p>'
@@ -563,6 +614,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -579,6 +633,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Not always. If you already know which process has to change, you can start here. If you cannot yet say where the time goes, a review comes first.</p>'
@@ -607,6 +664,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -623,6 +683,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Your own team, with us. The people who do the work help write each step, and one of them owns the document when we leave.</p>'
@@ -651,6 +714,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -667,6 +733,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>We come back at no charge and measure the number we agreed. If it has not moved, we keep at it until it does.</p>'
@@ -719,6 +788,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_card_left:
             -
               entity:
@@ -735,6 +807,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -775,6 +850,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_image_link:
                     -
                       title: null
@@ -835,6 +913,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Tell us on a thirty-minute call. We will say whether a rollout fits, or whether a review should come first.</p>'

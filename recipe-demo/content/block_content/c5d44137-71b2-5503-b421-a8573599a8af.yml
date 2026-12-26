@@ -66,7 +66,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>118 Remington Street, Suite 300, Fort Collins, Colorado 80524</p>'
+              value: '<p>118 Kiln Yard, Suite 300, Fort Collins, Colorado 80524</p>'
               format: fw_basic
           pb_content_gms_fill:
             -

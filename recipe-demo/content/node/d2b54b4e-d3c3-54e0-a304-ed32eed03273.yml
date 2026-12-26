@@ -21,7 +21,7 @@ default:
       value: Services
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -671,6 +671,9 @@ default:
           pb_display_slide_prev_next:
             -
               value: true
+          pb_display_slide_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:

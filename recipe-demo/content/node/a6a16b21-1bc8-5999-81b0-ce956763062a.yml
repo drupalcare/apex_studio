@@ -21,7 +21,7 @@ default:
       value: 'Our work'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -559,9 +559,6 @@ default:
                     -
                       value: '<h3>0</h3><p>hourly invoices issued, because the fee is fixed before the work starts</p>'
                       format: fw_basic
-                  pb_content_title:
-                    -
-                      value: '0'
                   pb_content_title_alignment:
                     -
                       value: left

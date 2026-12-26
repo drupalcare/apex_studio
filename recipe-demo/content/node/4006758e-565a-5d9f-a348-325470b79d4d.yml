@@ -16,7 +16,7 @@ default:
       value: 'About this design'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Studio is a free Drupal theme shown on an invented consulting firm. Read who made the demo and what the site is made of."}'
+      value: '{"description":"APEX Studio is a free Drupal theme shown on an invented consulting firm. Read who made the demo and what the site is made of.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,6 +52,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>This site shows APEX Studio, a free Drupal theme for small businesses and consultancies. To show it with real pages instead of filler, we made up a firm that fixes slow work, then built its website.</p><p>The firm, its people, its prices and its results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
@@ -91,6 +94,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -107,6 +113,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_studio:studio-finished-routes-a46a9f'
@@ -135,6 +144,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal websites. It also makes APEX Theme, many of the modules that draw the sections on these pages, and this demo.</p><p>Flash Web Center, LLC is a Texas limited liability company (Texas SOS file no. 0802334914).</p><p>The drawings follow one idea from the firm’s own story: tangled work goes in, and one clear route comes out.</p><p>Four pages to look at first:</p><ul><li><a href="/">Home</a>: tabs, a slideshow and doors that open</li><li><a href="/about/how-we-work">How we work</a>: a letter, and a carousel of three promises</li><li><a href="/our-work">Our work</a>: case files in folder tabs</li><li><a href="/about">About</a>: ten people on cards that turn over</li></ul>'
@@ -217,6 +229,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'

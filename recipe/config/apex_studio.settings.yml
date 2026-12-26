@@ -20,8 +20,10 @@ breadcrumb__parents_on: true
 breadcrumb__scroll_on: true
 font__global_local_on: true
 font__heading_local_on: true
+font__site_name_local_on: true
 font__global: apex-source-sans-3
 font__heading: apex-francois-one
+font__site_name: null
 layout__footer_3col: apex-grid-2-1-1
 schemes__active: apex_studio_scheme
 schemes__mode: light

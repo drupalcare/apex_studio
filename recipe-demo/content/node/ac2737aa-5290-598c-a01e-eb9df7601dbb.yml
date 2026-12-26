@@ -22,7 +22,7 @@ default:
       value: 'Sample case study: Castleford Manufacturing'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false

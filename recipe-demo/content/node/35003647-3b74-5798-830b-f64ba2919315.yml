@@ -21,7 +21,7 @@ default:
       value: 'Ongoing advisory'
   created:
     -
-      value: 1797226883
+      value: 1798177402
   promote:
     -
       value: false
@@ -483,7 +483,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>What you agree to before advisory starts</p><table><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><td>Fee</td><td>$4,000 a month, with a three-month minimum, and never billed by the hour</td></tr><tr><td>Scope</td><td>A senior operator on call each month to look at the decisions in front of you</td></tr><tr><td>Exclusions</td><td>Running the change for you, writing new workflows (that is the rollout service), and any software, which we do not resell</td></tr><tr><td>What we measure</td><td>The decisions you bring us and what happened to each, which we go through with you</td></tr></tbody></table>'
+              value: '<p>What you agree to before advisory starts</p><table><caption>Advisory fee, scope, exclusions and what we measure</caption><thead><tr><th scope="col">Item</th><th scope="col">What we agree</th></tr></thead><tbody><tr><td>Fee</td><td>$4,000 a month, with a three-month minimum, and never billed by the hour</td></tr><tr><td>Scope</td><td>A senior operator on call each month to look at the decisions in front of you</td></tr><tr><td>Exclusions</td><td>Running the change for you, writing new workflows (that is the rollout service), and any software, which we do not resell</td></tr><tr><td>What we measure</td><td>The decisions you bring us and what happened to each, which we go through with you</td></tr></tbody></table>'
               format: fw_full
           pb_content_title:
             -
