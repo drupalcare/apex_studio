@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_studio_scheme
-label: apex_studio_scheme
+label: 'APEX Studio'
 description: ''
 weight: 0
 created: 1797226965
