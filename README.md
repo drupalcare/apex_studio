@@ -61,6 +61,34 @@ The theme settings page is at `/admin/appearance/settings/apex_studio`.
 The settings on it come from the APEX modules, as described in the APEX Theme
 README.
 
+## Build a new site from a recipe
+
+APEX Studio ships two Drupal recipes in the theme folder. Use them on a new site
+only: both check the site's configuration strictly and stop when it differs,
+so they do not suit a site that already has its own content types and
+settings. On an existing site, follow the Install steps above.
+
+- `recipe` installs the modules, content types, views, block placements and
+  theme settings of the APEX Studio demo site and sets APEX Studio as the default
+  theme. It adds no content. Choose it to build your own site on the same
+  structure.
+- `recipe-demo` applies `recipe`, then adds the demo site's pages, menu links, blocks and sample images.
+  Choose it to explore a full copy of the demo site, then replace the content
+  with your own.
+
+To apply one:
+
+1. Install Drupal with the Minimal profile.
+2. Add the theme with Composer, as in Install step 1. Composer also fetches
+   every module the recipes use.
+3. From the project root, apply the recipe:
+
+   ```
+   drush recipe:apply web/themes/contrib/apex_studio/recipe-demo
+   ```
+
+   Use `recipe` in place of `recipe-demo` for the structure without content.
+
 ## Contributing and security
 
 See `CONTRIBUTING.md` and `SECURITY.md` in this folder.
