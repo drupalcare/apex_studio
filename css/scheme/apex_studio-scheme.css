@@ -75,11 +75,11 @@
 }
 
 .hx-sc-prose-simple-action-band {
-  --r-background: var(--r-border);
-  --r-text: var(--r-button-text);
-  --r-heading: var(--r-button-text);
-  --r-link: var(--r-button-text);
-  --r-link-hover: var(--r-button-text);
+  --r-background: var(--apex-scheme-accent);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
 }
 
 .hx-sc-features-two-columns-kinetic,
@@ -278,15 +278,7 @@ body:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-service-detail) .apex-mai
   box-shadow: 0 0 0 100vmax var(--r-background);
 }
 
-.apex-page .hx-pg-about-method .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-about .hx-sc-prose-simple-action-band,
-.apex-page :is(.hx-pg-article-two-week-review, .hx-pg-article-process-document, .hx-pg-article-saying-no) .hx-sc-prose-simple-action-band,
-.apex-page :is(.hx-pg-project-case-study, .hx-pg-project-brannock-transport, .hx-pg-project-manufacturing) .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-listing-insights .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-listing-our-work .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-service-detail .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-landing-services .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-home .hx-sc-prose-simple-action-band {
+.apex-page .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
   --r-background: var(--apex-scheme-accent);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);

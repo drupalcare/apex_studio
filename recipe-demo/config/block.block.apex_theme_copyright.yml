@@ -16,7 +16,7 @@ settings:
   label: Copyright
   label_display: '0'
   provider: apex_copyright
-  copyright__text: '© %year% %site_name%. All rights reserved.'
+  copyright__text: 'Copyright © %year% %site_name% | All rights reserved'
   copyright__start_year: ''
   copyright__auto_year_on: true
   copyright__organization_name: ''
@@ -68,9 +68,9 @@ settings:
   copyright__formatted_text:
     value: ''
     format: basic_html
-  copyright__powered_by_text: 'Powered by APEX'
-  copyright__developer_name: 'Flash Web Center, LLC'
-  copyright__developer_url: 'https://flashwebcenter.com/'
+  copyright__powered_by_text: ''
+  copyright__developer_name: ''
+  copyright__developer_url: ''
   copyright__show_logo_on: true
   copyright__layout: inline
   copyright__separator: '|'

@@ -22,11 +22,11 @@ settings:
   label: Copyright
   label_display: '0'
   provider: apex_copyright
-  copyright__text: 'Copyright © 2026 Flash Web Center, LLC | All rights reserved'
+  copyright__text: 'Copyright © %year% %site_name% | All rights reserved'
   copyright__start_year: ''
   copyright__auto_year_on: true
-  copyright__organization_name: 'Flash Web Center, LLC'
-  copyright__organization_url: 'https://flashwebcenter.com/'
+  copyright__organization_name: ''
+  copyright__organization_url: ''
   copyright__legal_links:
     privacy:
       type: privacy
@@ -74,9 +74,9 @@ settings:
   copyright__formatted_text:
     value: ''
     format: basic_html
-  copyright__powered_by_text: 'Developed & Designed by'
-  copyright__developer_name: 'Alaa Haddad'
-  copyright__developer_url: 'https://www.alaahaddad.com'
+  copyright__powered_by_text: ''
+  copyright__developer_name: ''
+  copyright__developer_url: ''
   copyright__show_logo_on: false
   copyright__layout: two-column
   copyright__separator: '|'

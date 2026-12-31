@@ -1,13 +1,14 @@
 name: 'APEX Studio'
 description: 'Sub-theme of APEX Theme for small businesses and consultancies. <a href="https://docs.flashwebcenter.com/apex-studio">Documentation</a>, <a href="https://studio.flashwebcenter.com">Live demo</a>'
 type: Theme
+recipes:
+  - core/recipes/core_recommended_admin_theme
 install:
   - announcements_feed
   - automated_cron
   - big_pipe
   - config
   - dynamic_page_cache
-  - mysql
   - page_cache
   - robotstxt
   - system
@@ -25,15 +26,18 @@ install:
   - image
   - media
   - node
+  - contextual
   - datetime
   - datetime_range
   - layout_discovery
+  - layout_builder
   - link
   - media_library
   - menu_link_content
   - menu_ui
   - path_alias
   - path
+  - navigation
   - options
   - responsive_image
   - taxonomy
@@ -92,6 +96,7 @@ install:
   - metatag_open_graph
   - metatag_twitter_cards
   - metatag_views
+  - module_matrix
   - search_api_db
   - paragraph_bundle_3d_carousel
   - paragraph_bundle_3d_flip_box
@@ -131,6 +136,10 @@ install:
   - apex_studio
 config:
   strict: true
+  import:
+    navigation:
+      - system.menu.content
+      - system.menu.navigation-user-links
   actions:
     core.menu.static_menu_link_overrides:
       simpleConfigUpdate:
@@ -141,6 +150,9 @@ config:
             weight: 0
             expanded: false
             enabled: false
+    default_admin.settings:
+      simpleConfigUpdate:
+        enable_dark_mode: '0'
     system.theme:
       simpleConfigUpdate:
         default: apex_studio

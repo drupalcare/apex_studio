@@ -1,6 +1,9 @@
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.node.apex_summary
+    - taxonomy.vocabulary.apex_tx_category
   module:
     - node
     - user
@@ -346,7 +349,8 @@ display:
         - url
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.apex_summary'
   block_1:
     id: block_1
     display_title: Block
@@ -365,4 +369,5 @@ display:
         - url
         - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.apex_summary'

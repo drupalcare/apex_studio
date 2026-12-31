@@ -11,6 +11,6 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<p> <br> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <strong> <em> <cite> <code> <blockquote cite> <a href hreflang> <ul type> <ol start type> <li> <dl> <dt> <dd>'
+      allowed_html: '<a href hreflang rel> <blockquote cite> <br> <cite> <code> <dd> <dl> <dt> <em> <h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <li> <ol start type> <p> <strong> <ul type>'
       filter_html_help: true
       filter_html_nofollow: false

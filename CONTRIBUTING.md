@@ -18,14 +18,13 @@ public queue.
 
 ## CSS rules
 
-- Use the APEX tokens and scheme properties: no hardcoded colors outside the
-  scheme and `css/base/`.
+- Use the APEX tokens and scheme properties: no hardcoded colors outside
+  `css/scheme/`.
 - Use logical properties only, so right-to-left languages work. Stylelint
   rejects `margin-left` and its relatives.
-- Put a default where a site owner's setting can still win, such as the
-  `apex.tokens` layer in `css/base/tokens.css`. Un-layered CSS beats layered CSS.
-- A new page style needs a library in `apex_studio.libraries.yml` and an entry in
-  `apex-page-libraries` in `apex_studio.info.yml`.
+- Put a default in a CSS layer, where a site owner's setting can still win.
+  Un-layered CSS beats layered CSS.
+- A new style sheet needs an entry in `apex_studio.libraries.yml`.
 
 ## Local checks
 
@@ -43,5 +42,4 @@ files.
 - [ ] phpcs, phpstan and twig-cs pass, with a file count above zero
 - [ ] the change belongs in this theme, not in `apex_theme` or an APEX module
 - [ ] no new hardcoded color
-- [ ] a new page style is listed in both the library file and `apex-page-libraries`
-- [ ] a change to the page libraries keeps `tests/src/Unit/ApexStudioPageLibrariesDriftTest.php` passing
+- [ ] a new style sheet is listed in `apex_studio.libraries.yml`

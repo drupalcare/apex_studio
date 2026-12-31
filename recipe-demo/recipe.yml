@@ -24,6 +24,61 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_studio_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about
+              /about-this-design
+              /about/how-we-work
+              /contact
+              /insights
+              /insights/process-document
+              /insights/saying-no
+              /insights/two-week-review
+              /our-work
+              /our-work/brannock-transport
+              /our-work/castleford-manufacturing
+              /our-work/halden-freight
+              /search
+              /services
+              /services/advisory
+              /services/operations-review
+              /services/process-design
+              /sitemap
+              /user/login
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Studio Theme Demo | APEX Studio'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Studio: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_studio/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_studio/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_article:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (card layout) on the APEX Studio site: browse the full list and open any entry to read it in full.'

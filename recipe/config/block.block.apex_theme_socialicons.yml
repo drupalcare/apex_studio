@@ -19,87 +19,87 @@ settings:
   social__links:
     facebook:
       platform: facebook
-      url: 'https://www.facebook.com/flashwebcenter'
+      url: 'https://www.facebook.com/yourpage'
       weight: 0
-      enabled: true
+      enabled: false
     twitter:
       platform: twitter
-      url: 'https://x.com/flashwebcenter'
+      url: 'https://x.com/yourhandle'
       weight: 1
-      enabled: true
+      enabled: false
     bluesky:
       platform: bluesky
-      url: 'https://bsky.app/profile/alaahaddad.bsky.social'
+      url: 'https://bsky.app/profile/yourhandle'
       weight: 2
-      enabled: true
+      enabled: false
     linkedin:
       platform: linkedin
-      url: 'https://www.linkedin.com/company/flash-web-center'
+      url: 'https://www.linkedin.com/company/yourcompany'
       weight: 3
-      enabled: true
+      enabled: false
     instagram:
       platform: instagram
-      url: 'https://www.instagram.com/flashwebcenter'
+      url: 'https://www.instagram.com/yourhandle'
       weight: 4
-      enabled: true
+      enabled: false
     youtube:
       platform: youtube
-      url: 'https://www.youtube.com/user/flashwebcenter'
+      url: 'https://www.youtube.com/user/yourchannel'
       weight: 5
-      enabled: true
+      enabled: false
     pinterest:
       platform: pinterest
-      url: 'https://www.pinterest.com/alaahaddad'
+      url: 'https://www.pinterest.com/yourprofile'
       weight: 6
-      enabled: true
+      enabled: false
     mastodon:
       platform: mastodon
-      url: 'https://mastodon.social/deck/@flashwebcenter'
+      url: 'https://mastodon.social/@yourhandle'
       weight: 7
-      enabled: true
+      enabled: false
     threads:
       platform: threads
-      url: 'https://www.drupal.org/u/flashwebcenter'
+      url: 'https://www.threads.net/@yourhandle'
       weight: 8
       enabled: false
     tiktok:
       platform: tiktok
-      url: 'https://www.tiktok.com/@flashwebcenter'
+      url: 'https://www.tiktok.com/@yourhandle'
       weight: 9
-      enabled: true
+      enabled: false
     reddit:
       platform: reddit
-      url: 'https://www.reddit.com/user/flashwebcenter/'
+      url: 'https://www.reddit.com/user/yourprofile'
       weight: 10
-      enabled: true
+      enabled: false
     whatsapp:
       platform: whatsapp
-      url: ''
+      url: 'https://wa.me/yourphonenumber'
       weight: 11
       enabled: false
     telegram:
       platform: telegram
-      url: ''
+      url: 'https://t.me/yourhandle'
       weight: 12
       enabled: false
     snapchat:
       platform: snapchat
-      url: ''
+      url: 'https://www.snapchat.com/add/yourhandle'
       weight: 13
       enabled: false
     drupal:
       platform: drupal
-      url: 'https://www.drupal.org/u/flashwebcenter'
+      url: 'https://www.drupal.org/u/yourprofile'
       weight: 14
-      enabled: true
+      enabled: false
     rss:
       platform: rss
-      url: /rss.xml
+      url: rss.xml
       weight: 15
-      enabled: true
+      enabled: false
     email:
       platform: email
-      url: '/#email'
+      url: contact@example.com
       weight: 16
       enabled: false
   social__size: medium

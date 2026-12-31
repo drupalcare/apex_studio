@@ -5,7 +5,7 @@ id: node
 label: Content
 tags:
   canonical_url: '[node:url]'
-  description: 'Read about [node:title] on the APEX Studio site: what we offer, how we work and how to get in touch with us.'
+  description: 'Read about [node:title] on the [site:name] site: what we offer, how we work and how to get in touch with us.'
   og_site_name: '[site:name]'
   og_type: website
   schema_web_page_breadcrumb: 'Yes'

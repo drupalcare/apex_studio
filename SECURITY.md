@@ -16,7 +16,7 @@ must not be.
 Only the most recent stable release receives security fixes. This sub-theme has
 no long-term-support branch and does not backport.
 
-`core_version_requirement: ^11.3 || ^12`. A site on an unsupported Drupal core version
+`core_version_requirement: ^11.5 || ^12`. A site on an unsupported Drupal core version
 is unsupported here too.
 
 ## This is a sub-theme, and most of its security posture is inherited
@@ -28,17 +28,9 @@ region system and the shared templates all come from `apex_theme`**, so its
 `SECURITY.md` governs them, including the trust argument for the SVG icons its
 partials print.
 
-What ships here, measured on 2026-09-05:
-
-| surface | count | note |
-|---|---|---|
-| PHP files | 3 | a procedural `.theme` and its test class(es) |
-| Twig templates | 3 | |
-| style sheets | 6 | |
-| JavaScript files | 0 | |
-| `\|raw` filters in Twig | **0** | nothing in this theme prints unescaped |
-| test classes | 2 | |
-| routes, controllers or forms defined here | **0** | a sub-theme defines none |
+This sub-theme ships Twig templates, CSS, SVG images, configuration and, where its
+`*.libraries.yml` names it, JavaScript. It holds no PHP and defines no routes,
+controllers or forms.
 
 ## Reporting something that is really `apex_theme`'s
 

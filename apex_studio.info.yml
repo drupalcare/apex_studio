@@ -3,7 +3,7 @@ type: theme
 description: 'Sub-theme of APEX Theme for small businesses and consultancies. <a href="https://docs.flashwebcenter.com/apex-studio">Documentation</a>, <a href="https://studio.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
-core_version_requirement: ^11.3 || ^12
+core_version_requirement: ^11.5 || ^12
 # This theme has no .theme file. Its PHP lives in the apex module, so the
 # theme requires it.
 dependencies:

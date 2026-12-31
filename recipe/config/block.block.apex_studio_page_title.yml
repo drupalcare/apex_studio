@@ -20,28 +20,4 @@ settings:
   label: 'Page title'
   label_display: '0'
   provider: core
-visibility:
-  request_path:
-    id: request_path
-    negate: true
-    pages: |-
-      <front>
-      /about
-      /about-this-design
-      /about/how-we-work
-      /contact
-      /insights
-      /insights/process-document
-      /insights/saying-no
-      /insights/two-week-review
-      /our-work
-      /our-work/brannock-transport
-      /our-work/castleford-manufacturing
-      /our-work/halden-freight
-      /search
-      /services
-      /services/advisory
-      /services/operations-review
-      /services/process-design
-      /sitemap
-      /user/login
+visibility: {  }

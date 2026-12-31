@@ -217,9 +217,9 @@
       // The content test runs only when nothing else hides the dock.
       const shown =
         query.matches &&
-        visibleTargets.size === 0 &&
-        !focusCovered &&
-        !contentUnderDock();
+        // A focused dock stays, so keyboard focus is never lost.
+        (dock === document.activeElement ||
+          (visibleTargets.size === 0 && !focusCovered && !contentUnderDock()));
       if (dock.hidden === !shown) {
         if (shown) {
           updatePadding(true);
@@ -286,6 +286,7 @@
       update();
     });
 
+    dock.addEventListener('focusout', scheduleUpdate);
     query.addEventListener('change', update);
     window.addEventListener('resize', scheduleUpdate);
     window.addEventListener('scroll', scheduleUpdate, { passive: true });

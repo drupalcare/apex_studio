@@ -4,13 +4,15 @@ APEX Studio is a free Drupal sub-theme of [APEX
 Theme](https://www.drupal.org/project/apex_theme) for small businesses,
 agencies and consultancies.
 
-Project page: https://www.drupal.org/project/apex_studio
+- Project page: https://www.drupal.org/project/apex_studio
+- Documentation: https://docs.flashwebcenter.com/apex-studio
+- Live demo: https://studio.flashwebcenter.com
 
 ## Requirements
 
 From `apex_studio.info.yml` and `composer.json`:
 
-- Drupal core `^11.3 || ^12`, and PHP 8.3 or later. On Drupal 12 the install waits for Drupal 12 releases of Paragraphs, Webform, Field Group, Simple XML sitemap, RobotsTxt and Schema.org Metatag (checked 2026-12-28).
+- Drupal core `^11.5 || ^12`, and PHP 8.3 or later. On Drupal 12 the install waits for Drupal 12 releases of Paragraphs, Webform, Field Group, Simple XML sitemap, RobotsTxt and Schema.org Metatag (checked 2026-12-28).
 - Views Reference has only beta releases, so the Composer command names it with `@beta`.
 - Base theme: [APEX Theme](https://www.drupal.org/project/apex_theme)
   (`drupal/apex_theme`).
@@ -26,25 +28,26 @@ installed. Enable `apex_subtheme_helper` first, then the theme.
 - `drupal/apex` (`^1.0`): `apex`, `apex_a11y`, `apex_animation`, `apex_back_to_top`, `apex_block`, `apex_blueprint`, `apex_breadcrumb`, `apex_color`, `apex_color_editor`, `apex_copyright`, `apex_display`, `apex_font`, `apex_form`, `apex_layout`, `apex_menu`, `apex_menu_icon`, `apex_off_canvas`, `apex_overlay_login`, `apex_overlay_search`, `apex_patterns`, `apex_responsive_image`, `apex_schemes`, `apex_search`, `apex_share`, `apex_social`, `apex_style`, `apex_subtheme_helper`, `apex_table`, `apex_tabs`, `apex_theme_settings`, `apex_toast`, `apex_typography`, `apex_widgets`, `apex_width`
 - `drupal/apex_builder` (`^1.0`): `apex_builder`, `apex_builder_article`, `apex_builder_case_study`, `apex_builder_faq`, `apex_builder_landing_page`, `apex_builder_person`, `apex_builder_service`, `apex_builder_testimonial`
 - `drupal/apex_theme` (`^1.0`): `apex_theme`
-- `drupal/core` (`^11.3 || ^12`): `announcements_feed`, `automated_cron`, `big_pipe`, `block`, `block_content`, `breakpoint`, `ckeditor5`, `config`, `datetime`, `datetime_range`, `dynamic_page_cache`, `editor`, `field`, `file`, `filter`, `image`, `layout_discovery`, `link`, `media`, `media_library`, `menu_link_content`, `menu_ui`, `mysql`, `node`, `options`, `page_cache`, `path`, `path_alias`, `responsive_image`, `system`, `taxonomy`, `text`, `user`, `views`
+- `drupal/core` (`^11.5 || ^12`): `announcements_feed`, `automated_cron`, `big_pipe`, `block`, `block_content`, `breakpoint`, `ckeditor5`, `config`, `contextual`, `datetime`, `datetime_range`, `dynamic_page_cache`, `editor`, `field`, `file`, `filter`, `image`, `layout_builder`, `layout_discovery`, `link`, `media`, `media_library`, `menu_link_content`, `menu_ui`, `navigation`, `node`, `options`, `page_cache`, `path`, `path_alias`, `responsive_image`, `system`, `taxonomy`, `text`, `user`, `views`
 - `drupal/entity_reference_revisions` (`^1.15`): `entity_reference_revisions`
 - `drupal/field_group` (`^4.1`): `field_group`
 - `drupal/link_attributes` (`^2.1`): `link_attributes`
 - `drupal/metatag` (`^2.2`): `metatag`, `metatag_open_graph`, `metatag_twitter_cards`, `metatag_views`
+- `drupal/module_matrix` (`^1.2`): `module_matrix`
 - `drupal/paragraphs` (`^1.23`): `paragraphs`
 - `drupal/paragraphs_bundles` (`^2.2`): `paragraph_bundle_3d_carousel`, `paragraph_bundle_3d_flip_box`, `paragraph_bundle_accordion`, `paragraph_bundle_alert`, `paragraph_bundle_card`, `paragraph_bundle_carousel`, `paragraph_bundle_content`, `paragraph_bundle_grid`, `paragraph_bundle_hero`, `paragraph_bundle_icon`, `paragraph_bundle_image`, `paragraph_bundle_layout`, `paragraph_bundle_link`, `paragraph_bundle_modal`, `paragraph_bundle_slideshow`, `paragraph_bundle_tabs`, `paragraph_bundle_views`, `paragraph_bundle_webform`, `paragraphs_bundles`, `paragraphs_bundles_apex`, `paragraphs_bundles_patterns`
 - `drupal/robotstxt` (`^1.6`): `robotstxt`
 - `drupal/schema_metatag` (`^3.1`): `schema_article`, `schema_metatag`, `schema_organization`, `schema_qa_page`, `schema_service`, `schema_web_page`, `schema_web_site`
 - `drupal/search_api` (`^1.44`): `search_api`, `search_api_db`
 - `drupal/selectify` (`^2.1`): `selectify`
-- `drupal/simple_sitemap` (`^4.2`): `simple_sitemap`
+- `drupal/simple_sitemap` (`^4.2.2`): `simple_sitemap`
 - `drupal/token` (`^1.18`): `token`
 - `drupal/utilikit` (`^1.0`): `utilikit`
 - `drupal/viewsreference` (`^2.0@beta`): `viewsreference`
 - `drupal/vvj_core` (`^2.1`): `vvj_core`, `vvj_patterns`
 - `drupal/vvja` (`^2.1`): `vvja`
 - `drupal/vvjb` (`^2.1`): `vvjb`
-- `drupal/webform` (`^6.3`): `webform`
+- `drupal/webform` (`^6.3.2`): `webform`
 <!-- hatchout:requirements:end -->
 
 ## Install
@@ -75,17 +78,26 @@ settings. On an existing site, follow the Install steps above.
   structure.
 - `recipe-demo` applies `recipe`, then adds the demo site's pages, menu links, blocks and sample images.
   Choose it to explore a full copy of the demo site, then replace the content
-  with your own.
+  with your own. It credits Flash Web Center, the maker of the theme, in the
+  top bar, the footer and the About this design page. Those links carry
+  `rel="nofollow"`; edit or delete them as you like.
+
+`recipe-demo` also asks search engines not to list the site, because every copy
+of the demo has the same pages. When the content is your own, go to
+Configuration → Search and metadata → Metatag, clear Robots in both Global and
+Front page, and turn on the sitemap for your content types. `recipe` lets search
+engines list the site from the start.
 
 To apply one:
 
 1. Install Drupal with the Minimal profile.
 2. Add the theme with Composer, as in Install step 1. Composer also fetches
    every module the recipes use.
-3. From the project root, apply the recipe:
+3. From the project root, apply the recipe with Drupal's own `dr` command. It
+   reads the path from inside the web folder:
 
    ```
-   drush recipe:apply web/themes/contrib/apex_studio/recipe-demo
+   vendor/bin/dr recipe:apply themes/contrib/apex_studio/recipe-demo
    ```
 
    Use `recipe` in place of `recipe-demo` for the structure without content.

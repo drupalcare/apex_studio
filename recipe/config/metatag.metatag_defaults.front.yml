@@ -6,11 +6,10 @@ label: 'Front page'
 tags:
   canonical_url: '[site:url]'
   og_type: website
-  robots: 'noindex, follow'
-  schema_organization_id: 'https://flashwebcenter.com/#organization'
+  schema_organization_id: '[site:url]#organization'
   schema_organization_name: '[site:name]'
   schema_organization_type: Organization
   schema_organization_url: '[site:url]'
-  schema_web_site_publisher: 'a:2:{s:5:"@type";s:12:"Organization";s:3:"@id";s:40:"https://flashwebcenter.com/#organization";}'
+  schema_web_site_publisher: 'a:2:{s:5:"@type";s:12:"Organization";s:3:"@id";s:23:"[site:url]#organization";}'
   shortlink: '[site:url]'
-  title: 'Drupal Studio Theme Demo | APEX Studio'
+  title: '[site:name]'

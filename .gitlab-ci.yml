@@ -29,8 +29,6 @@ variables:
   # (Drupal core, Webform, Search API, Simple XML Sitemap, Paragraphs
   # Bundles); its words belong to those modules. recipe-demo stays checked.
   _CSPELL_IGNORE_PATHS: 'recipe/config/**'
-  OPT_IN_TEST_PREVIOUS_MINOR: 1
-  _AUTORUN_PREVIOUS_MINOR: 'all'
   OPT_IN_TEST_NEXT_MINOR: 1
   _AUTORUN_NEXT_MINOR: 'all'
   OPT_IN_TEST_NEXT_MAJOR: 1
@@ -44,9 +42,8 @@ variables:
 
   # Failure policy: upstream lint jobs end `allow_failure: true`, so a red job
   # would still yield a green pipeline. phpcs and phpstan are binding.
-  # stylelint, eslint and cspell are not yet set binding; the theme ships no
-  # JavaScript. Whether drupal.org's phpcs job fails on warnings needs
-  # checking against a real pipeline.
+  # stylelint, eslint and cspell are not yet set binding. Whether drupal.org's
+  # phpcs job fails on warnings needs checking against a real pipeline.
   _PHPCS_ALLOW_FAILURE: '0'
   _PHPSTAN_ALLOW_FAILURE: '0'
 
@@ -55,4 +52,4 @@ variables:
 # job only. Remove a name once that module supports Drupal 12.
 composer (next major):
   variables:
-    _LENIENT_ALLOW_LIST: 'contact_formatter,field_group,robotstxt,schema_metatag,simple_sitemap,sitemap,webform'
+    _LENIENT_ALLOW_LIST: 'field_group,paragraphs,robotstxt,schema_metatag,simple_sitemap,webform'
